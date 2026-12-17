@@ -61,5 +61,10 @@
   ],
   "default_status": "private",
   "notes": "Brand channel: starts private-by-default until Richard approves the first 3 uploads.",
-  "youtube_channel_id": "UCkBXwqHylWjEqXpZMwbayOA"
+  "youtube_channel_id": "UCkBXwqHylWjEqXpZMwbayOA",
+  "thumbnails": {
+    "provider": "higgsfield",
+    "concepts_per_video": 3,
+    "fallback": "engine/thumbnail.py"
+  }
 }

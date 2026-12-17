@@ -190,5 +190,14 @@
   "state": "rendered_upload_pending",
   "note": "Zapier YouTube upload returned 429 three times (GitHub raw and jsDelivr URLs); no duplicate on channel as of 2026-12-17 01:05 CT",
   "media_commit": "6a8207568a56598c06ac3a442d315eec694ce3ee"
+ },
+ "thumbnail": {
+  "chosen": "thumbs/thumb_a.jpg",
+  "concept": "CHATBOT vs AGENT split scene",
+  "alternates": [
+   "thumbs/thumb_b.jpg (WHO HAS THE KEYS? overlay)",
+   "thumbs/thumb_c.jpg (IT HAS THE KEYS cartoon)"
+  ],
+  "model": "nano_banana_3 via Higgsfield"
  }
 }

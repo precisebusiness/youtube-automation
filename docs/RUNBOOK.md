@@ -51,8 +51,19 @@ Narration in Richard's cloned voice (channel.json `voice.provider = "higgsfield"
   instead, and force PRIVATE in step 6.
 ```
 python engine/render.py    channels/<id>/episodes/<slug>
-python engine/thumbnail.py channels/<id>/episodes/<slug>
+python engine/thumbnail.py channels/<id>/episodes/<slug>   # fallback only
 ```
+**AI thumbnails (default):** with Higgsfield `generate_image_batch` (model `auto`, `use_case: "ads_social"`,
+`aspect_ratio: "16:9"`, ≈0.75 credits each) make 3 concepts that differ in idea, not just color:
+  1. split/contrast scene + 2–4 word headline drawn in by the model,
+  2. cinematic text-free image with one empty third → `python engine/ai_thumbnail.py in.png out.jpg --text "..." --side left|right`,
+  3. expressive cartoon character (never a real person) reacting + bold headline.
+Headline: 2–4 words, complements the title (never repeats it), creates a question or tension.
+Download → `python engine/ai_thumbnail.py <png> build/thumbs/thumb_<x>.jpg` (1280x720, <2 MB).
+**Look at every candidate** and reject any with misspelled/garbled text, extra stray text, logos or brand
+marks, a real or look-alike person, or a claim the video doesn't support. Score the rest on: readable at
+168 px wide, one focal subject, contrast, curiosity. Upload the best as the thumbnail; list the others in
+episode.json `thumb_alternates` (for YouTube Studio's Test & Compare, which the API can't start).
 Render check: extract 8 stills spread across the video and LOOK at them (text overflow, overlaps, empty
 scenes, caption collisions). Check duration is within `length_seconds`. Fix and re-render once if needed.
 

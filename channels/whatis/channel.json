@@ -67,5 +67,10 @@
     "Include one original angle per video (analogy, misconception, or 'why it matters to you') that is not in the top 5 ranking videos."
   ],
   "default_status": "public",
-  "youtube_channel_id": "UCxKmGJKT1dt3ByTsrCSUxyw"
+  "youtube_channel_id": "UCxKmGJKT1dt3ByTsrCSUxyw",
+  "thumbnails": {
+    "provider": "higgsfield",
+    "concepts_per_video": 3,
+    "fallback": "engine/thumbnail.py"
+  }
 }
