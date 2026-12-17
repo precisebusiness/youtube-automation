@@ -2,7 +2,7 @@
   "id": "precise-roofing",
   "display_name": "Precise Roofing Systems",
   "youtube_handle": "@PreciseRoofingSystems",
-  "zapier_connection_id": null,
+  "zapier_connection_id": "02a442ba-bfa9-8bff-b82c-04d246d99c6c",
   "cadence": {
     "per_week": 1,
     "days": [
@@ -61,5 +61,6 @@
     "CTA: free inspection with Precise Roofing Systems; no fabricated reviews, testimonials or project photos."
   ],
   "default_status": "private",
-  "notes": "Brand channel: starts private-by-default until Richard approves the first 3 uploads."
+  "notes": "Brand channel: starts private-by-default until Richard approves the first 3 uploads.",
+  "youtube_channel_id": "UC177JadP2pmbLPFgl8TAagw"
 }

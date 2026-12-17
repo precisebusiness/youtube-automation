@@ -61,7 +61,7 @@ gh release create <id>-<slug> build/video.mp4 build/thumbnail.png --title "<titl
 ```
 (push access comes from add_repo; the asset URL is
 `https://github.com/precisebusiness/youtube-automation/releases/download/<id>-<slug>/video.mp4`)
-Then Zapier YouTube "Upload Video" with that URL, the SEO fields, category Education (27) for whatis /
+Then Zapier YouTube "Upload Video" with that URL — ALWAYS pass `connection_id` = channel.json `zapier_connection_id`, and first confirm with "Find Channel" on that connection that the returned id equals `youtube_channel_id` (abort if not) — the SEO fields, category Education (27) for whatis /
 Howto & Style (26) for the brand channels, `madeForKids=false`, privacy = `channel.json.default_status`
 unless any of these forces PRIVATE: voice fell back to Kokoro on a clone channel, a gate needed its revision
 round, or the render check needed a fix. Then "Set Thumbnail".

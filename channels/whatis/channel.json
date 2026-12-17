@@ -2,7 +2,7 @@
   "id": "whatis",
   "display_name": "What Is?",
   "youtube_handle": "@whatis-everythingnow",
-  "zapier_connection_id": null,
+  "zapier_connection_id": "0280bc47-70b0-8ea8-8053-6685de7a0271",
   "cadence": {
     "per_week": 2,
     "days": [
@@ -66,5 +66,6 @@
     "No AI persona presented as a human expert. Narrator is a narrator.",
     "Include one original angle per video (analogy, misconception, or 'why it matters to you') that is not in the top 5 ranking videos."
   ],
-  "default_status": "public"
+  "default_status": "public",
+  "youtube_channel_id": "UCxKmGJKT1dt3ByTsrCSUxyw"
 }

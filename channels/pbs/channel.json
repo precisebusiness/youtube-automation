@@ -2,7 +2,7 @@
   "id": "pbs",
   "display_name": "Precise Business Solutions",
   "youtube_handle": "@precisebusinesssolutions",
-  "zapier_connection_id": null,
+  "zapier_connection_id": "028df345-0b51-8044-8da6-9355257288b3",
   "cadence": {
     "per_week": 1,
     "days": [
@@ -60,5 +60,6 @@
     "CTA: free IT/VoIP assessment with Precise Business Solutions; no fabricated case studies or client logos."
   ],
   "default_status": "private",
-  "notes": "Brand channel: starts private-by-default until Richard approves the first 3 uploads."
+  "notes": "Brand channel: starts private-by-default until Richard approves the first 3 uploads.",
+  "youtube_channel_id": "UCkBXwqHylWjEqXpZMwbayOA"
 }
