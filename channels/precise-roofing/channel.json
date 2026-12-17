@@ -67,5 +67,10 @@
     "provider": "higgsfield",
     "concepts_per_video": 3,
     "fallback": "engine/thumbnail.py"
+  },
+  "cta": {
+    "offer": null,
+    "website": null,
+    "phone": null
   }
 }

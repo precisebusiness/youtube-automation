@@ -26,10 +26,21 @@ Write `channels/<id>/episodes/<slug>/episode.json` following `docs/FORMATS.md` f
 - **Original angle required**: one analogy, misconception or "what this means for you" that the top 5 ranking
   videos don't have. State it in `"original_angle"`.
 - If `channel.json` has `"host_takes"`, use the next unused one as a 10–20 s first-person aside.
-- SEO block: `seo.title` (≤60 chars, keyword first), `seo.description` (first 2 lines = the answer + keyword,
-  then chapters with timestamps from timing, then sources, then CTA), `seo.tags` (8–15, see docs/SEO.md),
+- SEO block: `seo.title` (≤60 chars, keyword first) plus `seo.title_variants` (3 titles, different angles:
+  plain answer / curiosity / contrast; all keyword-first, all true to the video), and `seo.description`
+  built from the template below, `seo.tags` (8–15, see docs/SEO.md),
   `thumb_text` (2–4 words, not the title), `thumb_mark`.
 - Every number/claim goes in `"claims": [{"text":..., "source_url":...}]`.
+
+### Description template (every video)
+1. Lines 1–2: the direct answer in plain words with the primary keyword (this is what search shows).
+2. Line 3: why it matters to the viewer / the video's original angle.
+3. `Chapters` from build/timing.json (0:00 first, each ≥10 s).
+4. `Sources` — every claim's source URL.
+5. Disclosure: "Narrated with an AI voice clone of the channel owner."
+6. CTA — whatis: subscribe line. Brand channels: one offer line + website + business phone from
+   channel.json `cta` (never a personal number).
+7. Max 3 hashtags.
 
 ## 4. Gates — each run by a SEPARATE subagent that has not seen the drafting (≈5 min)
 | Gate | Prompt | Fails when |
@@ -82,6 +93,9 @@ round, or the render check needed a fix. Then "Set Thumbnail".
 If Upload Video returns 429: never retry blindly. Check the channel's uploads playlist for a duplicate, wait ≥60 s, retry once
 with the jsDelivr URL (`https://cdn.jsdelivr.net/gh/precisebusiness/youtube-automation@<media commit sha>/video.mp4`).
 A second 429 → leave the media branch in place, set episode status `rendered_upload_pending`, notify Richard, stop.
+
+## 6b. A/B test
+Follow docs/ABTEST.md: try Track 1 (native, via Chrome or Richard), else schedule Track 2 rotation.
 
 ## 7. Close out
 - Clear the hand-off: force-push `media` again with only a README (the video lives on YouTube now).
