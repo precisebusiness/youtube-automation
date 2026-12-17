@@ -43,8 +43,9 @@ One revision round is allowed per failed gate. A second failure → stop, write 
 Narration in Richard's cloned voice (channel.json `voice.provider = "higgsfield"`):
 - For each scene i, call Higgsfield `generate_audio` with model `text2speech_v2`, `variant: "elevenlabs"`,
   `voice_id` / `voice_type` from channel.json, prompt = that scene's narration. Use `generate_audio_batch`
-  for all scenes at once, then `jobs_wait`.
-- Download each result into `build/audio/raw/NN.<ext>` (NN = scene index, 2 digits).
+  in groups of at most 6 (Higgsfield caps concurrent jobs at 6), `jobs_wait` each group.
+  Record every result URL in episode.json `narration_clips` so a failed run never pays twice.
+- Download each result (host d8j0ntlcm91z4.cloudfront.net must be allowed in Claude's network settings) into `build/audio/raw/NN.<ext>` (NN = scene index, 2 digits).
 - `python engine/tts.py channels/<id>/episodes/<slug> --external`
 - If credits are short, the model is refused, or a download is blocked: run `python engine/tts.py <dir>` (Kokoro)
   instead, and force PRIVATE in step 6.
