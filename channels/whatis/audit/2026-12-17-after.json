@@ -1,0 +1,314 @@
+[
+ {
+  "id": "XaZ0N9LlI3k",
+  "snippet": {
+   "title": "What Is Automation? How It Works, With Everyday Examples",
+   "description": "What is automation? It's using technology to do tasks with little or no human involvement: a trigger starts a process, and the system follows set rules to finish it.\n\nThis video covers how triggers and workflows work, the automation you already use every day, why businesses rely on it, and the real downsides: job displacement and over-automation.\n\nChapters\n0:00 Intro\n0:20 What automation is\n1:01 How it works: triggers and workflows\n1:55 Automation you use every day\n2:15 Why it matters for businesses\n2:57 Concerns: jobs and over-automation\n3:36 Finding the right balance\n\nWatch next\nWhat Is an AI Agent? https://youtu.be/qS5gbvZkuLw\nWhat Is Artificial Intelligence? https://youtu.be/6BASGInecME\nWhat Is Cloud Computing? https://youtu.be/r1WpIpA4aUE\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#Automation #Technology #WhatIs",
+   "tags": [
+    "what is automation",
+    "automation explained",
+    "business automation",
+    "workflow automation",
+    "how automation works",
+    "automation examples",
+    "automation vs ai",
+    "process automation",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en-US"
+  }
+ },
+ {
+  "id": "r1WpIpA4aUE",
+  "snippet": {
+   "title": "What Is Cloud Computing? Explained in Under 4 Minutes",
+   "description": "What is cloud computing? It's renting computing (storage, servers, databases and software) over the internet instead of owning the hardware yourself.\n\nThis video covers how data centers make it work, public vs private vs hybrid clouds, SaaS vs IaaS vs PaaS, the cloud services you already use, and the security and downtime risks.\n\nChapters\n0:00 Intro\n0:19 What cloud computing is\n0:48 How it works\n1:19 Public, private and hybrid clouds\n1:38 SaaS, IaaS and PaaS\n2:01 The cloud in everyday life\n2:22 Why it matters\n2:50 Risks and challenges\n3:20 Summary\n\nWatch next\nWhat Is Automation? https://youtu.be/XaZ0N9LlI3k\nWhat Is Artificial Intelligence? https://youtu.be/6BASGInecME\nWhat Is Blockchain? https://youtu.be/FGsmuGl2b-A\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#CloudComputing #Tech #WhatIs",
+   "tags": [
+    "what is cloud computing",
+    "cloud computing explained",
+    "cloud computing for beginners",
+    "saas iaas paas",
+    "public vs private cloud",
+    "hybrid cloud",
+    "how the cloud works",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en-US"
+  }
+ },
+ {
+  "id": "vQCEZZe1QbQ",
+  "snippet": {
+   "title": "What Is Deep Learning? Neural Networks Explained Simply",
+   "description": "What is deep learning? It's a type of machine learning that uses layered neural networks to learn patterns on its own, which is why it excels at images, audio and text.\n\nThis video covers how deep learning differs from regular machine learning, how neural network layers work, how models are trained, where you already use it, and its limits.\n\nChapters\n0:00 Intro\n0:18 What deep learning is\n0:39 Deep learning vs machine learning\n0:57 How neural networks work\n1:38 How models are trained\n1:56 Deep learning you already use\n2:21 Why it matters\n2:57 Challenges and limits\n3:28 Summary\n\nWatch next\nWhat Is Machine Learning? https://youtu.be/dbTkR1c-MNM\nWhat Is Artificial Intelligence? https://youtu.be/6BASGInecME\nWhat Is Generative AI? https://youtu.be/6TIh30X5O-8\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#DeepLearning #AI #WhatIs",
+   "tags": [
+    "what is deep learning",
+    "deep learning explained",
+    "neural networks explained",
+    "deep learning vs machine learning",
+    "how neural networks work",
+    "deep learning for beginners",
+    "artificial intelligence",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en-US"
+  }
+ },
+ {
+  "id": "uTL2rqtoqBY",
+  "snippet": {
+   "title": "What Is Claude AI? Anthropic's AI Assistant Explained",
+   "description": "What is Claude AI? It's an AI assistant made by Anthropic: a large language model built to answer questions, summarize documents, write, and help with research, with an emphasis on safety.\n\nThis video covers who makes Claude, how it works, what sets it apart, how people use it, and its limitations.\n\nChapters\n0:00 Intro\n0:25 Who makes Claude\n0:44 Claude as a large language model\n1:06 How Claude works\n1:28 What sets it apart\n1:51 How people use Claude\n2:13 Why it matters: AI safety\n2:55 Limitations\n3:26 Summary\n\nWatch next\nWhat Is ChatGPT? https://youtu.be/JmJeyAKXF4U\nWhat Is OpenAI? https://youtu.be/dQhLhqSHyoA\nWhat Is an AI Agent? https://youtu.be/qS5gbvZkuLw\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#ClaudeAI #AI #WhatIs",
+   "tags": [
+    "what is claude ai",
+    "claude ai explained",
+    "anthropic claude",
+    "claude ai",
+    "claude vs chatgpt",
+    "ai assistant",
+    "large language model",
+    "ai safety",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en-US"
+  }
+ },
+ {
+  "id": "JmJeyAKXF4U",
+  "snippet": {
+   "title": "What Is ChatGPT? How It Works, Explained Simply",
+   "description": "What is ChatGPT? It's an AI chatbot built on a large language model: instead of looking up answers like a search engine, it predicts a response one word at a time from patterns in its training.\n\nThis video covers how it works, the autocomplete analogy, how people use it, why it matters, and why you should still verify what it says.\n\nChapters\n0:00 Intro\n0:18 What ChatGPT is\n0:43 How large language models work\n1:25 The autocomplete analogy\n1:39 How people use ChatGPT\n2:03 Why it matters\n2:42 Limitations and risks\n3:20 Summary\n\nWatch next\nWhat Is OpenAI? https://youtu.be/dQhLhqSHyoA\nWhat Is Prompt Engineering? https://youtu.be/3lcj5Z5Ve9o\nWhat Is Claude AI? https://youtu.be/uTL2rqtoqBY\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#ChatGPT #AI #WhatIs",
+   "tags": [
+    "what is chatgpt",
+    "chatgpt explained",
+    "how chatgpt works",
+    "chatgpt for beginners",
+    "large language model",
+    "openai chatgpt",
+    "ai chatbot",
+    "generative ai",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en-US"
+  }
+ },
+ {
+  "id": "FGsmuGl2b-A",
+  "snippet": {
+   "title": "What Is Blockchain? How It Works (Beyond Crypto)",
+   "description": "What is blockchain? It's a shared digital ledger copied across many computers, where transactions are grouped into blocks and linked in a chain, so past records are extremely hard to change.\n\nThis video covers how blocks and nodes work, why it powers Bitcoin and Ethereum, uses beyond crypto like supply chains and smart contracts, and the real challenges.\n\nChapters\n0:00 Intro\n0:20 What blockchain is\n0:52 How it works\n1:32 The shared spreadsheet analogy and crypto\n1:55 Uses beyond cryptocurrency\n2:13 Why it matters\n2:44 Challenges\n3:21 Summary\n\nWatch next\nWhat Is Cloud Computing? https://youtu.be/r1WpIpA4aUE\nWhat Is Automation? https://youtu.be/XaZ0N9LlI3k\nWhat Is Artificial Intelligence? https://youtu.be/6BASGInecME\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#Blockchain #Tech #WhatIs",
+   "tags": [
+    "what is blockchain",
+    "blockchain explained",
+    "how blockchain works",
+    "blockchain for beginners",
+    "blockchain technology",
+    "smart contracts",
+    "distributed ledger",
+    "bitcoin blockchain",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en-US"
+  }
+ },
+ {
+  "id": "qS5gbvZkuLw",
+  "snippet": {
+   "title": "What Is an AI Agent? How AI That Takes Action Works",
+   "description": "What is an AI agent? It's an AI system that doesn't just answer: it observes, decides and acts on its own to reach a goal, repeating that loop until the job is done.\n\nThis video covers the perception-decision-action loop, real examples, the technologies agents combine, where they're used, and why safeguards and human oversight matter.\n\nChapters\n0:00 Intro\n0:20 What an AI agent is\n0:45 How the agent loop works\n1:24 Examples\n1:46 The technology behind agents\n2:17 Where AI agents are used\n2:40 Why they matter\n3:01 Risks and human oversight\n3:23 Ethical questions\n3:55 Summary\n\nWatch next\nWhat Is Automation? https://youtu.be/XaZ0N9LlI3k\nWhat Is ChatGPT? https://youtu.be/JmJeyAKXF4U\nWhat Is Artificial Intelligence? https://youtu.be/6BASGInecME\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#AIAgents #AI #WhatIs",
+   "tags": [
+    "what is an ai agent",
+    "ai agent explained",
+    "ai agents",
+    "agentic ai",
+    "how ai agents work",
+    "ai agent vs chatbot",
+    "autonomous ai",
+    "ai automation",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en-US"
+  }
+ },
+ {
+  "id": "Zmd1ypWeRrg",
+  "snippet": {
+   "title": "What Is Quantum Computing? Explained Simply",
+   "description": "What is quantum computing? It's computing that uses qubits, which follow the rules of quantum physics, to tackle certain problems that are extremely hard for ordinary computers.\n\nWatch next\nWhat Is Artificial Intelligence? https://youtu.be/6BASGInecME\nWhat Is Machine Learning? https://youtu.be/dbTkR1c-MNM\nWhat Is Cloud Computing? https://youtu.be/r1WpIpA4aUE\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#QuantumComputing #Tech #WhatIs",
+   "tags": [
+    "what is quantum computing",
+    "quantum computing explained",
+    "quantum computer",
+    "qubits explained",
+    "how quantum computers work",
+    "quantum computing for beginners",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en"
+  }
+ },
+ {
+  "id": "dQhLhqSHyoA",
+  "snippet": {
+   "title": "What Is OpenAI? The Company Behind ChatGPT, Explained",
+   "description": "What is OpenAI? It's the AI research company that created ChatGPT, the DALL-E image models and the GPT family of language models.\n\nWatch next\nWhat Is ChatGPT? https://youtu.be/JmJeyAKXF4U\nWhat Is Claude AI? https://youtu.be/uTL2rqtoqBY\nWhat Is Generative AI? https://youtu.be/6TIh30X5O-8\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#OpenAI #AI #WhatIs",
+   "tags": [
+    "what is openai",
+    "openai explained",
+    "openai chatgpt",
+    "who owns chatgpt",
+    "openai company",
+    "gpt models",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en"
+  }
+ },
+ {
+  "id": "3lcj5Z5Ve9o",
+  "snippet": {
+   "title": "What Is Prompt Engineering? AI Prompts Explained Simply",
+   "description": "What is prompt engineering? It's the skill of writing instructions for AI tools like ChatGPT so they give clearer, more accurate and more useful results.\n\nWatch next\nWhat Is ChatGPT? https://youtu.be/JmJeyAKXF4U\nWhat Is Generative AI? https://youtu.be/6TIh30X5O-8\nWhat Is Artificial Intelligence? https://youtu.be/6BASGInecME\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#PromptEngineering #AI #WhatIs",
+   "tags": [
+    "what is prompt engineering",
+    "prompt engineering explained",
+    "how to write ai prompts",
+    "prompt engineering for beginners",
+    "chatgpt prompts",
+    "ai prompts",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en"
+  }
+ },
+ {
+  "id": "CN3i30v9nZc",
+  "snippet": {
+   "title": "What Is Midjourney? The AI Image Generator Explained",
+   "description": "What is Midjourney? It's an AI tool that turns text descriptions into images, one of the best-known AI image generators.\n\nWatch next\nWhat Is Generative AI? https://youtu.be/6TIh30X5O-8\nWhat Is Artificial Intelligence? https://youtu.be/6BASGInecME\nWhat Is Prompt Engineering? https://youtu.be/3lcj5Z5Ve9o\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#Midjourney #AIArt #WhatIs",
+   "tags": [
+    "what is midjourney",
+    "midjourney explained",
+    "ai image generator",
+    "midjourney ai",
+    "text to image ai",
+    "ai art",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en"
+  }
+ },
+ {
+  "id": "dbTkR1c-MNM",
+  "snippet": {
+   "title": "What Is Machine Learning? Explained Simply",
+   "description": "What is machine learning? It's a branch of artificial intelligence where computers learn patterns from data instead of following only hand-written rules.\n\nWatch next\nWhat Is Deep Learning? https://youtu.be/vQCEZZe1QbQ\nWhat Is Artificial Intelligence? https://youtu.be/6BASGInecME\nWhat Is Generative AI? https://youtu.be/6TIh30X5O-8\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#MachineLearning #AI #WhatIs",
+   "tags": [
+    "what is machine learning",
+    "machine learning explained",
+    "machine learning for beginners",
+    "how machine learning works",
+    "machine learning vs ai",
+    "artificial intelligence",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en"
+  }
+ },
+ {
+  "id": "fbiNBKmWphw",
+  "snippet": {
+   "title": "What Is Google Gemini? Google's AI Explained",
+   "description": "What is Google Gemini? It's Google's family of AI models and the AI assistant built on them, Google's answer to tools like ChatGPT.\n\nWatch next\nWhat Is ChatGPT? https://youtu.be/JmJeyAKXF4U\nWhat Is Claude AI? https://youtu.be/uTL2rqtoqBY\nWhat Is OpenAI? https://youtu.be/dQhLhqSHyoA\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#GoogleGemini #AI #WhatIs",
+   "tags": [
+    "what is google gemini",
+    "google gemini explained",
+    "gemini ai",
+    "google ai",
+    "gemini vs chatgpt",
+    "ai assistant",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en"
+  }
+ },
+ {
+  "id": "6TIh30X5O-8",
+  "snippet": {
+   "title": "What Is Generative AI? Gen AI Explained Simply",
+   "description": "What is generative AI? It's AI that creates new content (text, images, audio or code) by learning patterns from huge amounts of existing examples.\n\nWatch next\nWhat Is ChatGPT? https://youtu.be/JmJeyAKXF4U\nWhat Is Midjourney? https://youtu.be/CN3i30v9nZc\nWhat Is Machine Learning? https://youtu.be/dbTkR1c-MNM\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#GenerativeAI #AI #WhatIs",
+   "tags": [
+    "what is generative ai",
+    "generative ai explained",
+    "gen ai",
+    "generative ai for beginners",
+    "how generative ai works",
+    "ai content creation",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en"
+  }
+ },
+ {
+  "id": "6BASGInecME",
+  "snippet": {
+   "title": "What Is Artificial Intelligence? AI Explained Simply",
+   "description": "What is artificial intelligence? It's technology that lets computers do things that normally take human intelligence, like understanding language, recognizing images and making decisions.\n\nWatch next\nWhat Is Machine Learning? https://youtu.be/dbTkR1c-MNM\nWhat Is Deep Learning? https://youtu.be/vQCEZZe1QbQ\nWhat Is Generative AI? https://youtu.be/6TIh30X5O-8\n\nSubscribe to What Is? for clear 3-4 minute answers to the internet's most searched questions.\n\n#ArtificialIntelligence #AI #WhatIs",
+   "tags": [
+    "what is artificial intelligence",
+    "what is ai",
+    "artificial intelligence explained",
+    "ai explained",
+    "ai for beginners",
+    "how ai works",
+    "explained simply",
+    "for beginners"
+   ],
+   "categoryId": "28",
+   "defaultLanguage": "en",
+   "defaultAudioLanguage": "en"
+  }
+ }
+]
