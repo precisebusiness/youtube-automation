@@ -57,18 +57,20 @@ Render check: extract 8 stills spread across the video and LOOK at them (text ov
 scenes, caption collisions). Check duration is within `length_seconds`. Fix and re-render once if needed.
 
 ## 6. Publish (≈3 min)
+Hand-off branch `media` (orphan, force-pushed, holds only the current upload; keep video.mp4 < 95 MB):
 ```
-gh release create <id>-<slug> build/video.mp4 build/thumbnail.png --title "<title>" --notes "auto"
+D=$(mktemp -d) && cp build/video.mp4 build/thumbnail.png $D && cd $D && git init -q -b media \
+ && git add . && git commit -qm "<id>-<slug>" \
+ && git push -q -f https://github.com/precisebusiness/youtube-automation media
 ```
-(push access comes from add_repo; the asset URL is
-`https://github.com/precisebusiness/youtube-automation/releases/download/<id>-<slug>/video.mp4`)
+URLs: `https://raw.githubusercontent.com/precisebusiness/youtube-automation/media/video.mp4` and `.../media/thumbnail.png`
 Then Zapier YouTube "Upload Video" with that URL — ALWAYS pass `connection_id` = channel.json `zapier_connection_id`, and first confirm with "Find Channel" on that connection that the returned id equals `youtube_channel_id` (abort if not) — the SEO fields, category Education (27) for whatis /
 Howto & Style (26) for the brand channels, `madeForKids=false`, privacy = `channel.json.default_status`
 unless any of these forces PRIVATE: voice fell back to Kokoro on a clone channel, a gate needed its revision
 round, or the render check needed a fix. Then "Set Thumbnail".
 
 ## 7. Close out
-- Delete the release (assets are only a hand-off to YouTube): `gh release delete <tag> --yes --cleanup-tag`.
+- Clear the hand-off: force-push `media` again with only a README (the video lives on YouTube now).
 - Append to `published`: slug, title, youtube id, date, `format` {structure, style}, original_angle.
 - Commit `episode.json` + ledger (never `build/`). Push.
 - Notify Richard: title, link, privacy status, and anything that forced PRIVATE.
