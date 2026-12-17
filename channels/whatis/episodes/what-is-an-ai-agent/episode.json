@@ -152,27 +152,25 @@
   }
  ],
  "seo": {
-  "title": "What Is an AI Agent? (It's Not Just a Smarter Chatbot)",
-  "description": "What is an AI agent? It's software that's given a goal and tools, then keeps acting step by step until the job is done. It usually runs on the same kind of AI model as a chatbot. The real difference is permission, not intelligence.\n\nChapters\n0:00 Intro\n0:31 What an AI agent actually is\n0:54 Chatbot vs agent: consultant vs contractor\n1:29 The agent loop\n1:53 Example: rescheduling meetings\n2:15 What Gartner predicted\n3:02 3 questions before you trust one\n3:16 Recap\n\nSources\nGartner, Aug 2025: https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025\nGartner, Jun 2025: https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027\nSimon Willison, \"I think agents may have a definition\": https://simonwillison.net/2025/Sep/18/agents\nTechTarget, AI agents: https://www.techtarget.com/searchenterpriseai/definition/AI-agents\n\nNarrated with an AI voice clone of the channel owner.\n\nSubscribe for more 3-minute answers to the internet's most searched questions.\n\n#AIagents #ArtificialIntelligence #WhatIs",
+  "title": "AI Agent vs Chatbot: What's the Real Difference?",
+  "description": "AI agent vs chatbot: a chatbot advises, an agent acts. Both usually run on the same kind of AI model; the real difference is the tools and permission an agent is given to keep going until the job is done.\n\nNew to AI agents? Start with What Is an AI Agent? https://youtu.be/qS5gbvZkuLw\n\nChapters\n0:00 Intro\n0:31 What an AI agent actually is\n0:54 AI agent vs chatbot: consultant vs contractor\n1:29 The agent loop\n1:53 Example: rescheduling meetings\n2:15 What Gartner predicted\n3:02 3 questions before you trust one\n3:16 Recap\n\nSources\nGartner, Aug 2025: https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025\nGartner, Jun 2025: https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027\nSimon Willison, \"I think agents may have a definition\": https://simonwillison.net/2025/Sep/18/agents\nTechTarget, AI agents: https://www.techtarget.com/searchenterpriseai/definition/AI-agents\n\nNarrated with an AI voice clone of the channel owner.\n\nSubscribe for more 3-minute answers to the internet's most searched questions.\n\n#AIagents #ArtificialIntelligence #WhatIs",
   "tags": [
-   "what is an ai agent",
-   "ai agent explained",
+   "ai agent vs chatbot",
+   "chatbot vs ai agent",
+   "difference between ai agent and chatbot",
    "ai agents",
    "agentic ai",
-   "ai agent vs chatbot",
-   "what are ai agents",
-   "ai agents for beginners",
+   "what is an ai agent",
    "how ai agents work",
+   "ai agents explained",
    "artificial intelligence",
-   "AI explained",
-   "technology explained",
    "explained simply"
   ],
   "category_id": "27",
   "title_variants": [
-   "What Is an AI Agent? (It's Not Just a Smarter Chatbot)",
-   "What Is an AI Agent? The One Difference That Matters",
-   "AI Agent vs Chatbot: What's the Real Difference?"
+   "AI Agent vs Chatbot: What's the Real Difference?",
+   "Chatbot or AI Agent? The One Difference That Matters",
+   "AI Agent vs Chatbot: Consultant vs Contractor"
   ]
  },
  "qa": {
@@ -208,18 +206,19 @@
  "abtest": {
   "pairs": [
    [
-    "What Is an AI Agent? (It's Not Just a Smarter Chatbot)",
+    "AI Agent vs Chatbot: What's the Real Difference?",
     "thumbs/thumb_a.jpg"
    ],
    [
-    "What Is an AI Agent? The One Difference That Matters",
+    "Chatbot or AI Agent? The One Difference That Matters",
     "thumbs/thumb_b.jpg"
    ],
    [
-    "AI Agent vs Chatbot: What's the Real Difference?",
+    "AI Agent vs Chatbot: Consultant vs Contractor",
     "thumbs/thumb_c.jpg"
    ]
   ],
   "track": "pending_publish"
- }
+ },
+ "slug_note": "Retitled 2026-12-17: channel already has 'What Is an AI Agent?' (qS5gbvZkuLw); this targets the vs-chatbot search instead."
 }
