@@ -68,6 +68,9 @@ Then Zapier YouTube "Upload Video" with that URL — ALWAYS pass `connection_id`
 Howto & Style (26) for the brand channels, `madeForKids=false`, privacy = `channel.json.default_status`
 unless any of these forces PRIVATE: voice fell back to Kokoro on a clone channel, a gate needed its revision
 round, or the render check needed a fix. Then "Set Thumbnail".
+If Upload Video returns 429: never retry blindly. Check the channel's uploads playlist for a duplicate, wait ≥60 s, retry once
+with the jsDelivr URL (`https://cdn.jsdelivr.net/gh/precisebusiness/youtube-automation@<media commit sha>/video.mp4`).
+A second 429 → leave the media branch in place, set episode status `rendered_upload_pending`, notify Richard, stop.
 
 ## 7. Close out
 - Clear the hand-off: force-push `media` again with only a README (the video lives on YouTube now).

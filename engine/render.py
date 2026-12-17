@@ -31,7 +31,10 @@ class Painter:
         self.th = {k: hexrgb(v) for k, v in colors.items()}
         self.font = style.get("font", theme.get("font", "Inter"))
         self.name = channel_name
-        self.st = style
+        self.st = dict(style)
+        r, g, b = self.th["bg"]
+        if 0.299 * r + 0.587 * g + 0.114 * b > 0.6 and self.st.get("captions") == "outline":
+            self.st["captions"] = "box"  # outlined white text reads poorly on light backgrounds
 
     # ---- primitives -------------------------------------------------
     def col(self, cr, key, a=1.0):
@@ -143,7 +146,7 @@ class Painter:
             if cs == "outline":
                 cr.new_path(); cr.move_to(x, y0 + 55 + i * 52); cr.text_path(ln)
                 cr.set_line_join(cairo.LINE_JOIN_ROUND)
-                cr.set_source_rgba(0, 0, 0, 0.9 * a); cr.set_line_width(5); cr.stroke_preserve()
+                cr.set_source_rgba(0, 0, 0, 0.9 * a); cr.set_line_width(4); cr.stroke_preserve()
                 cr.set_source_rgba(1, 1, 1, a); cr.fill()
                 continue
             cr.move_to(x, y0 + 55 + i * 52)
@@ -188,7 +191,7 @@ class Painter:
         self.rrect(cr, 160, 400, 1600, 300, 28)
         cr.fill()
         full = sc["definition"]
-        n = int(len(full) * min(1, max(0, (t - 0.6) / max(1.5, d * 0.45))))
+        n = int(len(full) * min(1, max(0, (t - 0.6) / min(3.0, max(1.2, d * 0.25)))))
         self.text(cr, full[:n], 220, 490, 54, "fg", 1, False, maxw=1480)
 
     def s_bullets(self, cr, sc, t, d):
@@ -253,7 +256,7 @@ class Painter:
                   "accent", min(1, p * 2), True, "center")
         self.text(cr, sc["label"], W / 2, 680, 50, "fg", prog(t, 0.8), False, "center", maxw=1400)
         if sc.get("source"):
-            self.text(cr, "Source: " + sc["source"], W / 2, 780, 28, "muted", prog(t, 1.2), False, "center", maxw=1500)
+            self.text(cr, "Source: " + sc["source"], W / 2, 845, 28, "muted", prog(t, 1.2), False, "center", maxw=1500)
 
     def s_outro(self, cr, sc, t, d):
         self.text(cr, sc.get("heading", "Recap"), W / 2, 260, 72, "fg", prog(t, 0.1), True, "center")
