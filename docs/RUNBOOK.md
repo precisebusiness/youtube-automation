@@ -40,9 +40,16 @@ Write `channels/<id>/episodes/<slug>/episode.json` following `docs/FORMATS.md` f
 One revision round is allowed per failed gate. A second failure → stop, write `rejected` with the reason, notify.
 
 ## 5. Produce (≈10 min)
+Narration in Richard's cloned voice (channel.json `voice.provider = "higgsfield"`):
+- For each scene i, call Higgsfield `generate_audio` with model `text2speech_v2`, `variant: "elevenlabs"`,
+  `voice_id` / `voice_type` from channel.json, prompt = that scene's narration. Use `generate_audio_batch`
+  for all scenes at once, then `jobs_wait`.
+- Download each result into `build/audio/raw/NN.<ext>` (NN = scene index, 2 digits).
+- `python engine/tts.py channels/<id>/episodes/<slug> --external`
+- If credits are short, the model is refused, or a download is blocked: run `python engine/tts.py <dir>` (Kokoro)
+  instead, and force PRIVATE in step 6.
 ```
-python engine/tts.py      channels/<id>/episodes/<slug>
-python engine/render.py   channels/<id>/episodes/<slug>
+python engine/render.py    channels/<id>/episodes/<slug>
 python engine/thumbnail.py channels/<id>/episodes/<slug>
 ```
 Render check: extract 8 stills spread across the video and LOOK at them (text overflow, overlaps, empty

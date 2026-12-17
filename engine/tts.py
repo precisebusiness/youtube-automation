@@ -1,6 +1,7 @@
 """Narration: one WAV per scene with Kokoro (local, free), plus timing for captions.
 
-Usage: python engine/tts.py <episode_dir>
+Usage: python engine/tts.py <episode_dir>            (local Kokoro voice)
+       python engine/tts.py <episode_dir> --external (clips already generated, e.g. Higgsfield clone)
 Reads <episode_dir>/episode.json, writes <episode_dir>/build/audio/*.wav and timing.json.
 Model files are fetched once into ~/.cache/kokoro (from the kokoro-onnx GitHub release).
 """
@@ -49,6 +50,41 @@ def sentences(text):
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s.strip()]
 
 
+def from_external(ep_dir):
+    """Higgsfield path: the run generates one clip per scene with the MCP tool (Richard's cloned voice)
+    and saves them as build/audio/raw/NN.<ext>. This converts them, pads each scene, and builds timing.
+    Caption timing inside a scene is spread by sentence length (clips carry no word timestamps)."""
+    ep = json.load(open(os.path.join(ep_dir, "episode.json")))
+    raw = os.path.join(ep_dir, "build", "audio", "raw")
+    out = os.path.join(ep_dir, "build", "audio")
+    timing, t0 = [], 0.0
+    import subprocess, glob
+    for i, sc in enumerate(ep["scenes"]):
+        src = sorted(glob.glob(os.path.join(raw, f"{i:02d}.*")))
+        if not src:
+            sys.exit(f"missing clip for scene {i}")
+        wav = os.path.join(out, f"{i:02d}.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src[0], "-af",
+                        f"silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
+                        f"silenceremove=start_periods=1:start_threshold=-50dB,areverse,apad=pad_dur={GAP}",
+                        "-ac", "1", "-ar", str(SR), wav], check=True)
+        a, _ = sf.read(wav)
+        dur = len(a) / SR
+        sents = sentences(sc["narration"])
+        speak = max(0.1, dur - GAP)
+        total_chars = sum(len(x) for x in sents) or 1
+        caps, t = [], 0.0
+        for x in sents:
+            d = speak * len(x) / total_chars
+            caps.append({"text": x, "start": t, "end": t + d})
+            t += d
+        timing.append({"scene": i, "start": t0, "duration": dur, "captions": caps})
+        t0 += dur
+        print(f"scene {i}: {dur:.1f}s", flush=True)
+    json.dump({"total": t0, "scenes": timing}, open(os.path.join(ep_dir, "build", "timing.json"), "w"), indent=1)
+    print(f"total {t0:.1f}s")
+
+
 def main(ep_dir):
     ep = json.load(open(os.path.join(ep_dir, "episode.json")))
     ch = json.load(open(os.path.join(ep_dir, "..", "..", "channel.json")))
@@ -83,4 +119,7 @@ def main(ep_dir):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if "--external" in sys.argv:
+        from_external(sys.argv[1])
+    else:
+        main(sys.argv[1])
