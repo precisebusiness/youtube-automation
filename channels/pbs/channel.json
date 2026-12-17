@@ -1,0 +1,64 @@
+{
+  "id": "pbs",
+  "display_name": "Precise Business Solutions",
+  "youtube_handle": "@precisebusinesssolutions",
+  "zapier_connection_id": null,
+  "cadence": {
+    "per_week": 1,
+    "days": [
+      "Thu"
+    ],
+    "publish_time_local": "07:00",
+    "timezone": "America/Chicago"
+  },
+  "length_seconds": [
+    120,
+    240
+  ],
+  "audience": "Owners and office managers of small/mid businesses in Texas evaluating IT support, VoIP and security",
+  "pillars": [
+    "Managed IT explained",
+    "VoIP & phone systems",
+    "Cybersecurity for small business",
+    "Backup & disaster recovery",
+    "Microsoft 365 & productivity"
+  ],
+  "voice": {
+    "provider": "higgsfield",
+    "higgsfield_voice_id": "37a1f8db-41a4-42fd-9cb4-aee36cf9ec33",
+    "higgsfield_voice_type": "element",
+    "kokoro_voice": "am_michael",
+    "speed": 1.0,
+    "fallback_policy": "If the Richard clone is unavailable, render with Kokoro but upload as PRIVATE and notify."
+  },
+  "theme": {
+    "font": "Inter",
+    "colors": {
+      "bg": "#0B1B2B",
+      "fg": "#F2F6FA",
+      "muted": "#8FA3B8",
+      "card": "#14293F",
+      "accent": "#2D9CDB",
+      "accent2": "#27AE60"
+    },
+    "palette_variants": [
+      {},
+      {
+        "bg": "#F3F7FB",
+        "fg": "#0B1B2B",
+        "muted": "#5C6F82",
+        "card": "#FFFFFF",
+        "accent": "#1E7BC4",
+        "accent2": "#1F9D55"
+      }
+    ]
+  },
+  "guardrails": [
+    "No vendor bashing by name; comparisons stay factual and sourced.",
+    "Security content: defensive guidance only, no exploit steps.",
+    "Compliance topics (HIPAA, PCI, CMMC): general education, recommend a qualified assessment.",
+    "CTA: free IT/VoIP assessment with Precise Business Solutions; no fabricated case studies or client logos."
+  ],
+  "default_status": "private",
+  "notes": "Brand channel: starts private-by-default until Richard approves the first 3 uploads."
+}

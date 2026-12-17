@@ -1,0 +1,65 @@
+{
+  "id": "precise-roofing",
+  "display_name": "Precise Roofing Systems",
+  "youtube_handle": "@PreciseRoofingSystems",
+  "zapier_connection_id": null,
+  "cadence": {
+    "per_week": 1,
+    "days": [
+      "Wed"
+    ],
+    "publish_time_local": "07:00",
+    "timezone": "America/Chicago"
+  },
+  "length_seconds": [
+    120,
+    240
+  ],
+  "audience": "Houston-area homeowners and property managers dealing with roofs, storms and insurance claims",
+  "pillars": [
+    "Storm & hail damage",
+    "Insurance claim process (homeowner side)",
+    "Roof types & materials",
+    "Maintenance & inspections",
+    "Local Houston weather & codes"
+  ],
+  "voice": {
+    "provider": "higgsfield",
+    "higgsfield_voice_id": "37a1f8db-41a4-42fd-9cb4-aee36cf9ec33",
+    "higgsfield_voice_type": "element",
+    "kokoro_voice": "am_michael",
+    "speed": 1.0,
+    "fallback_policy": "If the Richard clone is unavailable, render with Kokoro but upload as PRIVATE and notify."
+  },
+  "theme": {
+    "font": "Inter",
+    "colors": {
+      "bg": "#111418",
+      "fg": "#F5F5F2",
+      "muted": "#9AA0A6",
+      "card": "#1F252C",
+      "accent": "#E4572E",
+      "accent2": "#F2C14E"
+    },
+    "palette_variants": [
+      {},
+      {
+        "bg": "#F4F1EC",
+        "fg": "#1B1B1B",
+        "muted": "#6B6B6B",
+        "card": "#FFFFFF",
+        "accent": "#C8401F",
+        "accent2": "#2F4858"
+      }
+    ]
+  },
+  "guardrails": [
+    "Texas law: never suggest a contractor can negotiate a claim on the homeowner's behalf or act as a public adjuster (Tex. Ins. Code ch. 4102). Fact-check agent must verify current statute wording before any insurance-claim video publishes.",
+    "Texas law: never suggest waiving, rebating or absorbing the insurance deductible.",
+    "No storm-chasing scare tactics, no guaranteed claim outcomes, no 'free roof' language.",
+    "Prices only as ranges with a date and source; never a quote.",
+    "CTA: free inspection with Precise Roofing Systems; no fabricated reviews, testimonials or project photos."
+  ],
+  "default_status": "private",
+  "notes": "Brand channel: starts private-by-default until Richard approves the first 3 uploads."
+}

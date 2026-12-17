@@ -1,0 +1,70 @@
+{
+  "id": "whatis",
+  "display_name": "What Is?",
+  "youtube_handle": "@whatis-everythingnow",
+  "zapier_connection_id": null,
+  "cadence": {
+    "per_week": 2,
+    "days": [
+      "Tue",
+      "Fri"
+    ],
+    "publish_time_local": "07:00",
+    "timezone": "America/Chicago"
+  },
+  "length_seconds": [
+    180,
+    240
+  ],
+  "audience": "Curious beginners searching 'what is ___' on Google/YouTube",
+  "pillars": [
+    "Tech & AI",
+    "Business & finance",
+    "Science & everyday",
+    "Trending searches"
+  ],
+  "voice": {
+    "provider": "higgsfield",
+    "higgsfield_voice_id": "37a1f8db-41a4-42fd-9cb4-aee36cf9ec33",
+    "higgsfield_voice_type": "element",
+    "kokoro_voice": "am_michael",
+    "speed": 1.0,
+    "fallback_policy": "If the Richard clone is unavailable, render with Kokoro but upload as PRIVATE and notify."
+  },
+  "theme": {
+    "font": "Inter",
+    "colors": {
+      "bg": "#0F1724",
+      "fg": "#F4F6FA",
+      "muted": "#8A96AB",
+      "card": "#1B2638",
+      "accent": "#FFC53D",
+      "accent2": "#4FD1C5"
+    },
+    "palette_variants": [
+      {},
+      {
+        "bg": "#F7F4EC",
+        "fg": "#14161A",
+        "muted": "#6B7280",
+        "card": "#FFFFFF",
+        "accent": "#E85D04",
+        "accent2": "#2A9D8F"
+      },
+      {
+        "bg": "#1A1033",
+        "card": "#2A1D4F",
+        "accent": "#F9C74F",
+        "accent2": "#90E0EF"
+      }
+    ]
+  },
+  "guardrails": [
+    "Every factual claim must survive the independent fact-check agent with a cited source.",
+    "Finance topics: education only, never recommend buying/selling anything; say 'not financial advice' in the outro.",
+    "Health topics: general education only; tell viewers to consult a professional.",
+    "No AI persona presented as a human expert. Narrator is a narrator.",
+    "Include one original angle per video (analogy, misconception, or 'why it matters to you') that is not in the top 5 ranking videos."
+  ],
+  "default_status": "public"
+}
