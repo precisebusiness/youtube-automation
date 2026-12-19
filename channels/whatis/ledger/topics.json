@@ -1,849 +1,1594 @@
 {
- "published": [],
- "rejected": [],
- "backlog": [
-  {
-   "rank": 1,
-   "cluster": "How AI works",
-   "topic": "What Is a Large Language Model (LLM)?",
-   "parent_video": "JmJeyAKXF4U",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 2,
-   "cluster": "How AI works",
-   "topic": "What Is an AI Hallucination?",
-   "parent_video": "JmJeyAKXF4U",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 3,
-   "cluster": "How AI works",
-   "topic": "What Is a Token in AI?",
-   "parent_video": "JmJeyAKXF4U",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 4,
-   "cluster": "How AI works",
-   "topic": "What Is a Context Window?",
-   "parent_video": "JmJeyAKXF4U",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 5,
-   "cluster": "How AI works",
-   "topic": "What Is a Neural Network?",
-   "parent_video": "vQCEZZe1QbQ",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 6,
-   "cluster": "How AI works",
-   "topic": "What Is a Transformer Model?",
-   "parent_video": "vQCEZZe1QbQ",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 7,
-   "cluster": "How AI works",
-   "topic": "What Are AI Parameters?",
-   "parent_video": "dbTkR1c-MNM",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 8,
-   "cluster": "How AI works",
-   "topic": "What Is AI Training vs Inference?",
-   "parent_video": "dbTkR1c-MNM",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 9,
-   "cluster": "How AI works",
-   "topic": "What Is Fine-Tuning?",
-   "parent_video": "dbTkR1c-MNM",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 10,
-   "cluster": "How AI works",
-   "topic": "What Is RAG (Retrieval-Augmented Generation)?",
-   "parent_video": "6TIh30X5O-8",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 11,
-   "cluster": "How AI works",
-   "topic": "What Are Embeddings?",
-   "parent_video": "dbTkR1c-MNM",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 12,
-   "cluster": "How AI works",
-   "topic": "What Is a Diffusion Model?",
-   "parent_video": "CN3i30v9nZc",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 13,
-   "cluster": "How AI works",
-   "topic": "What Is Multimodal AI?",
-   "parent_video": "fbiNBKmWphw",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 14,
-   "cluster": "How AI works",
-   "topic": "What Is Natural Language Processing (NLP)?",
-   "parent_video": "6BASGInecME",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 15,
-   "cluster": "How AI works",
-   "topic": "What Is Computer Vision?",
-   "parent_video": "vQCEZZe1QbQ",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 16,
-   "cluster": "How AI works",
-   "topic": "What Is Reinforcement Learning?",
-   "parent_video": "dbTkR1c-MNM",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 17,
-   "cluster": "How AI works",
-   "topic": "What Is Synthetic Data?",
-   "parent_video": "dbTkR1c-MNM",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 18,
-   "cluster": "How AI works",
-   "topic": "What Is an Open-Source AI Model?",
-   "parent_video": "dQhLhqSHyoA",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 19,
-   "cluster": "How AI works",
-   "topic": "What Is a Small Language Model?",
-   "parent_video": "JmJeyAKXF4U",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 20,
-   "cluster": "How AI works",
-   "topic": "What Is AI Reasoning (Chain of Thought)?",
-   "parent_video": "3lcj5Z5Ve9o",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 21,
-   "cluster": "AI in practice",
-   "topic": "What Is Agentic AI?",
-   "parent_video": "qS5gbvZkuLw",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 22,
-   "cluster": "AI in practice",
-   "topic": "What Is MCP (Model Context Protocol)?",
-   "parent_video": "qS5gbvZkuLw",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 23,
-   "cluster": "AI in practice",
-   "topic": "What Is an AI Copilot?",
-   "parent_video": "qS5gbvZkuLw",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 24,
-   "cluster": "AI in practice",
-   "topic": "What Is Vibe Coding?",
-   "parent_video": "3lcj5Z5Ve9o",
-   "flags": [
-    "trending"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 25,
-   "cluster": "AI in practice",
-   "topic": "What Is a Custom GPT?",
-   "parent_video": "JmJeyAKXF4U",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 26,
-   "cluster": "AI in practice",
-   "topic": "What Is an AI Chatbot?",
-   "parent_video": "JmJeyAKXF4U",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 27,
-   "cluster": "AI in practice",
-   "topic": "What Is AI Search?",
-   "parent_video": "fbiNBKmWphw",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 28,
-   "cluster": "AI in practice",
-   "topic": "What Is a System Prompt?",
-   "parent_video": "3lcj5Z5Ve9o",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 29,
-   "cluster": "AI in practice",
-   "topic": "What Is AI Image Generation?",
-   "parent_video": "CN3i30v9nZc",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 30,
-   "cluster": "AI in practice",
-   "topic": "What Is AI Video Generation?",
-   "parent_video": "6TIh30X5O-8",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 31,
-   "cluster": "AI in practice",
-   "topic": "What Is a Voice Clone?",
-   "parent_video": "6TIh30X5O-8",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 32,
-   "cluster": "AI in practice",
-   "topic": "What Is a Deepfake?",
-   "parent_video": "6TIh30X5O-8",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 33,
-   "cluster": "AI in practice",
-   "topic": "What Is an AI Workflow?",
-   "parent_video": "XaZ0N9LlI3k",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 34,
-   "cluster": "AI in practice",
-   "topic": "What Is RPA (Robotic Process Automation)?",
-   "parent_video": "XaZ0N9LlI3k",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 35,
-   "cluster": "AI in practice",
-   "topic": "What Is No-Code Automation?",
-   "parent_video": "XaZ0N9LlI3k",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 36,
-   "cluster": "AI big picture",
-   "topic": "What Is AGI (Artificial General Intelligence)?",
-   "parent_video": "6BASGInecME",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 37,
-   "cluster": "AI big picture",
-   "topic": "What Is AI Alignment?",
-   "parent_video": "uTL2rqtoqBY",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 38,
-   "cluster": "AI big picture",
-   "topic": "What Is AI Bias?",
-   "parent_video": "6BASGInecME",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 39,
-   "cluster": "AI big picture",
-   "topic": "What Is Responsible AI?",
-   "parent_video": "uTL2rqtoqBY",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 40,
-   "cluster": "AI big picture",
-   "topic": "What Is the EU AI Act?",
-   "parent_video": "6BASGInecME",
-   "flags": [
-    "verify-current"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 41,
-   "cluster": "AI big picture",
-   "topic": "What Is an AI Data Center?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 42,
-   "cluster": "AI big picture",
-   "topic": "What Is a GPU?",
-   "parent_video": "vQCEZZe1QbQ",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 43,
-   "cluster": "AI big picture",
-   "topic": "What Is an AI Chip?",
-   "parent_video": "vQCEZZe1QbQ",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 44,
-   "cluster": "AI big picture",
-   "topic": "What Is the Turing Test?",
-   "parent_video": "6BASGInecME",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 45,
-   "cluster": "AI big picture",
-   "topic": "What Is Machine Learning Ops (MLOps)?",
-   "parent_video": "dbTkR1c-MNM",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 46,
-   "cluster": "Cloud & internet",
-   "topic": "What Is SaaS?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 47,
-   "cluster": "Cloud & internet",
-   "topic": "What Is IaaS vs PaaS vs SaaS?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 48,
-   "cluster": "Cloud & internet",
-   "topic": "What Is Serverless Computing?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 49,
-   "cluster": "Cloud & internet",
-   "topic": "What Is a Data Center?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 50,
-   "cluster": "Cloud & internet",
-   "topic": "What Is an API?",
-   "parent_video": "XaZ0N9LlI3k",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 51,
-   "cluster": "Cloud & internet",
-   "topic": "What Is a Webhook?",
-   "parent_video": "XaZ0N9LlI3k",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 52,
-   "cluster": "Cloud & internet",
-   "topic": "What Is DNS?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 53,
-   "cluster": "Cloud & internet",
-   "topic": "What Is an IP Address?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 54,
-   "cluster": "Cloud & internet",
-   "topic": "What Is a VPN?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 55,
-   "cluster": "Cloud & internet",
-   "topic": "What Is 5G?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 56,
-   "cluster": "Cloud & internet",
-   "topic": "What Is Wi-Fi 7?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [
-    "verify-current"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 57,
-   "cluster": "Cloud & internet",
-   "topic": "What Is Fiber Internet?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 58,
-   "cluster": "Cloud & internet",
-   "topic": "What Is VoIP?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 59,
-   "cluster": "Cloud & internet",
-   "topic": "What Is Big Data?",
-   "parent_video": "dbTkR1c-MNM",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 60,
-   "cluster": "Cloud & internet",
-   "topic": "What Is a Database?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 61,
-   "cluster": "Cybersecurity",
-   "topic": "What Is Cybersecurity?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 62,
-   "cluster": "Cybersecurity",
-   "topic": "What Is Phishing?",
-   "parent_video": null,
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 63,
-   "cluster": "Cybersecurity",
-   "topic": "What Is Ransomware?",
-   "parent_video": null,
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 64,
-   "cluster": "Cybersecurity",
-   "topic": "What Is Malware?",
-   "parent_video": null,
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 65,
-   "cluster": "Cybersecurity",
-   "topic": "What Is Multi-Factor Authentication (MFA)?",
-   "parent_video": null,
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 66,
-   "cluster": "Cybersecurity",
-   "topic": "What Is a Passkey?",
-   "parent_video": null,
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 67,
-   "cluster": "Cybersecurity",
-   "topic": "What Is Encryption?",
-   "parent_video": "FGsmuGl2b-A",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 68,
-   "cluster": "Cybersecurity",
-   "topic": "What Is Zero Trust Security?",
-   "parent_video": "r1WpIpA4aUE",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 69,
-   "cluster": "Cybersecurity",
-   "topic": "What Is a Firewall?",
-   "parent_video": null,
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 70,
-   "cluster": "Cybersecurity",
-   "topic": "What Is Social Engineering?",
-   "parent_video": null,
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 71,
-   "cluster": "Cybersecurity",
-   "topic": "What Is the Dark Web?",
-   "parent_video": null,
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 72,
-   "cluster": "Cybersecurity",
-   "topic": "What Is a Data Breach?",
-   "parent_video": null,
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 73,
-   "cluster": "Blockchain & crypto",
-   "topic": "What Is Bitcoin?",
-   "parent_video": "FGsmuGl2b-A",
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 74,
-   "cluster": "Blockchain & crypto",
-   "topic": "What Is Ethereum?",
-   "parent_video": "FGsmuGl2b-A",
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 75,
-   "cluster": "Blockchain & crypto",
-   "topic": "What Is a Smart Contract?",
-   "parent_video": "FGsmuGl2b-A",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 76,
-   "cluster": "Blockchain & crypto",
-   "topic": "What Is a Crypto Wallet?",
-   "parent_video": "FGsmuGl2b-A",
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 77,
-   "cluster": "Blockchain & crypto",
-   "topic": "What Is a Stablecoin?",
-   "parent_video": "FGsmuGl2b-A",
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 78,
-   "cluster": "Blockchain & crypto",
-   "topic": "What Is Bitcoin Mining?",
-   "parent_video": "FGsmuGl2b-A",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 79,
-   "cluster": "Blockchain & crypto",
-   "topic": "What Is Web3?",
-   "parent_video": "FGsmuGl2b-A",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 80,
-   "cluster": "Blockchain & crypto",
-   "topic": "What Is an NFT?",
-   "parent_video": "FGsmuGl2b-A",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 81,
-   "cluster": "Blockchain & crypto",
-   "topic": "What Is a CBDC (Central Bank Digital Currency)?",
-   "parent_video": "FGsmuGl2b-A",
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 82,
-   "cluster": "Money & economy",
-   "topic": "What Is Inflation?",
-   "parent_video": null,
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 83,
-   "cluster": "Money & economy",
-   "topic": "What Is a Recession?",
-   "parent_video": null,
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 84,
-   "cluster": "Money & economy",
-   "topic": "What Is the Federal Reserve?",
-   "parent_video": null,
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 85,
-   "cluster": "Money & economy",
-   "topic": "What Is an Interest Rate?",
-   "parent_video": null,
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 86,
-   "cluster": "Money & economy",
-   "topic": "What Is GDP?",
-   "parent_video": null,
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 87,
-   "cluster": "Money & economy",
-   "topic": "What Is a Tariff?",
-   "parent_video": null,
-   "flags": [
-    "finance",
-    "verify-current"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 88,
-   "cluster": "Money & economy",
-   "topic": "What Is Compound Interest?",
-   "parent_video": null,
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 89,
-   "cluster": "Money & economy",
-   "topic": "What Is a Credit Score?",
-   "parent_video": null,
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 90,
-   "cluster": "Money & economy",
-   "topic": "What Is APR vs APY?",
-   "parent_video": null,
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 91,
-   "cluster": "Money & economy",
-   "topic": "What Is an Index Fund?",
-   "parent_video": null,
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 92,
-   "cluster": "Money & economy",
-   "topic": "What Is an ETF?",
-   "parent_video": null,
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 93,
-   "cluster": "Money & economy",
-   "topic": "What Is the Stock Market?",
-   "parent_video": null,
-   "flags": [
-    "finance"
-   ],
-   "status": "queued"
-  },
-  {
-   "rank": 94,
-   "cluster": "Science & future tech",
-   "topic": "What Is a Qubit?",
-   "parent_video": "Zmd1ypWeRrg",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 95,
-   "cluster": "Science & future tech",
-   "topic": "What Is Quantum Entanglement?",
-   "parent_video": "Zmd1ypWeRrg",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 96,
-   "cluster": "Science & future tech",
-   "topic": "What Is a Semiconductor?",
-   "parent_video": "Zmd1ypWeRrg",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 97,
-   "cluster": "Science & future tech",
-   "topic": "What Is Moore's Law?",
-   "parent_video": "Zmd1ypWeRrg",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 98,
-   "cluster": "Science & future tech",
-   "topic": "What Is a Humanoid Robot?",
-   "parent_video": "qS5gbvZkuLw",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 99,
-   "cluster": "Science & future tech",
-   "topic": "What Is a Self-Driving Car?",
-   "parent_video": "vQCEZZe1QbQ",
-   "flags": [],
-   "status": "queued"
-  },
-  {
-   "rank": 100,
-   "cluster": "Science & future tech",
-   "topic": "What Is CRISPR?",
-   "parent_video": null,
-   "flags": [
-    "health"
-   ],
-   "status": "queued"
+  "published": [],
+  "rejected": [],
+  "backlog": [
+    {
+      "rank": 1,
+      "cluster": "Science & future tech",
+      "topic": "What Is RAM?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "ram",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 450000,
+      "keyword_difficulty": 26,
+      "opportunity": 41.83
+    },
+    {
+      "rank": 2,
+      "cluster": "Science & future tech",
+      "topic": "How Do Solar Panels Work?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "solar panel",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 246000,
+      "keyword_difficulty": 43,
+      "opportunity": 30.73
+    },
+    {
+      "rank": 3,
+      "cluster": "Science & future tech",
+      "topic": "What Is a Qubit?",
+      "parent_video": "Zmd1ypWeRrg",
+      "flags": [],
+      "status": "queued",
+      "keyword": "qubit",
+      "search_volume_us_google": 14800,
+      "keyword_difficulty": 31,
+      "opportunity": 28.77
+    },
+    {
+      "rank": 4,
+      "cluster": "Cloud & internet",
+      "topic": "What Is Fiber Internet?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "fiber internet",
+      "search_volume_us_google": 90500,
+      "keyword_difficulty": 47,
+      "opportunity": 26.27
+    },
+    {
+      "rank": 5,
+      "cluster": "Cloud & internet",
+      "topic": "What Is an API?",
+      "parent_video": "XaZ0N9LlI3k",
+      "flags": [],
+      "status": "queued",
+      "keyword": "api",
+      "search_volume_us_google": 135000,
+      "keyword_difficulty": 51,
+      "opportunity": 25.14
+    },
+    {
+      "rank": 6,
+      "cluster": "Cloud & internet",
+      "topic": "What Is a Data Center?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "data center",
+      "search_volume_us_google": 301000,
+      "keyword_difficulty": 55,
+      "opportunity": 24.65
+    },
+    {
+      "rank": 7,
+      "cluster": "AI in practice",
+      "topic": "What Is DeepSeek?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [
+        "verify-current"
+      ],
+      "status": "queued",
+      "keyword": "deepseek",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 1220000,
+      "keyword_difficulty": 67,
+      "opportunity": 20.08
+    },
+    {
+      "rank": 8,
+      "cluster": "AI big picture",
+      "topic": "What Is AGI (Artificial General Intelligence)?",
+      "parent_video": "6BASGInecME",
+      "flags": [],
+      "status": "queued",
+      "keyword": "agi",
+      "search_volume_us_google": 135000,
+      "keyword_difficulty": 64,
+      "opportunity": 18.47
+    },
+    {
+      "rank": 9,
+      "cluster": "Money & economy",
+      "topic": "What Is an HSA (Health Savings Account)?",
+      "parent_video": null,
+      "flags": [
+        "finance",
+        "health",
+        "verify-current"
+      ],
+      "status": "queued",
+      "keyword": "hsa",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 201000,
+      "keyword_difficulty": 66,
+      "opportunity": 18.03
+    },
+    {
+      "rank": 10,
+      "cluster": "Cloud & internet",
+      "topic": "What Is VoIP?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "voip",
+      "search_volume_us_google": 33100,
+      "keyword_difficulty": 63,
+      "opportunity": 16.72
+    },
+    {
+      "rank": 11,
+      "cluster": "AI in practice",
+      "topic": "What Is Agentic AI?",
+      "parent_video": "qS5gbvZkuLw",
+      "flags": [],
+      "status": "queued",
+      "keyword": "agentic ai",
+      "search_volume_us_google": 90500,
+      "keyword_difficulty": 73,
+      "opportunity": 13.38
+    },
+    {
+      "rank": 12,
+      "cluster": "Money & economy",
+      "topic": "What Is APR vs APY?",
+      "parent_video": null,
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "apr vs apy",
+      "search_volume_us_google": 8100,
+      "keyword_difficulty": 68,
+      "opportunity": 12.51
+    },
+    {
+      "rank": 13,
+      "cluster": "Cybersecurity",
+      "topic": "What Is a Passkey?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "passkey",
+      "search_volume_us_google": 60500,
+      "keyword_difficulty": 74,
+      "opportunity": 12.43
+    },
+    {
+      "rank": 14,
+      "cluster": "Money & economy",
+      "topic": "What Is an ETF?",
+      "parent_video": null,
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "etf",
+      "search_volume_us_google": 110000,
+      "keyword_difficulty": 76,
+      "opportunity": 12.1
+    },
+    {
+      "rank": 15,
+      "cluster": "Science & future tech",
+      "topic": "What Is a Semiconductor?",
+      "parent_video": "Zmd1ypWeRrg",
+      "flags": [],
+      "status": "queued",
+      "keyword": "semiconductor",
+      "search_volume_us_google": 60500,
+      "keyword_difficulty": 75,
+      "opportunity": 11.95
+    },
+    {
+      "rank": 16,
+      "cluster": "AI big picture",
+      "topic": "What Is Machine Learning Ops (MLOps)?",
+      "parent_video": "dbTkR1c-MNM",
+      "flags": [],
+      "status": "queued",
+      "keyword": "mlops",
+      "search_volume_us_google": 6600,
+      "keyword_difficulty": 69,
+      "opportunity": 11.84
+    },
+    {
+      "rank": 17,
+      "cluster": "AI in practice",
+      "topic": "What Is an AI Chatbot?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "keyword": "ai chatbot",
+      "search_volume_us_google": 2240000,
+      "keyword_difficulty": 64,
+      "opportunity": 11.43
+    },
+    {
+      "rank": 18,
+      "cluster": "Cloud & internet",
+      "topic": "What Is 5G?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "5g",
+      "search_volume_us_google": 33100,
+      "keyword_difficulty": 75,
+      "opportunity": 11.3
+    },
+    {
+      "rank": 19,
+      "cluster": "How AI works",
+      "topic": "What Is a Neural Network?",
+      "parent_video": "vQCEZZe1QbQ",
+      "flags": [],
+      "status": "queued",
+      "keyword": "neural network",
+      "search_volume_us_google": 27100,
+      "keyword_difficulty": 75,
+      "opportunity": 11.08
+    },
+    {
+      "rank": 20,
+      "cluster": "Science & future tech",
+      "topic": "What Is CRISPR?",
+      "parent_video": null,
+      "flags": [
+        "health"
+      ],
+      "status": "queued",
+      "keyword": "crispr",
+      "search_volume_us_google": 60500,
+      "keyword_difficulty": 77,
+      "opportunity": 11.0
+    },
+    {
+      "rank": 21,
+      "cluster": "Science & future tech",
+      "topic": "What Is Augmented Reality (AR)?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "augmented reality",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 246000,
+      "keyword_difficulty": 80,
+      "opportunity": 10.78
+    },
+    {
+      "rank": 22,
+      "cluster": "Money & economy",
+      "topic": "What Is an Index Fund?",
+      "parent_video": null,
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "index fund",
+      "search_volume_us_google": 74000,
+      "keyword_difficulty": 78,
+      "opportunity": 10.71
+    },
+    {
+      "rank": 23,
+      "cluster": "AI in practice",
+      "topic": "What Is a Voice Clone?",
+      "parent_video": "6TIh30X5O-8",
+      "flags": [],
+      "status": "queued",
+      "keyword": "voice cloning",
+      "search_volume_us_google": 6600,
+      "keyword_difficulty": 72,
+      "opportunity": 10.69
+    },
+    {
+      "rank": 24,
+      "cluster": "Science & future tech",
+      "topic": "What Is an Electric Vehicle (EV)?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "electric vehicle",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 201000,
+      "keyword_difficulty": 80,
+      "opportunity": 10.61
+    },
+    {
+      "rank": 25,
+      "cluster": "Money & economy",
+      "topic": "What Is an Interest Rate?",
+      "parent_video": null,
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "interest rate",
+      "search_volume_us_google": 165000,
+      "keyword_difficulty": null,
+      "opportunity": 10.43
+    },
+    {
+      "rank": 26,
+      "cluster": "Money & economy",
+      "topic": "What Is the Federal Reserve?",
+      "parent_video": null,
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "federal reserve",
+      "search_volume_us_google": 90500,
+      "keyword_difficulty": 79,
+      "opportunity": 10.41
+    },
+    {
+      "rank": 27,
+      "cluster": "How AI works",
+      "topic": "What Is a Token in AI?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [],
+      "status": "queued",
+      "keyword": "ai tokens",
+      "search_volume_us_google": 6600,
+      "keyword_difficulty": 74,
+      "opportunity": 9.93
+    },
+    {
+      "rank": 28,
+      "cluster": "Money & economy",
+      "topic": "What Is a 401(k)?",
+      "parent_video": null,
+      "flags": [
+        "finance",
+        "verify-current"
+      ],
+      "status": "queued",
+      "keyword": "401k",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 301000,
+      "keyword_difficulty": 82,
+      "opportunity": 9.86
+    },
+    {
+      "rank": 29,
+      "cluster": "AI big picture",
+      "topic": "What Is AI Alignment?",
+      "parent_video": "uTL2rqtoqBY",
+      "flags": [],
+      "status": "queued",
+      "keyword": "ai alignment",
+      "search_volume_us_google": 1900,
+      "keyword_difficulty": 70,
+      "opportunity": 9.84
+    },
+    {
+      "rank": 30,
+      "cluster": "How AI works",
+      "topic": "What Is Reinforcement Learning?",
+      "parent_video": "dbTkR1c-MNM",
+      "flags": [],
+      "status": "queued",
+      "keyword": "reinforcement learning",
+      "search_volume_us_google": 12100,
+      "keyword_difficulty": 76,
+      "opportunity": 9.8
+    },
+    {
+      "rank": 31,
+      "cluster": "Money & economy",
+      "topic": "What Is Compound Interest?",
+      "parent_video": null,
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "compound interest",
+      "search_volume_us_google": 60500,
+      "keyword_difficulty": null,
+      "opportunity": 9.56
+    },
+    {
+      "rank": 32,
+      "cluster": "Money & economy",
+      "topic": "What Is a Tariff?",
+      "parent_video": null,
+      "flags": [
+        "finance",
+        "verify-current"
+      ],
+      "status": "queued",
+      "keyword": "tariff",
+      "search_volume_us_google": 301000,
+      "keyword_difficulty": 83,
+      "opportunity": 9.31
+    },
+    {
+      "rank": 33,
+      "cluster": "Cloud & internet",
+      "topic": "What Is Wi-Fi 7?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [
+        "verify-current"
+      ],
+      "status": "queued",
+      "keyword": "wifi 7",
+      "search_volume_us_google": 22200,
+      "keyword_difficulty": 79,
+      "opportunity": 9.13
+    },
+    {
+      "rank": 34,
+      "cluster": "Money & economy",
+      "topic": "What Is a High-Yield Savings Account?",
+      "parent_video": null,
+      "flags": [
+        "finance",
+        "verify-current"
+      ],
+      "status": "queued",
+      "keyword": "high yield savings account",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 1220000,
+      "keyword_difficulty": 85,
+      "opportunity": 9.13
+    },
+    {
+      "rank": 35,
+      "cluster": "Science & future tech",
+      "topic": "What Is a Humanoid Robot?",
+      "parent_video": "qS5gbvZkuLw",
+      "flags": [],
+      "status": "queued",
+      "keyword": "humanoid robot",
+      "search_volume_us_google": 60500,
+      "keyword_difficulty": 81,
+      "opportunity": 9.09
+    },
+    {
+      "rank": 36,
+      "cluster": "AI big picture",
+      "topic": "What Is the Turing Test?",
+      "parent_video": "6BASGInecME",
+      "flags": [],
+      "status": "queued",
+      "keyword": "turing test",
+      "search_volume_us_google": 33100,
+      "keyword_difficulty": null,
+      "opportunity": 9.04
+    },
+    {
+      "rank": 37,
+      "cluster": "Science & future tech",
+      "topic": "What Is Moore's Law?",
+      "parent_video": "Zmd1ypWeRrg",
+      "flags": [],
+      "status": "queued",
+      "keyword": "moore's law",
+      "search_volume_us_google": 33100,
+      "keyword_difficulty": null,
+      "opportunity": 9.04
+    },
+    {
+      "rank": 38,
+      "cluster": "Science & future tech",
+      "topic": "What Is a Self-Driving Car?",
+      "parent_video": "vQCEZZe1QbQ",
+      "flags": [],
+      "status": "queued",
+      "keyword": "self driving car",
+      "search_volume_us_google": 33100,
+      "keyword_difficulty": null,
+      "opportunity": 9.04
+    },
+    {
+      "rank": 39,
+      "cluster": "Cloud & internet",
+      "topic": "What Is Bluetooth?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "bluetooth",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 201000,
+      "keyword_difficulty": 83,
+      "opportunity": 9.02
+    },
+    {
+      "rank": 40,
+      "cluster": "AI in practice",
+      "topic": "What Is MCP (Model Context Protocol)?",
+      "parent_video": "qS5gbvZkuLw",
+      "flags": [],
+      "status": "queued",
+      "keyword": "model context protocol",
+      "search_volume_us_google": 12100,
+      "keyword_difficulty": 78,
+      "opportunity": 8.98
+    },
+    {
+      "rank": 41,
+      "cluster": "AI big picture",
+      "topic": "What Is an AI Data Center?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "ai data center",
+      "search_volume_us_google": 49500,
+      "keyword_difficulty": 81,
+      "opportunity": 8.92
+    },
+    {
+      "rank": 42,
+      "cluster": "AI in practice",
+      "topic": "What Is AI Search?",
+      "parent_video": "fbiNBKmWphw",
+      "flags": [],
+      "status": "queued",
+      "keyword": "ai search",
+      "search_volume_us_google": 27100,
+      "keyword_difficulty": 80,
+      "opportunity": 8.87
+    },
+    {
+      "rank": 43,
+      "cluster": "AI big picture",
+      "topic": "What Is an AI Chip?",
+      "parent_video": "vQCEZZe1QbQ",
+      "flags": [],
+      "status": "queued",
+      "keyword": "ai chip",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": 76,
+      "opportunity": 8.74
+    },
+    {
+      "rank": 44,
+      "cluster": "Blockchain & crypto",
+      "topic": "What Is Ethereum?",
+      "parent_video": "FGsmuGl2b-A",
+      "flags": [
+        "finance",
+        "volume-missing"
+      ],
+      "status": "queued",
+      "keyword": "ethereum",
+      "search_volume_us_google": null,
+      "keyword_difficulty": null,
+      "opportunity": 8.6
+    },
+    {
+      "rank": 45,
+      "cluster": "AI in practice",
+      "topic": "What Is Google AI Overview?",
+      "parent_video": "fbiNBKmWphw",
+      "flags": [
+        "verify-current"
+      ],
+      "status": "queued",
+      "keyword": "ai overview",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 201000,
+      "keyword_difficulty": 84,
+      "opportunity": 8.49
+    },
+    {
+      "rank": 46,
+      "cluster": "Money & economy",
+      "topic": "What Is an LLC?",
+      "parent_video": null,
+      "flags": [
+        "finance",
+        "legal"
+      ],
+      "status": "queued",
+      "keyword": "llc",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 201000,
+      "keyword_difficulty": 84,
+      "opportunity": 8.49
+    },
+    {
+      "rank": 47,
+      "cluster": "Money & economy",
+      "topic": "What Is Inflation?",
+      "parent_video": null,
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "inflation",
+      "search_volume_us_google": 165000,
+      "keyword_difficulty": 84,
+      "opportunity": 8.35
+    },
+    {
+      "rank": 48,
+      "cluster": "AI in practice",
+      "topic": "What Is Meta AI?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [
+        "verify-current"
+      ],
+      "status": "queued",
+      "keyword": "meta ai",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 301000,
+      "keyword_difficulty": 85,
+      "opportunity": 8.22
+    },
+    {
+      "rank": 49,
+      "cluster": "How AI works",
+      "topic": "What Is Natural Language Processing (NLP)?",
+      "parent_video": "6BASGInecME",
+      "flags": [],
+      "status": "queued",
+      "keyword": "natural language processing",
+      "search_volume_us_google": 8100,
+      "keyword_difficulty": 79,
+      "opportunity": 8.21
+    },
+    {
+      "rank": 50,
+      "cluster": "AI in practice",
+      "topic": "What Is RPA (Robotic Process Automation)?",
+      "parent_video": "XaZ0N9LlI3k",
+      "flags": [],
+      "status": "queued",
+      "keyword": "robotic process automation",
+      "search_volume_us_google": 5400,
+      "keyword_difficulty": 78,
+      "opportunity": 8.21
+    },
+    {
+      "rank": 51,
+      "cluster": "How AI works",
+      "topic": "What Is AI Reasoning (Chain of Thought)?",
+      "parent_video": "3lcj5Z5Ve9o",
+      "flags": [],
+      "status": "queued",
+      "keyword": "chain of thought",
+      "search_volume_us_google": 2400,
+      "keyword_difficulty": 76,
+      "opportunity": 8.11
+    },
+    {
+      "rank": 52,
+      "cluster": "Cloud & internet",
+      "topic": "What Is IaaS vs PaaS vs SaaS?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "iaas vs paas vs saas",
+      "search_volume_us_google": 2400,
+      "keyword_difficulty": 76,
+      "opportunity": 8.11
+    },
+    {
+      "rank": 53,
+      "cluster": "Cloud & internet",
+      "topic": "What Is DNS?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "dns",
+      "search_volume_us_google": 110000,
+      "keyword_difficulty": 84,
+      "opportunity": 8.07
+    },
+    {
+      "rank": 54,
+      "cluster": "How AI works",
+      "topic": "What Is AI Training vs Inference?",
+      "parent_video": "dbTkR1c-MNM",
+      "flags": [],
+      "status": "queued",
+      "keyword": "ai inference",
+      "search_volume_us_google": 2900,
+      "keyword_difficulty": 77,
+      "opportunity": 7.96
+    },
+    {
+      "rank": 55,
+      "cluster": "How AI works",
+      "topic": "What Is a Diffusion Model?",
+      "parent_video": "CN3i30v9nZc",
+      "flags": [],
+      "status": "queued",
+      "keyword": "diffusion model",
+      "search_volume_us_google": 8100,
+      "keyword_difficulty": 80,
+      "opportunity": 7.82
+    },
+    {
+      "rank": 56,
+      "cluster": "Blockchain & crypto",
+      "topic": "What Is a Stablecoin?",
+      "parent_video": "FGsmuGl2b-A",
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "stablecoin",
+      "search_volume_us_google": 33100,
+      "keyword_difficulty": 83,
+      "opportunity": 7.68
+    },
+    {
+      "rank": 57,
+      "cluster": "Money & economy",
+      "topic": "What Is a Credit Score?",
+      "parent_video": null,
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "credit score",
+      "search_volume_us_google": 301000,
+      "keyword_difficulty": 86,
+      "opportunity": 7.67
+    },
+    {
+      "rank": 58,
+      "cluster": "Blockchain & crypto",
+      "topic": "What Is an NFT?",
+      "parent_video": "FGsmuGl2b-A",
+      "flags": [],
+      "status": "queued",
+      "keyword": "nft",
+      "search_volume_us_google": 60500,
+      "keyword_difficulty": 84,
+      "opportunity": 7.65
+    },
+    {
+      "rank": 59,
+      "cluster": "AI in practice",
+      "topic": "What Is Vibe Coding?",
+      "parent_video": "3lcj5Z5Ve9o",
+      "flags": [
+        "trending"
+      ],
+      "status": "queued",
+      "keyword": "vibe coding",
+      "search_volume_us_google": 110000,
+      "keyword_difficulty": 85,
+      "opportunity": 7.56
+    },
+    {
+      "rank": 60,
+      "cluster": "Blockchain & crypto",
+      "topic": "What Is Cryptocurrency?",
+      "parent_video": "FGsmuGl2b-A",
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "cryptocurrency",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 246000,
+      "keyword_difficulty": 86,
+      "opportunity": 7.55
+    },
+    {
+      "rank": 61,
+      "cluster": "How AI works",
+      "topic": "What Is a Small Language Model?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [],
+      "status": "queued",
+      "keyword": "small language model",
+      "search_volume_us_google": 2900,
+      "keyword_difficulty": null,
+      "opportunity": 6.92
+    },
+    {
+      "rank": 62,
+      "cluster": "Cybersecurity",
+      "topic": "What Is Cybersecurity?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "cybersecurity",
+      "search_volume_us_google": 450000,
+      "keyword_difficulty": 88,
+      "opportunity": 6.78
+    },
+    {
+      "rank": 63,
+      "cluster": "Cybersecurity",
+      "topic": "What Is the Dark Web?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "dark web",
+      "search_volume_us_google": 165000,
+      "keyword_difficulty": 87,
+      "opportunity": 6.78
+    },
+    {
+      "rank": 64,
+      "cluster": "AI in practice",
+      "topic": "What Is AI Image Generation?",
+      "parent_video": "CN3i30v9nZc",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "keyword": "ai image generator",
+      "search_volume_us_google": 673000,
+      "keyword_difficulty": 77,
+      "opportunity": 6.7
+    },
+    {
+      "rank": 65,
+      "cluster": "AI in practice",
+      "topic": "What Is a Deepfake?",
+      "parent_video": "6TIh30X5O-8",
+      "flags": [],
+      "status": "queued",
+      "keyword": "deepfake",
+      "search_volume_us_google": 60500,
+      "keyword_difficulty": 86,
+      "opportunity": 6.69
+    },
+    {
+      "rank": 66,
+      "cluster": "Money & economy",
+      "topic": "What Is a Roth IRA?",
+      "parent_video": null,
+      "flags": [
+        "finance",
+        "verify-current"
+      ],
+      "status": "queued",
+      "keyword": "roth ira",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 368000,
+      "keyword_difficulty": 88,
+      "opportunity": 6.68
+    },
+    {
+      "rank": 67,
+      "cluster": "Cybersecurity",
+      "topic": "What Is Social Engineering?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "social engineering",
+      "search_volume_us_google": 14800,
+      "keyword_difficulty": 84,
+      "opportunity": 6.67
+    },
+    {
+      "rank": 68,
+      "cluster": "Cloud & internet",
+      "topic": "What Is SaaS?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "saas",
+      "search_volume_us_google": 90500,
+      "keyword_difficulty": 87,
+      "opportunity": 6.44
+    },
+    {
+      "rank": 69,
+      "cluster": "Money & economy",
+      "topic": "What Is a Recession?",
+      "parent_video": null,
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "recession",
+      "search_volume_us_google": 90500,
+      "keyword_difficulty": 87,
+      "opportunity": 6.44
+    },
+    {
+      "rank": 70,
+      "cluster": "Cloud & internet",
+      "topic": "What Is a Webhook?",
+      "parent_video": "XaZ0N9LlI3k",
+      "flags": [],
+      "status": "queued",
+      "keyword": "webhook",
+      "search_volume_us_google": 18100,
+      "keyword_difficulty": 85,
+      "opportunity": 6.39
+    },
+    {
+      "rank": 71,
+      "cluster": "Science & future tech",
+      "topic": "What Is Quantum Entanglement?",
+      "parent_video": "Zmd1ypWeRrg",
+      "flags": [],
+      "status": "queued",
+      "keyword": "quantum entanglement",
+      "search_volume_us_google": 33100,
+      "keyword_difficulty": 86,
+      "opportunity": 6.33
+    },
+    {
+      "rank": 72,
+      "cluster": "How AI works",
+      "topic": "What Is RAG (Retrieval-Augmented Generation)?",
+      "parent_video": "6TIh30X5O-8",
+      "flags": [],
+      "status": "queued",
+      "keyword": "retrieval augmented generation",
+      "search_volume_us_google": 8100,
+      "keyword_difficulty": 84,
+      "opportunity": 6.25
+    },
+    {
+      "rank": 73,
+      "cluster": "How AI works",
+      "topic": "What Is Computer Vision?",
+      "parent_video": "vQCEZZe1QbQ",
+      "flags": [],
+      "status": "queued",
+      "keyword": "computer vision",
+      "search_volume_us_google": 8100,
+      "keyword_difficulty": 84,
+      "opportunity": 6.25
+    },
+    {
+      "rank": 74,
+      "cluster": "AI in practice",
+      "topic": "What Is No-Code Automation?",
+      "parent_video": "XaZ0N9LlI3k",
+      "flags": [],
+      "status": "queued",
+      "keyword": "no code automation",
+      "search_volume_us_google": 140,
+      "keyword_difficulty": 71,
+      "opportunity": 6.22
+    },
+    {
+      "rank": 75,
+      "cluster": "AI in practice",
+      "topic": "What Is Character AI?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [
+        "verify-current",
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "keyword": "character ai",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 3350000,
+      "keyword_difficulty": 81,
+      "opportunity": 6.2
+    },
+    {
+      "rank": 76,
+      "cluster": "Blockchain & crypto",
+      "topic": "What Is Web3?",
+      "parent_video": "FGsmuGl2b-A",
+      "flags": [],
+      "status": "queued",
+      "keyword": "web3",
+      "search_volume_us_google": 12100,
+      "keyword_difficulty": 85,
+      "opportunity": 6.12
+    },
+    {
+      "rank": 77,
+      "cluster": "Cloud & internet",
+      "topic": "What Is Starlink?",
+      "parent_video": null,
+      "flags": [
+        "verify-current",
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "keyword": "starlink",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 1220000,
+      "keyword_difficulty": 80,
+      "opportunity": 6.09
+    },
+    {
+      "rank": 78,
+      "cluster": "AI big picture",
+      "topic": "What Is AI Bias?",
+      "parent_video": "6BASGInecME",
+      "flags": [],
+      "status": "queued",
+      "keyword": "ai bias",
+      "search_volume_us_google": 2400,
+      "keyword_difficulty": 82,
+      "opportunity": 6.08
+    },
+    {
+      "rank": 79,
+      "cluster": "Cloud & internet",
+      "topic": "What Is a VPN?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [
+        "volume-missing"
+      ],
+      "status": "queued",
+      "keyword": "vpn",
+      "search_volume_us_google": null,
+      "keyword_difficulty": 86,
+      "opportunity": 6.02
+    },
+    {
+      "rank": 80,
+      "cluster": "Blockchain & crypto",
+      "topic": "What Is Bitcoin Mining?",
+      "parent_video": "FGsmuGl2b-A",
+      "flags": [
+        "volume-missing"
+      ],
+      "status": "queued",
+      "keyword": "bitcoin mining",
+      "search_volume_us_google": null,
+      "keyword_difficulty": 86,
+      "opportunity": 6.02
+    },
+    {
+      "rank": 81,
+      "cluster": "AI in practice",
+      "topic": "What Is a System Prompt?",
+      "parent_video": "3lcj5Z5Ve9o",
+      "flags": [],
+      "status": "queued",
+      "keyword": "system prompt",
+      "search_volume_us_google": 1000,
+      "keyword_difficulty": null,
+      "opportunity": 6.0
+    },
+    {
+      "rank": 82,
+      "cluster": "Cybersecurity",
+      "topic": "What Is Malware?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "malware",
+      "search_volume_us_google": 40500,
+      "keyword_difficulty": 87,
+      "opportunity": 5.99
+    },
+    {
+      "rank": 83,
+      "cluster": "Money & economy",
+      "topic": "What Is GDP?",
+      "parent_video": null,
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "gdp",
+      "search_volume_us_google": 90500,
+      "keyword_difficulty": 88,
+      "opportunity": 5.95
+    },
+    {
+      "rank": 84,
+      "cluster": "How AI works",
+      "topic": "What Is Multimodal AI?",
+      "parent_video": "fbiNBKmWphw",
+      "flags": [],
+      "status": "queued",
+      "keyword": "multimodal ai",
+      "search_volume_us_google": 3600,
+      "keyword_difficulty": 84,
+      "opportunity": 5.69
+    },
+    {
+      "rank": 85,
+      "cluster": "AI in practice",
+      "topic": "What Is AI Video Generation?",
+      "parent_video": "6TIh30X5O-8",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "keyword": "ai video generator",
+      "search_volume_us_google": 246000,
+      "keyword_difficulty": 79,
+      "opportunity": 5.66
+    },
+    {
+      "rank": 86,
+      "cluster": "Blockchain & crypto",
+      "topic": "What Is a Crypto Wallet?",
+      "parent_video": "FGsmuGl2b-A",
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "crypto wallet",
+      "search_volume_us_google": 22200,
+      "keyword_difficulty": 87,
+      "opportunity": 5.65
+    },
+    {
+      "rank": 87,
+      "cluster": "AI in practice",
+      "topic": "What Is Grok AI?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [
+        "verify-current",
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "keyword": "grok ai",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 823000,
+      "keyword_difficulty": 81,
+      "opportunity": 5.62
+    },
+    {
+      "rank": 88,
+      "cluster": "Blockchain & crypto",
+      "topic": "What Is Bitcoin?",
+      "parent_video": "FGsmuGl2b-A",
+      "flags": [
+        "finance",
+        "volume-missing"
+      ],
+      "status": "queued",
+      "keyword": "bitcoin",
+      "search_volume_us_google": null,
+      "keyword_difficulty": 87,
+      "opportunity": 5.59
+    },
+    {
+      "rank": 89,
+      "cluster": "How AI works",
+      "topic": "What Are Embeddings?",
+      "parent_video": "dbTkR1c-MNM",
+      "flags": [],
+      "status": "queued",
+      "keyword": "embeddings",
+      "search_volume_us_google": 1900,
+      "keyword_difficulty": 83,
+      "opportunity": 5.57
+    },
+    {
+      "rank": 90,
+      "cluster": "AI in practice",
+      "topic": "What Is Perplexity AI?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [
+        "verify-current"
+      ],
+      "status": "queued",
+      "keyword": "perplexity ai",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 301000,
+      "keyword_difficulty": 90,
+      "opportunity": 5.48
+    },
+    {
+      "rank": 91,
+      "cluster": "Cybersecurity",
+      "topic": "What Is Phishing?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "phishing",
+      "search_volume_us_google": 90500,
+      "keyword_difficulty": 89,
+      "opportunity": 5.45
+    },
+    {
+      "rank": 92,
+      "cluster": "Cybersecurity",
+      "topic": "What Is a Firewall?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "firewall",
+      "search_volume_us_google": 33100,
+      "keyword_difficulty": 88,
+      "opportunity": 5.42
+    },
+    {
+      "rank": 93,
+      "cluster": "How AI works",
+      "topic": "What Is an Open-Source AI Model?",
+      "parent_video": "dQhLhqSHyoA",
+      "flags": [],
+      "status": "queued",
+      "keyword": "open source ai",
+      "search_volume_us_google": 6600,
+      "keyword_difficulty": 86,
+      "opportunity": 5.35
+    },
+    {
+      "rank": 94,
+      "cluster": "How AI works",
+      "topic": "What Is a Transformer Model?",
+      "parent_video": "vQCEZZe1QbQ",
+      "flags": [],
+      "status": "queued",
+      "keyword": "transformer model",
+      "search_volume_us_google": 3600,
+      "keyword_difficulty": 85,
+      "opportunity": 5.33
+    },
+    {
+      "rank": 95,
+      "cluster": "Cloud & internet",
+      "topic": "What Is Cloud Storage?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "cloud storage",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 550000,
+      "keyword_difficulty": 91,
+      "opportunity": 5.17
+    },
+    {
+      "rank": 96,
+      "cluster": "How AI works",
+      "topic": "What Are AI Parameters?",
+      "parent_video": "dbTkR1c-MNM",
+      "flags": [],
+      "status": "queued",
+      "keyword": "ai parameters",
+      "search_volume_us_google": 170,
+      "keyword_difficulty": 77,
+      "opportunity": 5.13
+    },
+    {
+      "rank": 97,
+      "cluster": "AI big picture",
+      "topic": "What Is a GPU?",
+      "parent_video": "vQCEZZe1QbQ",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "keyword": "gpu",
+      "search_volume_us_google": 135000,
+      "keyword_difficulty": 81,
+      "opportunity": 4.88
+    },
+    {
+      "rank": 98,
+      "cluster": "AI in practice",
+      "topic": "What Is an AI Workflow?",
+      "parent_video": "XaZ0N9LlI3k",
+      "flags": [],
+      "status": "queued",
+      "keyword": "ai workflow",
+      "search_volume_us_google": 2900,
+      "keyword_difficulty": 86,
+      "opportunity": 4.85
+    },
+    {
+      "rank": 99,
+      "cluster": "Cybersecurity",
+      "topic": "What Is Zero Trust Security?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "zero trust",
+      "search_volume_us_google": 5400,
+      "keyword_difficulty": 87,
+      "opportunity": 4.85
+    },
+    {
+      "rank": 100,
+      "cluster": "Blockchain & crypto",
+      "topic": "What Is a CBDC (Central Bank Digital Currency)?",
+      "parent_video": "FGsmuGl2b-A",
+      "flags": [
+        "finance"
+      ],
+      "status": "queued",
+      "keyword": "cbdc",
+      "search_volume_us_google": 9900,
+      "keyword_difficulty": 88,
+      "opportunity": 4.79
+    },
+    {
+      "rank": 101,
+      "cluster": "AI big picture",
+      "topic": "What Is the EU AI Act?",
+      "parent_video": "6BASGInecME",
+      "flags": [
+        "verify-current"
+      ],
+      "status": "queued",
+      "keyword": "eu ai act",
+      "search_volume_us_google": 8100,
+      "keyword_difficulty": 88,
+      "opportunity": 4.69
+    },
+    {
+      "rank": 102,
+      "cluster": "Cybersecurity",
+      "topic": "What Is Encryption?",
+      "parent_video": "FGsmuGl2b-A",
+      "flags": [],
+      "status": "queued",
+      "keyword": "encryption",
+      "search_volume_us_google": 49500,
+      "keyword_difficulty": 90,
+      "opportunity": 4.69
+    },
+    {
+      "rank": 103,
+      "cluster": "Cybersecurity",
+      "topic": "What Is a Data Breach?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "data breach",
+      "search_volume_us_google": 40500,
+      "keyword_difficulty": 90,
+      "opportunity": 4.61
+    },
+    {
+      "rank": 104,
+      "cluster": "How AI works",
+      "topic": "What Is Fine-Tuning?",
+      "parent_video": "dbTkR1c-MNM",
+      "flags": [],
+      "status": "queued",
+      "keyword": "fine tuning",
+      "search_volume_us_google": 12100,
+      "keyword_difficulty": 89,
+      "opportunity": 4.49
+    },
+    {
+      "rank": 105,
+      "cluster": "Cybersecurity",
+      "topic": "What Is Ransomware?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "ransomware",
+      "search_volume_us_google": 22200,
+      "keyword_difficulty": 90,
+      "opportunity": 4.35
+    },
+    {
+      "rank": 106,
+      "cluster": "Cloud & internet",
+      "topic": "What Is Big Data?",
+      "parent_video": "dbTkR1c-MNM",
+      "flags": [],
+      "status": "queued",
+      "keyword": "big data",
+      "search_volume_us_google": 8100,
+      "keyword_difficulty": 89,
+      "opportunity": 4.3
+    },
+    {
+      "rank": 107,
+      "cluster": "Cybersecurity",
+      "topic": "What Is Multi-Factor Authentication (MFA)?",
+      "parent_video": null,
+      "flags": [],
+      "status": "queued",
+      "keyword": "multi factor authentication",
+      "search_volume_us_google": 60500,
+      "keyword_difficulty": 91,
+      "opportunity": 4.3
+    },
+    {
+      "rank": 108,
+      "cluster": "Blockchain & crypto",
+      "topic": "What Is a Smart Contract?",
+      "parent_video": "FGsmuGl2b-A",
+      "flags": [],
+      "status": "queued",
+      "keyword": "smart contract",
+      "search_volume_us_google": 2900,
+      "keyword_difficulty": 88,
+      "opportunity": 4.15
+    },
+    {
+      "rank": 109,
+      "cluster": "How AI works",
+      "topic": "What Is a Large Language Model (LLM)?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [],
+      "status": "queued",
+      "keyword": "large language model",
+      "search_volume_us_google": 33100,
+      "keyword_difficulty": 91,
+      "opportunity": 4.07
+    },
+    {
+      "rank": 110,
+      "cluster": "Cloud & internet",
+      "topic": "What Is a Database?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "database",
+      "search_volume_us_google": 33100,
+      "keyword_difficulty": 91,
+      "opportunity": 4.07
+    },
+    {
+      "rank": 111,
+      "cluster": "How AI works",
+      "topic": "What Is Synthetic Data?",
+      "parent_video": "dbTkR1c-MNM",
+      "flags": [],
+      "status": "queued",
+      "keyword": "synthetic data",
+      "search_volume_us_google": 2400,
+      "keyword_difficulty": 88,
+      "opportunity": 4.06
+    },
+    {
+      "rank": 112,
+      "cluster": "AI big picture",
+      "topic": "What Is Responsible AI?",
+      "parent_video": "uTL2rqtoqBY",
+      "flags": [],
+      "status": "queued",
+      "keyword": "responsible ai",
+      "search_volume_us_google": 1900,
+      "keyword_difficulty": 88,
+      "opportunity": 3.93
+    },
+    {
+      "rank": 113,
+      "cluster": "Cloud & internet",
+      "topic": "What Is an IP Address?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "keyword": "ip address",
+      "search_volume_us_google": 135000,
+      "keyword_difficulty": 85,
+      "opportunity": 3.85
+    },
+    {
+      "rank": 114,
+      "cluster": "Money & economy",
+      "topic": "What Is the S&P 500 (vs Dow & Nasdaq)?",
+      "parent_video": null,
+      "flags": [
+        "finance",
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "keyword": "sp 500",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 7480000,
+      "keyword_difficulty": 89,
+      "opportunity": 3.78
+    },
+    {
+      "rank": 115,
+      "cluster": "How AI works",
+      "topic": "What Is an AI Hallucination?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [],
+      "status": "queued",
+      "keyword": "ai hallucination",
+      "search_volume_us_google": 14800,
+      "keyword_difficulty": 91,
+      "opportunity": 3.75
+    },
+    {
+      "rank": 116,
+      "cluster": "Money & economy",
+      "topic": "What Is the Stock Market?",
+      "parent_video": null,
+      "flags": [
+        "finance",
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "keyword": "stock market",
+      "search_volume_us_google": 1220000,
+      "keyword_difficulty": 88,
+      "opportunity": 3.65
+    },
+    {
+      "rank": 117,
+      "cluster": "AI in practice",
+      "topic": "What Is a Custom GPT?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [],
+      "status": "queued",
+      "keyword": "custom gpt",
+      "search_volume_us_google": 3600,
+      "keyword_difficulty": 90,
+      "opportunity": 3.56
+    },
+    {
+      "rank": 118,
+      "cluster": "How AI works",
+      "topic": "What Is a Context Window?",
+      "parent_video": "JmJeyAKXF4U",
+      "flags": [],
+      "status": "queued",
+      "keyword": "context window",
+      "search_volume_us_google": 2400,
+      "keyword_difficulty": 91,
+      "opportunity": 3.04
+    },
+    {
+      "rank": 119,
+      "cluster": "Cloud & internet",
+      "topic": "What Is Serverless Computing?",
+      "parent_video": "r1WpIpA4aUE",
+      "flags": [],
+      "status": "queued",
+      "keyword": "serverless computing",
+      "search_volume_us_google": 590,
+      "keyword_difficulty": 90,
+      "opportunity": 2.77
+    },
+    {
+      "rank": 120,
+      "cluster": "AI in practice",
+      "topic": "What Is an AI Copilot?",
+      "parent_video": "qS5gbvZkuLw",
+      "flags": [],
+      "status": "queued",
+      "keyword": "ai copilot",
+      "search_volume_us_google": 27100,
+      "keyword_difficulty": 96,
+      "opportunity": 1.77
+    }
+  ],
+  "backlog_meta": {
+    "ranked": "2026-12-19",
+    "method": "opportunity = log10(US Google monthly volume) x (100 - keyword difficulty)/10; x0.5 when the head term is mostly navigational/tool-seeking",
+    "source": "SearchAtlas keyword research projects 15354939 and 15354940",
+    "caveats": [
+      "Volumes are Google web, not YouTube search",
+      "Difficulty is Google web difficulty; YouTube competition differs",
+      "Scheduler still caps finance topics at 1/week"
+    ]
   }
- ]
 }
