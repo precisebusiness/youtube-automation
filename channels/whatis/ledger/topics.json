@@ -5,20 +5,6 @@
     {
       "rank": 1,
       "cluster": "Science & future tech",
-      "topic": "What Is RAM?",
-      "parent_video": null,
-      "flags": [],
-      "status": "queued",
-      "keyword": "ram",
-      "added": "2026-12-19",
-      "source": "searchatlas-volume",
-      "search_volume_us_google": 450000,
-      "keyword_difficulty": 26,
-      "opportunity": 41.83
-    },
-    {
-      "rank": 2,
-      "cluster": "Science & future tech",
       "topic": "How Do Solar Panels Work?",
       "parent_video": null,
       "flags": [],
@@ -31,7 +17,7 @@
       "opportunity": 30.73
     },
     {
-      "rank": 3,
+      "rank": 2,
       "cluster": "Science & future tech",
       "topic": "What Is a Qubit?",
       "parent_video": "Zmd1ypWeRrg",
@@ -43,7 +29,7 @@
       "opportunity": 28.77
     },
     {
-      "rank": 4,
+      "rank": 3,
       "cluster": "Cloud & internet",
       "topic": "What Is Fiber Internet?",
       "parent_video": "r1WpIpA4aUE",
@@ -55,7 +41,7 @@
       "opportunity": 26.27
     },
     {
-      "rank": 5,
+      "rank": 4,
       "cluster": "Cloud & internet",
       "topic": "What Is an API?",
       "parent_video": "XaZ0N9LlI3k",
@@ -67,7 +53,7 @@
       "opportunity": 25.14
     },
     {
-      "rank": 6,
+      "rank": 5,
       "cluster": "Cloud & internet",
       "topic": "What Is a Data Center?",
       "parent_video": "r1WpIpA4aUE",
@@ -77,6 +63,22 @@
       "search_volume_us_google": 301000,
       "keyword_difficulty": 55,
       "opportunity": 24.65
+    },
+    {
+      "rank": 6,
+      "cluster": "Science & future tech",
+      "topic": "What Is RAM?",
+      "parent_video": null,
+      "flags": [
+        "ambiguous-keyword"
+      ],
+      "status": "queued",
+      "keyword": "ram",
+      "added": "2026-12-19",
+      "source": "searchatlas-volume",
+      "search_volume_us_google": 450000,
+      "keyword_difficulty": 26,
+      "opportunity": 20.91
     },
     {
       "rank": 7,
@@ -96,18 +98,6 @@
     },
     {
       "rank": 8,
-      "cluster": "AI big picture",
-      "topic": "What Is AGI (Artificial General Intelligence)?",
-      "parent_video": "6BASGInecME",
-      "flags": [],
-      "status": "queued",
-      "keyword": "agi",
-      "search_volume_us_google": 135000,
-      "keyword_difficulty": 64,
-      "opportunity": 18.47
-    },
-    {
-      "rank": 9,
       "cluster": "Money & economy",
       "topic": "What Is an HSA (Health Savings Account)?",
       "parent_video": null,
@@ -125,7 +115,7 @@
       "opportunity": 18.03
     },
     {
-      "rank": 10,
+      "rank": 9,
       "cluster": "Cloud & internet",
       "topic": "What Is VoIP?",
       "parent_video": "r1WpIpA4aUE",
@@ -137,7 +127,7 @@
       "opportunity": 16.72
     },
     {
-      "rank": 11,
+      "rank": 10,
       "cluster": "AI in practice",
       "topic": "What Is Agentic AI?",
       "parent_video": "qS5gbvZkuLw",
@@ -149,7 +139,7 @@
       "opportunity": 13.38
     },
     {
-      "rank": 12,
+      "rank": 11,
       "cluster": "Money & economy",
       "topic": "What Is APR vs APY?",
       "parent_video": null,
@@ -163,7 +153,7 @@
       "opportunity": 12.51
     },
     {
-      "rank": 13,
+      "rank": 12,
       "cluster": "Cybersecurity",
       "topic": "What Is a Passkey?",
       "parent_video": null,
@@ -175,7 +165,7 @@
       "opportunity": 12.43
     },
     {
-      "rank": 14,
+      "rank": 13,
       "cluster": "Money & economy",
       "topic": "What Is an ETF?",
       "parent_video": null,
@@ -189,7 +179,7 @@
       "opportunity": 12.1
     },
     {
-      "rank": 15,
+      "rank": 14,
       "cluster": "Science & future tech",
       "topic": "What Is a Semiconductor?",
       "parent_video": "Zmd1ypWeRrg",
@@ -201,7 +191,7 @@
       "opportunity": 11.95
     },
     {
-      "rank": 16,
+      "rank": 15,
       "cluster": "AI big picture",
       "topic": "What Is Machine Learning Ops (MLOps)?",
       "parent_video": "dbTkR1c-MNM",
@@ -213,7 +203,7 @@
       "opportunity": 11.84
     },
     {
-      "rank": 17,
+      "rank": 16,
       "cluster": "AI in practice",
       "topic": "What Is an AI Chatbot?",
       "parent_video": "JmJeyAKXF4U",
@@ -227,7 +217,7 @@
       "opportunity": 11.43
     },
     {
-      "rank": 18,
+      "rank": 17,
       "cluster": "Cloud & internet",
       "topic": "What Is 5G?",
       "parent_video": "r1WpIpA4aUE",
@@ -239,7 +229,7 @@
       "opportunity": 11.3
     },
     {
-      "rank": 19,
+      "rank": 18,
       "cluster": "How AI works",
       "topic": "What Is a Neural Network?",
       "parent_video": "vQCEZZe1QbQ",
@@ -251,7 +241,7 @@
       "opportunity": 11.08
     },
     {
-      "rank": 20,
+      "rank": 19,
       "cluster": "Science & future tech",
       "topic": "What Is CRISPR?",
       "parent_video": null,
@@ -265,7 +255,7 @@
       "opportunity": 11.0
     },
     {
-      "rank": 21,
+      "rank": 20,
       "cluster": "Science & future tech",
       "topic": "What Is Augmented Reality (AR)?",
       "parent_video": null,
@@ -279,7 +269,7 @@
       "opportunity": 10.78
     },
     {
-      "rank": 22,
+      "rank": 21,
       "cluster": "Money & economy",
       "topic": "What Is an Index Fund?",
       "parent_video": null,
@@ -293,7 +283,7 @@
       "opportunity": 10.71
     },
     {
-      "rank": 23,
+      "rank": 22,
       "cluster": "AI in practice",
       "topic": "What Is a Voice Clone?",
       "parent_video": "6TIh30X5O-8",
@@ -305,7 +295,7 @@
       "opportunity": 10.69
     },
     {
-      "rank": 24,
+      "rank": 23,
       "cluster": "Science & future tech",
       "topic": "What Is an Electric Vehicle (EV)?",
       "parent_video": null,
@@ -319,7 +309,7 @@
       "opportunity": 10.61
     },
     {
-      "rank": 25,
+      "rank": 24,
       "cluster": "Money & economy",
       "topic": "What Is an Interest Rate?",
       "parent_video": null,
@@ -333,7 +323,7 @@
       "opportunity": 10.43
     },
     {
-      "rank": 26,
+      "rank": 25,
       "cluster": "Money & economy",
       "topic": "What Is the Federal Reserve?",
       "parent_video": null,
@@ -347,7 +337,7 @@
       "opportunity": 10.41
     },
     {
-      "rank": 27,
+      "rank": 26,
       "cluster": "How AI works",
       "topic": "What Is a Token in AI?",
       "parent_video": "JmJeyAKXF4U",
@@ -359,7 +349,7 @@
       "opportunity": 9.93
     },
     {
-      "rank": 28,
+      "rank": 27,
       "cluster": "Money & economy",
       "topic": "What Is a 401(k)?",
       "parent_video": null,
@@ -376,7 +366,7 @@
       "opportunity": 9.86
     },
     {
-      "rank": 29,
+      "rank": 28,
       "cluster": "AI big picture",
       "topic": "What Is AI Alignment?",
       "parent_video": "uTL2rqtoqBY",
@@ -388,7 +378,7 @@
       "opportunity": 9.84
     },
     {
-      "rank": 30,
+      "rank": 29,
       "cluster": "How AI works",
       "topic": "What Is Reinforcement Learning?",
       "parent_video": "dbTkR1c-MNM",
@@ -400,7 +390,7 @@
       "opportunity": 9.8
     },
     {
-      "rank": 31,
+      "rank": 30,
       "cluster": "Money & economy",
       "topic": "What Is Compound Interest?",
       "parent_video": null,
@@ -414,7 +404,7 @@
       "opportunity": 9.56
     },
     {
-      "rank": 32,
+      "rank": 31,
       "cluster": "Money & economy",
       "topic": "What Is a Tariff?",
       "parent_video": null,
@@ -427,6 +417,20 @@
       "search_volume_us_google": 301000,
       "keyword_difficulty": 83,
       "opportunity": 9.31
+    },
+    {
+      "rank": 32,
+      "cluster": "AI big picture",
+      "topic": "What Is AGI (Artificial General Intelligence)?",
+      "parent_video": "6BASGInecME",
+      "flags": [
+        "ambiguous-keyword"
+      ],
+      "status": "queued",
+      "keyword": "agi",
+      "search_volume_us_google": 135000,
+      "keyword_difficulty": 64,
+      "opportunity": 9.23
     },
     {
       "rank": 33,
@@ -1588,7 +1592,8 @@
     "caveats": [
       "Volumes are Google web, not YouTube search",
       "Difficulty is Google web difficulty; YouTube competition differs",
-      "Scheduler still caps finance topics at 1/week"
+      "Scheduler still caps finance topics at 1/week",
+      "ambiguous-keyword: volume shared with other meanings (Ram trucks; AGI = adjusted gross income), score halved"
     ]
   }
 }
