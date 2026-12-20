@@ -16,3 +16,6 @@ Full procedure: `docs/RUNBOOK.md`. Story structures: `docs/FORMATS.md`. Keywords
 
 This repo is public because YouTube (via Zapier) pulls each video from its release URL. Release files are
 deleted after upload. No keys or secrets are ever committed here.
+
+## Uploading
+GitHub Actions uploads each video with your own Google Cloud project: one-time setup in docs/SETUP_YOUTUBE_API.md, flow in publisher/ and .github/workflows/youtube-upload.yml.

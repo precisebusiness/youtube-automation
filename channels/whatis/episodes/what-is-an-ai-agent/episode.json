@@ -1,224 +1,228 @@
 {
- "slug": "what-is-an-ai-agent",
- "title": "What Is an AI Agent?",
- "structure": "myth-buster",
- "style": {
-  "title_layout": "center",
-  "motif": "orbs",
-  "captions": "outline",
-  "transition": "rise",
-  "progress": "none",
-  "brand_pos": "tr",
-  "palette_index": 1,
-  "palette": {
-   "bg": "#F7F4EC",
-   "fg": "#14161A",
-   "muted": "#6B7280",
-   "card": "#FFFFFF",
-   "accent": "#E85D04",
-   "accent2": "#2A9D8F"
-  }
- },
- "original_angle": "Consultant vs contractor: a chatbot advises, an agent is handed the keys. The model can be identical; what changes is tools plus permission to keep going in a loop, which is also why agents fail more expensively.",
- "thumb_text": "Chatbot or agent",
- "thumb_mark": "AI",
- "scenes": [
-  {
-   "type": "title",
-   "kicker": "WHAT IS",
-   "title": "An AI Agent?",
-   "subtitle": "Why it's not just a smarter chatbot",
-   "narration": "What is an AI agent? It's not just a smarter chatbot, and the real difference has nothing to do with how smart it is."
+  "slug": "what-is-an-ai-agent",
+  "title": "What Is an AI Agent?",
+  "structure": "myth-buster",
+  "style": {
+    "title_layout": "center",
+    "motif": "orbs",
+    "captions": "outline",
+    "transition": "rise",
+    "progress": "none",
+    "brand_pos": "tr",
+    "palette_index": 1,
+    "palette": {
+      "bg": "#F7F4EC",
+      "fg": "#14161A",
+      "muted": "#6B7280",
+      "card": "#FFFFFF",
+      "accent": "#E85D04",
+      "accent2": "#2A9D8F"
+    }
   },
-  {
-   "type": "bullets",
-   "heading": "The common picture",
-   "items": [
-    "It's a chatbot with a better brain",
-    "It thinks for itself like a person",
-    "It just works, with no setup"
-   ],
-   "narration": "A lot of people picture an AI agent as a chatbot with a better brain, something that thinks for itself, like a person. That picture is mostly wrong. And it definitely doesn't just work out of the box: someone has to decide which tools it gets, and what it's allowed to do."
-  },
-  {
-   "type": "definition",
-   "term": "AI agent",
-   "definition": "Software that's given a goal, plus tools, and keeps acting step by step until the goal is done.",
-   "narration": "Here's what an agent actually is. It's software that's given a goal and a set of tools, and then keeps taking actions, step by step, until that goal is done. The key words are tools and keeps going. The brain inside is usually a large language model, the same kind of AI that powers today's chatbots."
-  },
-  {
-   "type": "compare",
-   "heading": "Consultant vs contractor",
-   "left": "Chatbot",
-   "right": "AI agent",
-   "rows": [
-    [
-     "Gives advice",
-     "Does the work"
+  "original_angle": "Consultant vs contractor: a chatbot advises, an agent is handed the keys. The model can be identical; what changes is tools plus permission to keep going in a loop, which is also why agents fail more expensively.",
+  "thumb_text": "Chatbot or agent",
+  "thumb_mark": "AI",
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "WHAT IS",
+      "title": "An AI Agent?",
+      "subtitle": "Why it's not just a smarter chatbot",
+      "narration": "What is an AI agent? It's not just a smarter chatbot, and the real difference has nothing to do with how smart it is."
+    },
+    {
+      "type": "bullets",
+      "heading": "The common picture",
+      "items": [
+        "It's a chatbot with a better brain",
+        "It thinks for itself like a person",
+        "It just works, with no setup"
+      ],
+      "narration": "A lot of people picture an AI agent as a chatbot with a better brain, something that thinks for itself, like a person. That picture is mostly wrong. And it definitely doesn't just work out of the box: someone has to decide which tools it gets, and what it's allowed to do."
+    },
+    {
+      "type": "definition",
+      "term": "AI agent",
+      "definition": "Software that's given a goal, plus tools, and keeps acting step by step until the goal is done.",
+      "narration": "Here's what an agent actually is. It's software that's given a goal and a set of tools, and then keeps taking actions, step by step, until that goal is done. The key words are tools and keeps going. The brain inside is usually a large language model, the same kind of AI that powers today's chatbots."
+    },
+    {
+      "type": "compare",
+      "heading": "Consultant vs contractor",
+      "left": "Chatbot",
+      "right": "AI agent",
+      "rows": [
+        [
+          "Gives advice",
+          "Does the work"
+        ],
+        [
+          "One answer, then waits",
+          "Loops until finished"
+        ],
+        [
+          "You take the action",
+          "It takes the action"
+        ],
+        [
+          "Mistakes stay on screen",
+          "Mistakes hit real systems"
+        ]
+      ],
+      "narration": "Picture two people you might hire. A chatbot is a consultant. You ask, it advises, and then you go do the work. An agent is a contractor you hand the keys to. It doesn't just tell you what to do. It goes and does it, and keeps going until it's finished. That also means its mistakes don't stay on your screen. They land in your inbox, your calendar, or your bank account."
+    },
+    {
+      "type": "steps",
+      "heading": "The agent loop",
+      "items": [
+        "Look at the goal and what's happened so far",
+        "Pick a tool and take one action",
+        "Check the result",
+        "Repeat until done or stuck"
+      ],
+      "narration": "Under the hood, most agents run some version of the same loop. First, it looks at the goal and everything that's happened so far. Second, it picks a tool, like search, email, or a spreadsheet, and takes one action. Third, it checks the result. Then it repeats, until the job is done, or it gets stuck and asks you."
+    },
+    {
+      "type": "steps",
+      "heading": "Example: \"Move my Thursday meetings\"",
+      "items": [
+        "Reads your calendar",
+        "Emails each attendee",
+        "Waits for replies",
+        "Books the new times"
+      ],
+      "narration": "Here's an example. Say you tell an agent, move my Thursday meetings to Friday. It reads your calendar. It emails each attendee with new times. It waits for the replies, and then it books the slots that work. A chatbot would have written you a polite email draft. The agent actually sends it, which is great, right up until it emails the wrong person."
+    },
+    {
+      "type": "stat",
+      "value": 40,
+      "suffix": "%",
+      "label": "of enterprise apps predicted (Aug 2025) to include task-specific AI agents by end of 2026, up from <5%",
+      "source": "Gartner forecast, August 2025",
+      "narration": "Back in August twenty twenty-five, Gartner predicted that up to forty percent of enterprise apps would include task-specific AI agents by the end of twenty twenty-six, up from less than five percent in twenty twenty-five.",
+      "prefix": "Up to "
+    },
+    {
+      "type": "stat",
+      "value": 40,
+      "prefix": "Over ",
+      "suffix": "%",
+      "label": "of agentic AI projects Gartner expects to be canceled by end of 2027",
+      "source": "Gartner forecast, June 2025",
+      "narration": "But here's the other side. In June twenty twenty-five, Gartner also predicted that over forty percent of agentic AI projects will be canceled by the end of twenty twenty-seven, because of escalating costs, unclear business value, or inadequate risk controls. The more an agent is allowed to touch, the more a single mistake costs. So in our view, what an agent is allowed to do matters more than how smart it is."
+    },
+    {
+      "type": "bullets",
+      "heading": "Before you trust one",
+      "items": [
+        "What tools can it use?",
+        "What can it change without asking?",
+        "Where does a human approve?"
+      ],
+      "narration": "So before you trust any agent, ask three questions. What tools can it use? What can it change without asking you? And where does a human have to approve before it acts?"
+    },
+    {
+      "type": "outro",
+      "heading": "Recap",
+      "items": [
+        "Agent = goal + tools + a loop",
+        "Same brain, more permission",
+        "Check what it can touch"
+      ],
+      "cta": "Subscribe to What Is?",
+      "narration": "Quick recap. An agent is a goal, plus tools, plus a loop. The brain is the same kind of model a chatbot uses. What changes is the permission you hand it. So the smartest question isn't how clever it is, it's what it's allowed to touch. Subscribe for more three minute answers."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Gartner (Aug 26 2025) predicted up to 40% of enterprise apps will include task-specific AI agents by end of 2026, up from <5% in 2025",
+      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025"
+    },
+    {
+      "text": "Gartner (June 25 2025) predicted over 40% of agentic AI projects will be canceled by end of 2027 due to escalating costs, unclear business value or inadequate risk controls",
+      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+    },
+    {
+      "text": "An LLM agent runs tools in a loop to achieve a goal",
+      "source_url": "https://simonwillison.net/2025/Sep/18/agents"
+    },
+    {
+      "text": "Agents use external tools in a perception-reasoning-action cycle",
+      "source_url": "https://www.techtarget.com/searchenterpriseai/definition/AI-agents"
+    }
+  ],
+  "seo": {
+    "title": "AI Agent vs Chatbot: What's the Real Difference?",
+    "description": "AI agent vs chatbot: a chatbot advises, an agent acts. Both usually run on the same kind of AI model; the real difference is the tools and permission an agent is given to keep going until the job is done.\n\nNew to AI agents? Start with What Is an AI Agent? https://youtu.be/qS5gbvZkuLw\n\nChapters\n0:00 Intro\n0:31 What an AI agent actually is\n0:54 AI agent vs chatbot: consultant vs contractor\n1:29 The agent loop\n1:53 Example: rescheduling meetings\n2:15 What Gartner predicted\n3:02 3 questions before you trust one\n3:16 Recap\n\nSources\nGartner, Aug 2025: https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025\nGartner, Jun 2025: https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027\nSimon Willison, \"I think agents may have a definition\": https://simonwillison.net/2025/Sep/18/agents\nTechTarget, AI agents: https://www.techtarget.com/searchenterpriseai/definition/AI-agents\n\nNarrated with an AI voice clone of the channel owner.\n\nSubscribe for more 3-minute answers to the internet's most searched questions.\n\n#AIagents #ArtificialIntelligence #WhatIs",
+    "tags": [
+      "ai agent vs chatbot",
+      "chatbot vs ai agent",
+      "difference between ai agent and chatbot",
+      "ai agents",
+      "agentic ai",
+      "what is an ai agent",
+      "how ai agents work",
+      "ai agents explained",
+      "artificial intelligence",
+      "explained simply"
     ],
-    [
-     "One answer, then waits",
-     "Loops until finished"
-    ],
-    [
-     "You take the action",
-     "It takes the action"
-    ],
-    [
-     "Mistakes stay on screen",
-     "Mistakes hit real systems"
+    "category_id": "27",
+    "title_variants": [
+      "AI Agent vs Chatbot: What's the Real Difference?",
+      "Chatbot or AI Agent? The One Difference That Matters",
+      "AI Agent vs Chatbot: Consultant vs Contractor"
     ]
-   ],
-   "narration": "Picture two people you might hire. A chatbot is a consultant. You ask, it advises, and then you go do the work. An agent is a contractor you hand the keys to. It doesn't just tell you what to do. It goes and does it, and keeps going until it's finished. That also means its mistakes don't stay on your screen. They land in your inbox, your calendar, or your bank account."
   },
-  {
-   "type": "steps",
-   "heading": "The agent loop",
-   "items": [
-    "Look at the goal and what's happened so far",
-    "Pick a tool and take one action",
-    "Check the result",
-    "Repeat until done or stuck"
-   ],
-   "narration": "Under the hood, most agents run some version of the same loop. First, it looks at the goal and everything that's happened so far. Second, it picks a tool, like search, email, or a spreadsheet, and takes one action. Third, it checks the result. Then it repeats, until the job is done, or it gets stuck and asks you."
+  "qa": {
+    "revision_rounds": 1,
+    "forced_private_reason": "fact/policy gate needed a revision round"
   },
-  {
-   "type": "steps",
-   "heading": "Example: \"Move my Thursday meetings\"",
-   "items": [
-    "Reads your calendar",
-    "Emails each attendee",
-    "Waits for replies",
-    "Books the new times"
-   ],
-   "narration": "Here's an example. Say you tell an agent, move my Thursday meetings to Friday. It reads your calendar. It emails each attendee with new times. It waits for the replies, and then it books the slots that work. A chatbot would have written you a polite email draft. The agent actually sends it, which is great, right up until it emails the wrong person."
+  "narration_clips": {
+    "0": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_721980cf-5766-4776-bd8a-750fc7d78e83.mp3",
+    "1": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063251_07594961-7d75-4544-859d-4baf615774c6.mp3",
+    "2": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_e4bd187d-5d7a-42a5-81c0-fbcafbfd76b6.mp3",
+    "3": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063312_90c5a5a0-622f-4ec2-85f3-060ed7af976b.mp3",
+    "4": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_064d8977-d878-47ba-b2c6-7970bc5ae2e1.mp3",
+    "5": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_cc0a9623-26af-4d86-b05f-56039f98da0b.mp3",
+    "6": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063315_47adfd25-fbd4-4643-b837-dc4f7fa68903.mp3",
+    "7": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_f297373d-4fc9-4115-8dfd-0ff5920a0d01.mp3",
+    "8": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063246_aa055325-00ca-4518-9180-a96ba1ce81fd.mp3",
+    "9": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_25265495-e79b-4ad9-a7df-5297b73ca8bc.mp3"
   },
-  {
-   "type": "stat",
-   "value": 40,
-   "suffix": "%",
-   "label": "of enterprise apps predicted (Aug 2025) to include task-specific AI agents by end of 2026, up from <5%",
-   "source": "Gartner forecast, August 2025",
-   "narration": "Back in August twenty twenty-five, Gartner predicted that up to forty percent of enterprise apps would include task-specific AI agents by the end of twenty twenty-six, up from less than five percent in twenty twenty-five.",
-   "prefix": "Up to "
+  "status": {
+    "state": "rendered_upload_pending",
+    "note": "Zapier YouTube upload returned 429 three times (GitHub raw and jsDelivr URLs); no duplicate on channel as of 2026-12-17 01:05 CT",
+    "media_commit": "6a8207568a56598c06ac3a442d315eec694ce3ee"
   },
-  {
-   "type": "stat",
-   "value": 40,
-   "prefix": "Over ",
-   "suffix": "%",
-   "label": "of agentic AI projects Gartner expects to be canceled by end of 2027",
-   "source": "Gartner forecast, June 2025",
-   "narration": "But here's the other side. In June twenty twenty-five, Gartner also predicted that over forty percent of agentic AI projects will be canceled by the end of twenty twenty-seven, because of escalating costs, unclear business value, or inadequate risk controls. The more an agent is allowed to touch, the more a single mistake costs. So in our view, what an agent is allowed to do matters more than how smart it is."
+  "thumbnail": {
+    "chosen": "thumbs/thumb_a.jpg",
+    "concept": "CHATBOT vs AGENT split scene",
+    "alternates": [
+      "thumbs/thumb_b.jpg (WHO HAS THE KEYS? overlay)",
+      "thumbs/thumb_c.jpg (IT HAS THE KEYS cartoon)"
+    ],
+    "model": "nano_banana_3 via Higgsfield"
   },
-  {
-   "type": "bullets",
-   "heading": "Before you trust one",
-   "items": [
-    "What tools can it use?",
-    "What can it change without asking?",
-    "Where does a human approve?"
-   ],
-   "narration": "So before you trust any agent, ask three questions. What tools can it use? What can it change without asking you? And where does a human have to approve before it acts?"
+  "abtest": {
+    "pairs": [
+      [
+        "AI Agent vs Chatbot: What's the Real Difference?",
+        "thumbs/thumb_a.jpg"
+      ],
+      [
+        "Chatbot or AI Agent? The One Difference That Matters",
+        "thumbs/thumb_b.jpg"
+      ],
+      [
+        "AI Agent vs Chatbot: Consultant vs Contractor",
+        "thumbs/thumb_c.jpg"
+      ]
+    ],
+    "track": "pending_publish"
   },
-  {
-   "type": "outro",
-   "heading": "Recap",
-   "items": [
-    "Agent = goal + tools + a loop",
-    "Same brain, more permission",
-    "Check what it can touch"
-   ],
-   "cta": "Subscribe to What Is?",
-   "narration": "Quick recap. An agent is a goal, plus tools, plus a loop. The brain is the same kind of model a chatbot uses. What changes is the permission you hand it. So the smartest question isn't how clever it is, it's what it's allowed to touch. Subscribe for more three minute answers."
-  }
- ],
- "claims": [
-  {
-   "text": "Gartner (Aug 26 2025) predicted up to 40% of enterprise apps will include task-specific AI agents by end of 2026, up from <5% in 2025",
-   "source_url": "https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025"
-  },
-  {
-   "text": "Gartner (June 25 2025) predicted over 40% of agentic AI projects will be canceled by end of 2027 due to escalating costs, unclear business value or inadequate risk controls",
-   "source_url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
-  },
-  {
-   "text": "An LLM agent runs tools in a loop to achieve a goal",
-   "source_url": "https://simonwillison.net/2025/Sep/18/agents"
-  },
-  {
-   "text": "Agents use external tools in a perception-reasoning-action cycle",
-   "source_url": "https://www.techtarget.com/searchenterpriseai/definition/AI-agents"
-  }
- ],
- "seo": {
-  "title": "AI Agent vs Chatbot: What's the Real Difference?",
-  "description": "AI agent vs chatbot: a chatbot advises, an agent acts. Both usually run on the same kind of AI model; the real difference is the tools and permission an agent is given to keep going until the job is done.\n\nNew to AI agents? Start with What Is an AI Agent? https://youtu.be/qS5gbvZkuLw\n\nChapters\n0:00 Intro\n0:31 What an AI agent actually is\n0:54 AI agent vs chatbot: consultant vs contractor\n1:29 The agent loop\n1:53 Example: rescheduling meetings\n2:15 What Gartner predicted\n3:02 3 questions before you trust one\n3:16 Recap\n\nSources\nGartner, Aug 2025: https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025\nGartner, Jun 2025: https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027\nSimon Willison, \"I think agents may have a definition\": https://simonwillison.net/2025/Sep/18/agents\nTechTarget, AI agents: https://www.techtarget.com/searchenterpriseai/definition/AI-agents\n\nNarrated with an AI voice clone of the channel owner.\n\nSubscribe for more 3-minute answers to the internet's most searched questions.\n\n#AIagents #ArtificialIntelligence #WhatIs",
-  "tags": [
-   "ai agent vs chatbot",
-   "chatbot vs ai agent",
-   "difference between ai agent and chatbot",
-   "ai agents",
-   "agentic ai",
-   "what is an ai agent",
-   "how ai agents work",
-   "ai agents explained",
-   "artificial intelligence",
-   "explained simply"
-  ],
-  "category_id": "27",
-  "title_variants": [
-   "AI Agent vs Chatbot: What's the Real Difference?",
-   "Chatbot or AI Agent? The One Difference That Matters",
-   "AI Agent vs Chatbot: Consultant vs Contractor"
+  "slug_note": "Retitled 2026-12-17: channel already has 'What Is an AI Agent?' (qS5gbvZkuLw); this targets the vs-chatbot search instead.",
+  "playlists": [
+    "AI Explained: Beginner's Path",
+    "Technology & AI Explained"
   ]
- },
- "qa": {
-  "revision_rounds": 1,
-  "forced_private_reason": "fact/policy gate needed a revision round"
- },
- "narration_clips": {
-  "0": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_721980cf-5766-4776-bd8a-750fc7d78e83.mp3",
-  "1": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063251_07594961-7d75-4544-859d-4baf615774c6.mp3",
-  "2": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_e4bd187d-5d7a-42a5-81c0-fbcafbfd76b6.mp3",
-  "3": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063312_90c5a5a0-622f-4ec2-85f3-060ed7af976b.mp3",
-  "4": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_064d8977-d878-47ba-b2c6-7970bc5ae2e1.mp3",
-  "5": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_cc0a9623-26af-4d86-b05f-56039f98da0b.mp3",
-  "6": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063315_47adfd25-fbd4-4643-b837-dc4f7fa68903.mp3",
-  "7": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_f297373d-4fc9-4115-8dfd-0ff5920a0d01.mp3",
-  "8": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063246_aa055325-00ca-4518-9180-a96ba1ce81fd.mp3",
-  "9": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_25265495-e79b-4ad9-a7df-5297b73ca8bc.mp3"
- },
- "status": {
-  "state": "rendered_upload_pending",
-  "note": "Zapier YouTube upload returned 429 three times (GitHub raw and jsDelivr URLs); no duplicate on channel as of 2026-12-17 01:05 CT",
-  "media_commit": "6a8207568a56598c06ac3a442d315eec694ce3ee"
- },
- "thumbnail": {
-  "chosen": "thumbs/thumb_a.jpg",
-  "concept": "CHATBOT vs AGENT split scene",
-  "alternates": [
-   "thumbs/thumb_b.jpg (WHO HAS THE KEYS? overlay)",
-   "thumbs/thumb_c.jpg (IT HAS THE KEYS cartoon)"
-  ],
-  "model": "nano_banana_3 via Higgsfield"
- },
- "abtest": {
-  "pairs": [
-   [
-    "AI Agent vs Chatbot: What's the Real Difference?",
-    "thumbs/thumb_a.jpg"
-   ],
-   [
-    "Chatbot or AI Agent? The One Difference That Matters",
-    "thumbs/thumb_b.jpg"
-   ],
-   [
-    "AI Agent vs Chatbot: Consultant vs Contractor",
-    "thumbs/thumb_c.jpg"
-   ]
-  ],
-  "track": "pending_publish"
- },
- "slug_note": "Retitled 2026-12-17: channel already has 'What Is an AI Agent?' (qS5gbvZkuLw); this targets the vs-chatbot search instead."
 }

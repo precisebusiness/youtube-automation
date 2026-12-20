@@ -71,5 +71,11 @@
     "offer": null,
     "website": null,
     "phone": null
+  },
+  "contains_synthetic_media": true,
+  "upload": {
+    "method": "github-actions",
+    "secret": "YT_REFRESH_TOKEN_PBS",
+    "note": "Zapier upload retired 2026-12-20 (shared-quota 429s); zapier_connection_id kept for read/thumbnail calls"
   }
 }

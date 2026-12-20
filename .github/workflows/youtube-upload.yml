@@ -1,0 +1,80 @@
+name: YouTube upload
+
+# Started by publisher/stage.py pushing a publish/<channel>/<slug> branch.
+on:
+  push:
+    branches: ["publish/**"]
+
+permissions:
+  contents: write   # record the result on main, delete the publish branch
+  issues: write     # open an issue when an upload fails
+
+concurrency:
+  group: youtube-upload   # one upload at a time across all channels
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the package branch
+        uses: actions/checkout@v4
+        with:
+          path: pkg
+
+      - name: Check out main (ledger)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: repo
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -q -r repo/publisher/requirements.txt
+
+      - name: Find the package
+        id: find
+        run: |
+          d=$(ls -d pkg/outbox/*/*/ | head -1)
+          test -n "$d" || { echo "::error::No outbox/<channel>/<slug>/ in this branch"; exit 1; }
+          echo "dir=$d" >> "$GITHUB_OUTPUT"
+
+      - name: Upload
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_WHATIS: ${{ secrets.YT_REFRESH_TOKEN_WHATIS }}
+          YT_REFRESH_TOKEN_PRECISE_ROOFING: ${{ secrets.YT_REFRESH_TOKEN_PRECISE_ROOFING }}
+          YT_REFRESH_TOKEN_PBS: ${{ secrets.YT_REFRESH_TOKEN_PBS }}
+        # the uploader always runs from main, never from code inside a package branch
+        run: python repo/publisher/upload.py --pkg "${{ steps.find.outputs.dir }}" --repo repo
+
+      - name: Record result on main
+        working-directory: repo
+        run: |
+          git config user.name "youtube-upload-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add channels
+          git diff --cached --quiet && exit 0
+          git commit -qm "uploaded ${GITHUB_REF_NAME#publish/}"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && exit 0; sleep 5; done
+          exit 1
+
+      - name: Delete the publish branch
+        if: success()
+        working-directory: repo
+        run: git push -q origin --delete "$GITHUB_REF_NAME"
+
+      - name: Open an issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Upload failed: ${GITHUB_REF_NAME#publish/}" \
+            --body "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID
+          The publish branch was kept so the upload can be re-run (Actions → this run → Re-run jobs)."

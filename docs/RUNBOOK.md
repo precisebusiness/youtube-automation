@@ -6,8 +6,10 @@ Every step either passes or stops the run. **When in doubt, upload PRIVATE and n
 ## 0. Setup (≈2 min)
 ```
 git clone https://github.com/precisebusiness/youtube-automation && cd youtube-automation
-pip install --break-system-packages -q -r requirements.txt
+pip install --break-system-packages -q -r requirements.txt -r publisher/requirements.txt
 ```
+Credit watchdog: check Higgsfield `balance`. Under 60 credits → stop and notify Richard (never publish in the
+fallback voice silently). Under 200 → continue, and include a top-up warning in the run's notification.
 Read `channels/<id>/channel.json` (audience, pillars, guardrails, voice, cadence) and `ledger/topics.json`.
 
 ## 1. Topic (≈3 min)
@@ -78,27 +80,27 @@ episode.json `thumb_alternates` (for YouTube Studio's Test & Compare, which the 
 Render check: extract 8 stills spread across the video and LOOK at them (text overflow, overlaps, empty
 scenes, caption collisions). Check duration is within `length_seconds`. Fix and re-render once if needed.
 
-## 6. Publish (≈3 min)
-Hand-off branch `media` (orphan, force-pushed, holds only the current upload; keep video.mp4 < 95 MB):
-```
-D=$(mktemp -d) && cp build/video.mp4 build/thumbnail.png $D && cd $D && git init -q -b media \
- && git add . && git commit -qm "<id>-<slug>" \
- && git push -q -f https://github.com/precisebusiness/youtube-automation media
-```
-URLs: `https://raw.githubusercontent.com/precisebusiness/youtube-automation/media/video.mp4` and `.../media/thumbnail.png`
-Then Zapier YouTube "Upload Video" with that URL — ALWAYS pass `connection_id` = channel.json `zapier_connection_id`, and first confirm with "Find Channel" on that connection that the returned id equals `youtube_channel_id` (abort if not) — the SEO fields, category Education (27) for whatis /
-Howto & Style (26) for the brand channels, `madeForKids=false`, privacy = `channel.json.default_status`
-unless any of these forces PRIVATE: voice fell back to Kokoro on a clone channel, a gate needed its revision
-round, or the render check needed a fix. Then "Set Thumbnail".
-If Upload Video returns 429: never retry blindly. Check the channel's uploads playlist for a duplicate, wait ≥60 s, retry once
-with the jsDelivr URL (`https://cdn.jsdelivr.net/gh/precisebusiness/youtube-automation@<media commit sha>/video.mp4`).
-A second 429 → leave the media branch in place, set episode status `rendered_upload_pending`, notify Richard, stop.
+## 6. Publish (≈2 min)
+Uploads run in GitHub Actions with Richard's own Google Cloud project (docs/SETUP_YOUTUBE_API.md).
+Zapier upload is retired (shared quota → 429s); Zapier stays for reads.
+1. Add `playlists` (titles) to episode.json if the topic belongs in one. Commit episode.json to main first.
+2. `python3 publisher/stage.py channels/<channel>/episodes/<slug> --publish-at <next cadence slot, UTC RFC 3339>`
+   It builds captions.srt from timing.json, dry-run validates every YouTube limit, then pushes
+   `publish/<channel>/<slug>`. Privacy = channel default, forced PRIVATE when qa.forced_private_reason is set
+   (Kokoro fallback, a gate revision round, a render fix). Never pass `--override-forced-private` unless
+   Richard approved that specific episode.
+3. GitHub Actions uploads (token's channel id must match, ledger + last-50-titles duplicate check), sets
+   thumbnail, captions, playlists, AI-content disclosure, then writes `channels/<c>/ledger/uploads.json` and
+   episode.json status on main and deletes the branch.
+4. `git pull` and read uploads.json for the slug (allow ~3 min). Missing after 10 min, or a GitHub issue
+   "Upload failed" exists → set status `rendered_upload_pending`, notify Richard with the run link, stop.
+   Never stage the same slug twice while its branch exists.
+5. If the record's `privacy` differs from what was requested, notify Richard (likely the API audit rule).
 
 ## 6b. A/B test
 Follow docs/ABTEST.md: try Track 1 (native, via Chrome or Richard), else schedule Track 2 rotation.
 
 ## 7. Close out
-- Clear the hand-off: force-push `media` again with only a README (the video lives on YouTube now).
 - Append to `published`: slug, title, youtube id, date, `format` {structure, style}, original_angle.
 - Commit `episode.json` + ledger (never `build/`). Push.
 - Notify Richard: title, link, privacy status, and anything that forced PRIVATE.

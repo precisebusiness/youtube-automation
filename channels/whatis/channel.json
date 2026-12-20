@@ -72,5 +72,11 @@
     "provider": "higgsfield",
     "concepts_per_video": 3,
     "fallback": "engine/thumbnail.py"
+  },
+  "contains_synthetic_media": true,
+  "upload": {
+    "method": "github-actions",
+    "secret": "YT_REFRESH_TOKEN_WHATIS",
+    "note": "Zapier upload retired 2026-12-20 (shared-quota 429s); zapier_connection_id kept for read/thumbnail calls"
   }
 }
