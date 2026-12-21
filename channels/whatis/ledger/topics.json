@@ -1,5 +1,26 @@
 {
-  "published": [],
+  "published": [
+    {
+      "slug": "what-is-a-solar-panel",
+      "title": "What Is a Solar Panel? How Solar Panels Actually Work",
+      "youtube_id": "Bfwn0o4UMQg",
+      "date": "2026-12-21",
+      "format": {
+        "structure": "problem-solution",
+        "style": {
+          "title_layout": "center",
+          "motif": "grid",
+          "captions": "box",
+          "transition": "slide",
+          "progress": "top",
+          "brand_pos": "tl",
+          "palette_index": 0,
+          "palette": {}
+        }
+      },
+      "original_angle": "A solar panel is a pump, not a tank: it pushes electricity only while light hits it and stores nothing, so the panel's sunset shutdown explains what it is and why night-time solar needs a separate battery (the tank). Heat lowering output is a supporting detail."
+    }
+  ],
   "rejected": [],
   "backlog": [
     {
@@ -8,7 +29,7 @@
       "topic": "What Is a Solar Panel and How Does It Work?",
       "parent_video": null,
       "flags": [],
-      "status": "uploaded_private_review",
+      "status": "published",
       "keyword": "solar panel",
       "added": "2026-12-19",
       "source": "searchatlas-volume",

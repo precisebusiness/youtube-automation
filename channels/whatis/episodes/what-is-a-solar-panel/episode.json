@@ -160,11 +160,13 @@
     "gate_notes": "Fact gate round 2 failed on two one-line wordings; both applied verbatim as the gate specified (scene 1 opener was already reworded per policy gate). Strict runbook would stop here; continued as a supervised private test with Richard present."
   },
   "status": {
-    "state": "uploaded_private_review",
+    "state": "published",
     "youtube_id": "Bfwn0o4UMQg",
     "uploaded": "2026-12-21",
     "upload_path": "Precise Channel Manager MCP (direct YouTube API), private",
-    "note": "Pipeline test run; Richard to review then publish. No captions uploaded (MCP has no captions tool yet)."
+    "note": "Pipeline test run; Richard to review then publish. No captions uploaded (MCP has no captions tool yet).",
+    "privacy": "public",
+    "published": "2026-12-21T07:06:06Z"
   },
   "narration_clips": {
     "0": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261221_065743_121f079d-d1c2-4020-b9bf-94a280d4bb0a.mp3",
