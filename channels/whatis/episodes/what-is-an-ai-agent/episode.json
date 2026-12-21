@@ -190,8 +190,11 @@
     "9": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_25265495-e79b-4ad9-a7df-5297b73ca8bc.mp3"
   },
   "status": {
-    "state": "rendered_upload_pending",
-    "note": "Zapier YouTube upload returned 429 three times (GitHub raw and jsDelivr URLs); no duplicate on channel as of 2026-12-17 01:05 CT",
+    "state": "uploaded_private_review",
+    "youtube_id": "svAHnh7g4rw",
+    "uploaded": "2026-12-21",
+    "upload_path": "Precise Channel Manager MCP (direct YouTube API), private (forced: gate revision round)",
+    "note": "Thumbnail = committed thumbnail.png (fallback design); AI thumb_a.jpg was not kept. Playlists added. Captions pending connector tool refresh.",
     "media_commit": "6a8207568a56598c06ac3a442d315eec694ce3ee"
   },
   "thumbnail": {
