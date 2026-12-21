@@ -48,7 +48,31 @@
       "original_angle": "Consultant vs contractor: a chatbot advises, an agent is handed the keys. The model can be identical; what changes is tools plus permission to keep going in a loop, which is also why agents fail more expensively."
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "slug": "what-is-a-qubit",
+      "date": "2026-12-21",
+      "reason": "Fact-check gate failed in round 2 on one overgeneralised sentence ('most common result points to the answer'); policy gate passed in round 2. Gate's fix applied; script ready to resume if re-queued (upload private for review).",
+      "format": {
+        "structure": "versus",
+        "style": {
+          "title_layout": "split",
+          "motif": "dots",
+          "captions": "outline",
+          "transition": "zoom",
+          "progress": "none",
+          "brand_pos": "tr",
+          "palette_index": 2,
+          "palette": {
+            "bg": "#1A1033",
+            "card": "#2A1D4F",
+            "accent": "#F9C74F",
+            "accent2": "#90E0EF"
+          }
+        }
+      }
+    }
+  ],
   "backlog": [
     {
       "rank": 1,
@@ -71,11 +95,12 @@
       "topic": "What Is a Qubit?",
       "parent_video": "Zmd1ypWeRrg",
       "flags": [],
-      "status": "queued",
+      "status": "rejected",
       "keyword": "qubit",
       "search_volume_us_google": 14800,
       "keyword_difficulty": 31,
-      "opportunity": 28.77
+      "opportunity": 28.77,
+      "rejected_note": "2026-12-21: fact gate failed twice (one sentence). Fixed script saved in episodes/what-is-a-qubit; set back to 'queued' to resume."
     },
     {
       "rank": 3,

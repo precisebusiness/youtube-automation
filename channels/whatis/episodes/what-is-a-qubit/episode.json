@@ -1,0 +1,210 @@
+{
+  "slug": "what-is-a-qubit",
+  "title": "What Is a Qubit?",
+  "structure": "versus",
+  "style": {
+    "title_layout": "split",
+    "motif": "dots",
+    "captions": "outline",
+    "transition": "zoom",
+    "progress": "none",
+    "brand_pos": "tr",
+    "palette_index": 2,
+    "palette": {
+      "bg": "#1A1033",
+      "card": "#2A1D4F",
+      "accent": "#F9C74F",
+      "accent2": "#90E0EF"
+    }
+  },
+  "keyword": "what is a qubit",
+  "original_angle": "A qubit is a one-question, one-time instrument: you can't see its direction, physics forbids copying it (no-cloning), and one reading returns a single 0 or 1. So real quantum computers run the same program many times ('shots') and tally the results, which top 'what is a qubit' explainers skip in favour of the 'both 0 and 1 at once' framing.",
+  "parent_video": "Zmd1ypWeRrg",
+  "thumb_text": "ONLY ONE QUESTION",
+  "thumb_mark": "QUBIT",
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "WHAT IS",
+      "title": "A Qubit?",
+      "subtitle": "The bit you only get to read once",
+      "narration": "A qubit lets you ask it exactly one question, once. In the next three minutes you'll see what that means, how it differs from an ordinary bit, and why quantum computers run every program again and again."
+    },
+    {
+      "type": "compare",
+      "heading": "Bit vs qubit",
+      "left": "Bit",
+      "right": "Qubit",
+      "rows": [
+        [
+          "Always 0 or 1",
+          "Can point anywhere in between"
+        ],
+        [
+          "Checking it changes nothing",
+          "Checking it forces a 0 or 1"
+        ],
+        [
+          "Fine at room temperature",
+          "Often kept colder than space"
+        ]
+      ],
+      "narration": "Put them next to each other. A normal bit, the kind inside your phone, is always exactly zero or exactly one. A qubit can sit in a blend of the two, called a superposition. Check a bit and nothing changes. Check a qubit and it's forced to land on zero or one, and the blend is gone. And many qubits have to be kept colder than outer space."
+    },
+    {
+      "type": "definition",
+      "term": "Bit",
+      "definition": "A light switch: off (0) or on (1). You can check it without changing it.",
+      "narration": "Start with the bit. Picture a light switch: off or on, zero or one, and you can look at it as often as you like without flipping it. Every photo and message you own is a long row of those switches."
+    },
+    {
+      "type": "definition",
+      "term": "Qubit",
+      "definition": "A hidden direction between 0 and 1. Each reading returns only a 0 or a 1.",
+      "narration": "Now the qubit. Picture an arrow inside a ball. Straight up means zero, straight down means one, and it can point anywhere in between. Physicists draw it exactly this way, on the Bloch sphere. But you never get to see the arrow. You can only ask it one question: up or down? Point it near the top and zero is likely. Point it around the middle and it's close to a coin toss. Either way, the arrow then jumps to the answer you got."
+    },
+    {
+      "type": "bullets",
+      "heading": "One question, one time",
+      "items": [
+        "You can't see the direction",
+        "You can't copy it to check twice",
+        "One reading: a single 0 or 1",
+        "So: rerun and tally"
+      ],
+      "narration": "Here's the part most explanations skip. One reading gives you a single zero or one, so one run tells you very little about the arrow. And you can't cheat by copying the qubit first: physics forbids a perfect copy of an unknown quantum state. That's the no-cloning theorem. So quantum computers do something that surprises people. They run the same program over and over, each run is called a shot, and they tally the zeros and ones."
+    },
+    {
+      "type": "steps",
+      "heading": "One quantum program, start to finish",
+      "items": [
+        "Set each arrow",
+        "Link the qubits",
+        "Let wrong answers cancel",
+        "Measure, rerun, tally"
+      ],
+      "narration": "Here's a full run. First, each arrow is set to a starting direction. Next, qubits are linked together, called entanglement, so their results are connected. Then the clever part: the program makes paths to wrong answers cancel out, like waves meeting, while the right answer grows stronger. That's interference. Finally the qubits are measured, and after many shots, the tally of results reveals the answer."
+    },
+    {
+      "type": "stat",
+      "value": 91,
+      "suffix": " digits",
+      "label": "the length of 2³⁰⁰: the count of numbers that describe 300 qubits",
+      "source": "n qubits need 2ⁿ complex numbers (Wikipedia: Qubit)",
+      "narration": "Why bother? Describing one qubit takes two complex numbers, and every qubit you add doubles that. With three hundred qubits, the count is two to the power of three hundred, a number ninety-one digits long. Yet measure those three hundred qubits and you get back just three hundred zeros and ones. That gap is why the cancelling step matters so much."
+    },
+    {
+      "type": "bullets",
+      "heading": "Why qubits are so fragile",
+      "items": [
+        "Superconducting circuits, ions, light or atoms",
+        "IBM (2026): chips kept below 15 millikelvin",
+        "Deep space: about 2.7 kelvin",
+        "Any nudge scrambles it: decoherence"
+      ],
+      "narration": "The arrow is also easy to knock. Qubits are built from tiny superconducting circuits, trapped ions, particles of light or single atoms. As of 2026, IBM keeps its chips below fifteen thousandths of a degree above absolute zero, far colder than deep space at about two point seven kelvin. Even so, heat or stray signals nudge the arrow and the information leaks away. That's decoherence, and it's why quantum computers still struggle with errors."
+    },
+    {
+      "type": "outro",
+      "heading": "Bits and qubits in 3 lines",
+      "items": [
+        "A bit: always 0 or 1",
+        "A qubit: a hidden direction",
+        "One reading each, so rerun and tally"
+      ],
+      "cta": "Subscribe to What Is?",
+      "narration": "To sum up: a bit is always zero or one. A qubit holds a hidden direction, and each reading gives back only one ordinary bit, which is why quantum programs cancel wrong answers and then run again and again. If that made qubits click, subscribe to What Is? for more clear answers to the questions people search."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A classical bit is either 0 or 1; a qubit can be in a superposition of 0 and 1",
+      "source_url": "https://www.ibm.com/think/topics/qubit"
+    },
+    {
+      "text": "Measuring a qubit gives one of two outcomes (0 or 1) with probabilities given by the Born rule; measurement disturbs the superposition",
+      "source_url": "https://en.wikipedia.org/wiki/Qubit"
+    },
+    {
+      "text": "A single qubit's states can be visualised on the Bloch sphere, with classical 0 and 1 at the poles",
+      "source_url": "https://en.wikipedia.org/wiki/Qubit"
+    },
+    {
+      "text": "It is not possible to gain full information about a quantum system with a single measurement; each algorithm is repeated a number of times (shots)",
+      "source_url": "https://www.quantum-inspire.com/kbase/number-of-shots"
+    },
+    {
+      "text": "No-cloning theorem: one cannot make a perfect copy of an unknown quantum state",
+      "source_url": "https://physicstoday.aip.org/quick-study/the-no-cloning-theorem"
+    },
+    {
+      "text": "Entanglement links qubits so their measurement outcomes are correlated",
+      "source_url": "https://www.ibm.com/think/topics/qubit"
+    },
+    {
+      "text": "Quantum algorithms are built so wrong answers cancel out (interference) and the right one is left standing",
+      "source_url": "https://www.engadget.com/2292950/how-quantum-computer-stays-running-extreme-cold"
+    },
+    {
+      "text": "A qubit needs two complex numbers (amplitudes); n qubits need 2^n complex numbers; 2^300 has 91 digits (2^300 = 2.037e90)",
+      "source_url": "https://en.wikipedia.org/wiki/Qubit"
+    },
+    {
+      "text": "Qubits are built from superconducting circuits, trapped ions, photons, neutral atoms and other systems",
+      "source_url": "https://www.ibm.com/think/topics/qubit"
+    },
+    {
+      "text": "IBM (Aug 2026): modular cryogenic systems cooled to below 15 millikelvin, more than 180 times colder than deep space",
+      "source_url": "https://www.ibm.com/think/podcasts/the-coherence-times/ibm-quantum-computers-superconducting-quantum-computing"
+    },
+    {
+      "text": "Deep space sits at about 2.7 kelvin",
+      "source_url": "https://www.engadget.com/2292950/how-quantum-computer-stays-running-extreme-cold"
+    },
+    {
+      "text": "Decoherence (loss of quantum state from noise/disturbance) causes errors in quantum computers",
+      "source_url": "https://www.ibm.com/think/topics/qubit"
+    }
+  ],
+  "playlists": [],
+  "seo": {
+    "title": "What Is a Qubit? Bit vs Qubit Explained Simply",
+    "title_variants": [
+      "What Is a Qubit? Bit vs Qubit Explained Simply",
+      "What Is a Qubit? The Bit You Can Only Read Once",
+      "Qubit vs Bit: Why Quantum Computers Rerun Everything"
+    ],
+    "tags": [
+      "what is a qubit",
+      "qubit",
+      "qubit explained",
+      "qubit vs bit",
+      "what are qubits",
+      "quantum bit",
+      "superposition explained",
+      "bloch sphere",
+      "quantum computing explained",
+      "quantum computing for beginners",
+      "explained simply",
+      "science explained",
+      "technology explained"
+    ],
+    "category_id": "28",
+    "description": ""
+  },
+  "qa": {
+    "revision_rounds": 1,
+    "result": "stopped_at_gates",
+    "gate_notes": "Round 1: fact gate failed (undated 'IBM latest' 15 mK figure; unverifiable Mon/Wed/Fri CTA); policy gate failed (min 6: angle too close to IBM's 'doesn't test multiple paths' page; 'X not Y' template; two CTAs; slow hook). Round 2 after rewrite (shots/no-cloning angle): policy PASS (min 8); fact gate FAIL on one sentence: 'after many shots, the most common result points to the answer' (overgeneralised; true for Grover, not VQE/Shor). Gate's replacement applied verbatim: 'after many shots, the tally of results reveals the answer.' Runbook: second failure stops the run. Not produced, no Higgsfield credits spent.",
+    "policy_optional_fixes": [
+      "'You can only ask it one question: up or down?' -> mention the axis can be chosen",
+      "Outro CTA echoes solar-panel pattern; e.g. 'For more one-question answers, subscribe to What Is?'",
+      "Vary openers 'Start with the bit.' / 'Here's a full run.'"
+    ],
+    "forced_private_reason": "if resumed: gates needed a revision round, so upload must stay private until Richard approves"
+  },
+  "status": {
+    "state": "rejected_at_gates",
+    "date": "2026-12-21"
+  }
+}
