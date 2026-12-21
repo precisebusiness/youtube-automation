@@ -1,0 +1,175 @@
+1
+00:00:00,000 --> 00:00:01,497
+What is an AI agent?
+
+2
+00:00:01,497 --> 00:00:08,682
+It's not just a smarter chatbot, and the real difference has nothing to do with how smart it is.
+
+3
+00:00:09,032 --> 00:00:18,516
+A lot of people picture an AI agent as a chatbot with a better brain, something that thinks for itself, like a person.
+
+4
+00:00:18,516 --> 00:00:20,846
+That picture is mostly wrong.
+
+5
+00:00:20,846 --> 00:00:30,732
+And it definitely doesn't just work out of the box: someone has to decide which tools it gets, and what it's allowed to do.
+
+6
+00:00:31,082 --> 00:00:33,670
+Here's what an agent actually is.
+
+7
+00:00:33,670 --> 00:00:43,317
+It's software that's given a goal and a set of tools, and then keeps taking actions, step by step, until that goal is done.
+
+8
+00:00:43,317 --> 00:00:46,454
+The key words are tools and keeps going.
+
+9
+00:00:46,454 --> 00:00:54,375
+The brain inside is usually a large language model, the same kind of AI that powers today's chatbots.
+
+10
+00:00:54,725 --> 00:00:57,910
+Picture two people you might hire.
+
+11
+00:00:57,910 --> 00:01:00,345
+A chatbot is a consultant.
+
+12
+00:01:00,345 --> 00:01:04,935
+You ask, it advises, and then you go do the work.
+
+13
+00:01:04,935 --> 00:01:09,243
+An agent is a contractor you hand the keys to.
+
+14
+00:01:09,243 --> 00:01:12,615
+It doesn't just tell you what to do.
+
+15
+00:01:12,615 --> 00:01:17,954
+It goes and does it, and keeps going until it's finished.
+
+16
+00:01:17,954 --> 00:01:23,106
+That also means its mistakes don't stay on your screen.
+
+17
+00:01:23,106 --> 00:01:28,819
+They land in your inbox, your calendar, or your bank account.
+
+18
+00:01:29,169 --> 00:01:34,005
+Under the hood, most agents run some version of the same loop.
+
+19
+00:01:34,005 --> 00:01:39,152
+First, it looks at the goal and everything that's happened so far.
+
+20
+00:01:39,152 --> 00:01:45,704
+Second, it picks a tool, like search, email, or a spreadsheet, and takes one action.
+
+21
+00:01:45,704 --> 00:01:47,888
+Third, it checks the result.
+
+22
+00:01:47,888 --> 00:01:53,347
+Then it repeats, until the job is done, or it gets stuck and asks you.
+
+23
+00:01:53,697 --> 00:01:54,844
+Here's an example.
+
+24
+00:01:54,844 --> 00:01:58,603
+Say you tell an agent, move my Thursday meetings to Friday.
+
+25
+00:01:58,603 --> 00:02:00,069
+It reads your calendar.
+
+26
+00:02:00,069 --> 00:02:02,553
+It emails each attendee with new times.
+
+27
+00:02:02,553 --> 00:02:06,631
+It waits for the replies, and then it books the slots that work.
+
+28
+00:02:06,631 --> 00:02:10,072
+A chatbot would have written you a polite email draft.
+
+29
+00:02:10,072 --> 00:02:15,615
+The agent actually sends it, which is great, right up until it emails the wrong person.
+
+30
+00:02:15,965 --> 00:02:32,442
+Back in August twenty twenty-five, Gartner predicted that up to forty percent of enterprise apps would include task-specific AI agents by the end of twenty twenty-six, up from less than five percent in twenty twenty-five.
+
+31
+00:02:32,792 --> 00:02:34,683
+But here's the other side.
+
+32
+00:02:34,683 --> 00:02:51,488
+In June twenty twenty-five, Gartner also predicted that over forty percent of agentic AI projects will be canceled by the end of twenty twenty-seven, because of escalating costs, unclear business value, or inadequate risk controls.
+
+33
+00:02:51,488 --> 00:02:56,653
+The more an agent is allowed to touch, the more a single mistake costs.
+
+34
+00:02:56,653 --> 00:03:02,545
+So in our view, what an agent is allowed to do matters more than how smart it is.
+
+35
+00:03:02,895 --> 00:03:06,859
+So before you trust any agent, ask three questions.
+
+36
+00:03:06,859 --> 00:03:08,569
+What tools can it use?
+
+37
+00:03:08,569 --> 00:03:11,523
+What can it change without asking you?
+
+38
+00:03:11,523 --> 00:03:15,720
+And where does a human have to approve before it acts?
+
+39
+00:03:16,070 --> 00:03:17,168
+Quick recap.
+
+40
+00:03:17,168 --> 00:03:21,194
+An agent is a goal, plus tools, plus a loop.
+
+41
+00:03:21,194 --> 00:03:25,861
+The brain is the same kind of model a chatbot uses.
+
+42
+00:03:25,861 --> 00:03:29,796
+What changes is the permission you hand it.
+
+43
+00:03:29,796 --> 00:03:37,209
+So the smartest question isn't how clever it is, it's what it's allowed to touch.
+
+44
+00:03:37,209 --> 00:03:40,869
+Subscribe for more three minute answers.

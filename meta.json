@@ -1,0 +1,28 @@
+{
+  "channel": "whatis",
+  "slug": "what-is-an-ai-agent",
+  "youtube_channel_id": "UCxKmGJKT1dt3ByTsrCSUxyw",
+  "title": "AI Agent vs Chatbot: What's the Real Difference?",
+  "description": "AI agent vs chatbot: a chatbot advises, an agent acts. Both usually run on the same kind of AI model; the real difference is the tools and permission an agent is given to keep going until the job is done.\n\nNew to AI agents? Start with What Is an AI Agent? https://youtu.be/qS5gbvZkuLw\n\nChapters\n0:00 Intro\n0:31 What an AI agent actually is\n0:54 AI agent vs chatbot: consultant vs contractor\n1:29 The agent loop\n1:53 Example: rescheduling meetings\n2:15 What Gartner predicted\n3:02 3 questions before you trust one\n3:16 Recap\n\nSources\nGartner, Aug 2025: https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025\nGartner, Jun 2025: https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027\nSimon Willison, \"I think agents may have a definition\": https://simonwillison.net/2025/Sep/18/agents\nTechTarget, AI agents: https://www.techtarget.com/searchenterpriseai/definition/AI-agents\n\nNarrated with an AI voice clone of the channel owner.\n\nSubscribe for more 3-minute answers to the internet's most searched questions.\n\n#AIagents #ArtificialIntelligence #WhatIs",
+  "tags": [
+    "ai agent vs chatbot",
+    "chatbot vs ai agent",
+    "difference between ai agent and chatbot",
+    "ai agents",
+    "agentic ai",
+    "what is an ai agent",
+    "how ai agents work",
+    "ai agents explained",
+    "artificial intelligence",
+    "explained simply"
+  ],
+  "category_id": "27",
+  "privacy": "private",
+  "publish_at": null,
+  "playlists": [
+    "AI Explained: Beginner's Path",
+    "Technology & AI Explained"
+  ],
+  "contains_synthetic_media": true,
+  "forced_private_reason": "fact/policy gate needed a revision round"
+}
