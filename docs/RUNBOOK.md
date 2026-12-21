@@ -99,15 +99,16 @@ retired (kept only as a fallback if Precise MCP is down — then upload nothing,
    upload_package.json; title/description/tags/category_id from meta; contains_synthetic_media = true;
    made_for_kids = false; default_language "en"; **captions_text = the full SRT text (never captions_url:
    raw GitHub text files have no Content-Length and the connector rejects them)**; playlist_id = the first
-   playlist (ids via `list_playlists`). Privacy: if meta.privacy is public → privacy_status "private" +
-   publish_at = the next cadence slot (channel.json cadence, America/Chicago, ISO 8601 with offset). If meta
+   playlist (ids via `list_playlists`). Privacy: always upload privacy_status "private" with no publish_at; step 6b makes it public after the
+   checks pass (What Is? publishes same day; brand channels follow their channel.json default_status). If meta
    forces private (qa.forced_private_reason) → privacy_status "private", no publish_at, and tell Richard why.
 5. Any further playlists → `add_to_playlist`. If the upload response shows no thumbnail → `set_thumbnail`.
 6. **Captions are mandatory.** `list_captions` must show a track with kind "uploaded", language en. If missing,
    `upload_captions` (captions_text, name "English", replace_existing true) once more. Still missing → 
    `update_video` privacy_status "private" with NO publish_at (unschedules it), status `captions_failed`,
    notify Richard, stop. A video never goes public without uploaded captions.
-7. `get_video` → confirm channel id, privacy/publishAt as intended, hasCustomThumbnail true.
+7. `get_video` → confirm channel id, processing succeeded, hasCustomThumbnail true.
+6b/7b. If meta.privacy is public and nothing forced private: `update_video` privacy_status "public". 
 8. Delete the hand-off branch: `git push origin --delete upload/<channel>/<slug>`.
 
 ## 6b. A/B test

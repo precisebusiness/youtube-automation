@@ -4,12 +4,14 @@
   "youtube_handle": "@whatis-everythingnow",
   "zapier_connection_id": "0280bc47-70b0-8ea8-8053-6685de7a0271",
   "cadence": {
-    "per_week": 2,
+    "per_week": 3,
     "days": [
-      "Tue",
+      "Mon",
+      "Wed",
       "Fri"
     ],
-    "publish_time_local": "07:00",
+    "run_time_local": "10:53",
+    "publish": "same day, as soon as captions/thumbnail checks pass",
     "timezone": "America/Chicago"
   },
   "length_seconds": [
