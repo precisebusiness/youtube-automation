@@ -19,6 +19,33 @@
         }
       },
       "original_angle": "A solar panel is a pump, not a tank: it pushes electricity only while light hits it and stores nothing, so the panel's sunset shutdown explains what it is and why night-time solar needs a separate battery (the tank). Heat lowering output is a supporting detail."
+    },
+    {
+      "slug": "what-is-an-ai-agent",
+      "title": "AI Agent vs Chatbot: What's the Real Difference?",
+      "youtube_id": "svAHnh7g4rw",
+      "date": "2026-12-21",
+      "format": {
+        "structure": "myth-buster",
+        "style": {
+          "title_layout": "center",
+          "motif": "orbs",
+          "captions": "outline",
+          "transition": "rise",
+          "progress": "none",
+          "brand_pos": "tr",
+          "palette_index": 1,
+          "palette": {
+            "bg": "#F7F4EC",
+            "fg": "#14161A",
+            "muted": "#6B7280",
+            "card": "#FFFFFF",
+            "accent": "#E85D04",
+            "accent2": "#2A9D8F"
+          }
+        }
+      },
+      "original_angle": "Consultant vs contractor: a chatbot advises, an agent is handed the keys. The model can be identical; what changes is tools plus permission to keep going in a loop, which is also why agents fail more expensively."
     }
   ],
   "rejected": [],

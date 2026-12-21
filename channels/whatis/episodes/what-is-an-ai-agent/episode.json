@@ -190,12 +190,15 @@
     "9": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261217_063247_25265495-e79b-4ad9-a7df-5297b73ca8bc.mp3"
   },
   "status": {
-    "state": "uploaded_private_review",
+    "state": "published",
     "youtube_id": "svAHnh7g4rw",
     "uploaded": "2026-12-21",
     "upload_path": "Precise Channel Manager MCP (direct YouTube API), private (forced: gate revision round)",
     "note": "Thumbnail = committed thumbnail.png (fallback design); AI thumb_a.jpg was not kept. Playlists added. Captions pending connector tool refresh.",
-    "media_commit": "6a8207568a56598c06ac3a442d315eec694ce3ee"
+    "media_commit": "6a8207568a56598c06ac3a442d315eec694ce3ee",
+    "privacy": "public",
+    "published": "2026-12-21",
+    "approved_by": "Richard (override of forced-private, in chat)"
   },
   "thumbnail": {
     "chosen": "thumbs/thumb_a.jpg",
