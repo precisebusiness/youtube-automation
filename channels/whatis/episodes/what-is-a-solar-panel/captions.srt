@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:05,610
+Once the sun goes down, every solar panel on every roof drops to zero.
+
+2
+00:00:05,610 --> 00:00:17,953
+By the end of this video you'll know exactly why, what a solar panel really is, and why, in the same sunlight, a cold day can out-produce a scorching one.
+
+3
+00:00:18,303 --> 00:00:20,791
+Start with that sunset problem.
+
+4
+00:00:20,791 --> 00:00:24,082
+When the light goes, output goes to zero.
+
+5
+00:00:24,082 --> 00:00:28,657
+No light, no power, and nothing saved up for the evening.
+
+6
+00:00:28,657 --> 00:00:30,263
+That isn't a defect.
+
+7
+00:00:30,263 --> 00:00:34,758
+It tells you exactly what a panel is, and what it isn't.
+
+8
+00:00:34,758 --> 00:00:38,772
+And it's the key to everything else in this video.
+
+9
+00:00:39,122 --> 00:00:41,293
+Think of it as a pump, not a tank.
+
+10
+00:00:41,293 --> 00:00:45,061
+If you remember one idea from this video, make it this one.
+
+11
+00:00:45,061 --> 00:00:47,807
+A pump moves water only while it's running.
+
+12
+00:00:47,807 --> 00:00:49,723
+A tank stores water for later.
+
+13
+00:00:49,723 --> 00:00:54,832
+A solar panel is the pump: it pushes electricity only while light is hitting it.
+
+14
+00:00:54,832 --> 00:00:59,366
+That's why homes that want solar power at night add a separate battery.
+
+15
+00:00:59,366 --> 00:01:00,899
+The battery is the tank.
+
+16
+00:01:00,899 --> 00:01:02,879
+The panel itself holds nothing.
+
+17
+00:01:03,229 --> 00:01:05,497
+So what's doing the pumping?
+
+18
+00:01:05,497 --> 00:01:09,386
+A sheet of small cells, usually made of silicon.
+
+19
+00:01:09,386 --> 00:01:21,296
+When light strikes a cell, its energy knocks electrons loose, and the cell is built so they can only leave in one direction, out through the wires.
+
+20
+00:01:21,296 --> 00:01:24,537
+That one-way flow is direct current, DC.
+
+21
+00:01:24,537 --> 00:01:32,720
+Your outlets and the power grid use alternating current, AC, so a box called an inverter converts it.
+
+22
+00:01:32,720 --> 00:01:37,420
+Then it can run your fridge, or flow back out to the grid.
+
+23
+00:01:37,770 --> 00:01:42,100
+Scientists call this the photovoltaic effect.
+
+24
+00:01:42,100 --> 00:01:46,815
+Photo means light, and voltaic means electricity.
+
+25
+00:01:46,815 --> 00:01:49,895
+No fuel burns and nothing spins.
+
+26
+00:01:49,895 --> 00:01:53,455
+Light goes in, electricity comes out.
+
+27
+00:01:53,455 --> 00:01:55,765
+That's the entire trick.
+
+28
+00:01:56,115 --> 00:01:58,988
+How much of the light actually gets used?
+
+29
+00:01:58,988 --> 00:02:06,347
+As of 2026, most home panels convert roughly twenty to twenty-three percent of the sunlight hitting them.
+
+30
+00:02:06,347 --> 00:02:11,533
+The rest bounces off or turns into heat, and heat works against the panel.
+
+31
+00:02:11,533 --> 00:02:16,018
+In the same sunlight, a hot panel produces less than a cool one.
+
+32
+00:02:16,018 --> 00:02:20,994
+So, hour for hour, a bright, cold day can beat a bright, scorching one.
+
+33
+00:02:21,344 --> 00:02:24,070
+The good news is how slowly they wear out.
+
+34
+00:02:24,070 --> 00:02:36,860
+Research from the Energy Department's National Renewable Energy Laboratory, now called the National Laboratory of the Rockies, found that panels lose about half a percent of their output each year.
+
+35
+00:02:36,860 --> 00:02:43,157
+Twenty years in, a typical panel still delivers around ninety percent of what it did in year one.
+
+36
+00:02:43,507 --> 00:02:46,987
+The short version: light in, electricity out.
+
+37
+00:02:46,987 --> 00:02:54,643
+The panel makes DC, the inverter makes AC, and it's a pump, not a tank, so no light means no power.
+
+38
+00:02:54,643 --> 00:03:02,145
+Next time you see a roof full of panels after dark, you'll know they're already done for the day.
+
+39
+00:03:02,145 --> 00:03:10,111
+If that cleared it up, subscribe to What Is?, where every video answers one question people search for.
