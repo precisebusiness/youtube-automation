@@ -74,8 +74,7 @@
   },
   "contains_synthetic_media": true,
   "upload": {
-    "method": "github-actions",
-    "secret": "YT_REFRESH_TOKEN_PBS",
-    "note": "Zapier upload retired 2026-12-20 (shared-quota 429s); zapier_connection_id kept for read/thumbnail calls"
+    "method": "precise-mcp",
+    "note": "Precise MCP connector (own YouTube API, audited). Captions mandatory. Zapier/GitHub Actions upload retired 2026-12-21."
   }
 }

@@ -80,22 +80,35 @@ episode.json `thumb_alternates` (for YouTube Studio's Test & Compare, which the 
 Render check: extract 8 stills spread across the video and LOOK at them (text overflow, overlaps, empty
 scenes, caption collisions). Check duration is within `length_seconds`. Fix and re-render once if needed.
 
-## 6. Publish (≈2 min)
-Uploads run in GitHub Actions with Richard's own Google Cloud project (docs/SETUP_YOUTUBE_API.md).
-Zapier upload is retired (shared quota → 429s); Zapier stays for reads.
-1. Add `playlists` (titles) to episode.json if the topic belongs in one. Commit episode.json to main first.
-2. `python3 publisher/stage.py channels/<channel>/episodes/<slug> --publish-at <next cadence slot, UTC RFC 3339>`
-   It builds captions.srt from timing.json, dry-run validates every YouTube limit, then pushes
-   `publish/<channel>/<slug>`. Privacy = channel default, forced PRIVATE when qa.forced_private_reason is set
-   (Kokoro fallback, a gate revision round, a render fix). Never pass `--override-forced-private` unless
-   Richard approved that specific episode.
-3. GitHub Actions uploads (token's channel id must match, ledger + last-50-titles duplicate check), sets
-   thumbnail, captions, playlists, AI-content disclosure, then writes `channels/<c>/ledger/uploads.json` and
-   episode.json status on main and deletes the branch.
-4. `git pull` and read uploads.json for the slug (allow ~3 min). Missing after 10 min, or a GitHub issue
-   "Upload failed" exists → set status `rendered_upload_pending`, notify Richard with the run link, stop.
-   Never stage the same slug twice while its branch exists.
-5. If the record's `privacy` differs from what was requested, notify Richard (likely the API audit rule).
+## 6. Publish — Precise MCP connector (≈3 min)
+All uploads go through the **Precise MCP** connector (Richard's own YouTube API server, audited, all 3 channels
+linked). Load its tools with ToolSearch ("select:mcp__Precise_MCP__server_status,mcp__Precise_MCP__list_videos,
+mcp__Precise_MCP__upload_video,mcp__Precise_MCP__list_captions,mcp__Precise_MCP__upload_captions,
+mcp__Precise_MCP__update_video,mcp__Precise_MCP__list_playlists,mcp__Precise_MCP__add_to_playlist,
+mcp__Precise_MCP__set_thumbnail,mcp__Precise_MCP__get_video"). Zapier upload and the GitHub Actions uploader are
+retired (kept only as a fallback if Precise MCP is down — then upload nothing, notify Richard, stop).
+
+1. `server_status` → uploads enabled and the channel is linked. If not, status `rendered_upload_pending`, notify, stop.
+2. Duplicate guard: `list_videos` (max 20) for the channel. Same title, or the slug already in the ledger's
+   `published` → do NOT upload; record the existing id and continue at step 6.
+3. Stage the files: `python3 publisher/stage.py channels/<channel>/episodes/<slug>` (default target mcp).
+   It builds captions.srt from timing.json, dry-run validates every YouTube limit, pushes an orphan
+   `upload/<channel>/<slug>` branch and writes build/upload_package.json with pinned raw.githubusercontent URLs.
+   Commit the SRT to the episode folder as `captions.srt` (it is the permanent caption record).
+4. `upload_video` with: channel = channel.json youtube_handle; video_url and thumbnail_url from
+   upload_package.json; title/description/tags/category_id from meta; contains_synthetic_media = true;
+   made_for_kids = false; default_language "en"; **captions_text = the full SRT text (never captions_url:
+   raw GitHub text files have no Content-Length and the connector rejects them)**; playlist_id = the first
+   playlist (ids via `list_playlists`). Privacy: if meta.privacy is public → privacy_status "private" +
+   publish_at = the next cadence slot (channel.json cadence, America/Chicago, ISO 8601 with offset). If meta
+   forces private (qa.forced_private_reason) → privacy_status "private", no publish_at, and tell Richard why.
+5. Any further playlists → `add_to_playlist`. If the upload response shows no thumbnail → `set_thumbnail`.
+6. **Captions are mandatory.** `list_captions` must show a track with kind "uploaded", language en. If missing,
+   `upload_captions` (captions_text, name "English", replace_existing true) once more. Still missing → 
+   `update_video` privacy_status "private" with NO publish_at (unschedules it), status `captions_failed`,
+   notify Richard, stop. A video never goes public without uploaded captions.
+7. `get_video` → confirm channel id, privacy/publishAt as intended, hasCustomThumbnail true.
+8. Delete the hand-off branch: `git push origin --delete upload/<channel>/<slug>`.
 
 ## 6b. A/B test
 Follow docs/ABTEST.md: try Track 1 (native, via Chrome or Richard), else schedule Track 2 rotation.

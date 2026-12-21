@@ -47,6 +47,9 @@ def main():
     ap.add_argument("--override-forced-private", metavar="REASON",
                     help="publish per channel default even though qa forced private (Richard approved; say why)")
     ap.add_argument("--no-push", action="store_true", help="build the package only (for testing)")
+    ap.add_argument("--target", choices=["mcp", "actions"], default="mcp",
+                    help="mcp (default): push an orphan upload/<channel>/<slug> branch and print the public URLs "
+                         "for the Precise MCP upload_video tool. actions: legacy GitHub Actions upload.")
     a = ap.parse_args()
 
     ep_dir = os.path.abspath(a.episode_dir)
@@ -91,6 +94,25 @@ def main():
     subprocess.run([sys.executable, os.path.join(ROOT, "publisher", "upload.py"), "--pkg", pkg,
                     "--repo", ROOT, "--dry-run"], check=True)
     if a.no_push:
+        return
+
+    if a.target == "mcp":
+        branch = f"upload/{ch}/{slug}"
+        sh("git", "init", "-q", "-b", "media", cwd=pkg)
+        sh("git", "add", "-f", ".", cwd=pkg)
+        sh("git", "-c", "user.name=pipeline", "-c", "user.email=pipeline@users.noreply.github.com",
+           "commit", "-qm", f"media {ch}/{slug}", cwd=pkg)
+        sha = sh("git", "rev-parse", "HEAD", cwd=pkg)
+        sh("git", "push", "-q", "-f", REMOTE, f"media:refs/heads/{branch}", cwd=pkg)
+        base = f"https://raw.githubusercontent.com/precisebusiness/youtube-automation/{sha}"
+        out = {"branch": branch, "commit": sha, "package_dir": pkg,
+               "video_url": f"{base}/video.mp4",
+               "thumbnail_url": f"{base}/{next((n for n in os.listdir(pkg) if n.startswith('thumbnail')), '')}" if thumb else None,
+               "captions_url": f"{base}/captions.srt" if caps else None,
+               "captions_srt_path": os.path.join(pkg, "captions.srt") if caps else None,
+               "meta": meta}
+        json.dump(out, open(os.path.join(ep_dir, "build", "upload_package.json"), "w"), indent=2)
+        print(json.dumps(out, indent=2))
         return
 
     branch = f"publish/{ch}/{slug}"
