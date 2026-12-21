@@ -1,1 +1,1479 @@
-{"published": [], "rejected": [], "backlog": []}
+{
+  "published": [],
+  "rejected": [],
+  "backlog": [
+    {
+      "cluster": "Managed IT",
+      "topic": "How to Choose an IT Company in Houston",
+      "keyword": "it services houston",
+      "flags": [
+        "buyer",
+        "local"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 590,
+      "keyword_difficulty": 24,
+      "opportunity": 27.38,
+      "rank": 1
+    },
+    {
+      "cluster": "Network",
+      "topic": "What Is Structured Cabling?",
+      "keyword": "structured cabling",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 2900,
+      "keyword_difficulty": 24,
+      "opportunity": 26.31,
+      "rank": 2
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "VoIP vs Landline for Business",
+      "keyword": "voip vs landline",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 320,
+      "keyword_difficulty": 28,
+      "opportunity": 23.45,
+      "rank": 3
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is Co-Managed IT?",
+      "keyword": "co managed it",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 1600,
+      "keyword_difficulty": 45,
+      "opportunity": 22.91,
+      "rank": 4
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "How Much Do Managed IT Services Cost?",
+      "keyword": "managed it services cost",
+      "flags": [
+        "buyer",
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 140,
+      "keyword_difficulty": 22,
+      "opportunity": 21.76,
+      "rank": 5
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is MDR (Managed Detection and Response)?",
+      "keyword": "mdr",
+      "flags": [
+        "ambiguous-keyword",
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 18100,
+      "keyword_difficulty": 33,
+      "opportunity": 18.54,
+      "rank": 6
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Should Be in a Managed IT Contract?",
+      "keyword": "msp contract",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 210,
+      "keyword_difficulty": 39,
+      "opportunity": 18.42,
+      "rank": 7
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "How Does Phone Number Porting Work?",
+      "keyword": "port phone number",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 2900,
+      "keyword_difficulty": null,
+      "opportunity": 18.0,
+      "rank": 8
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is a vCIO (Virtual CIO)?",
+      "keyword": "vcio",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 880,
+      "keyword_difficulty": 53,
+      "opportunity": 17.99,
+      "rank": 9
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is a Vulnerability Scan?",
+      "keyword": "vulnerability scan",
+      "flags": [
+        "offer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": null,
+      "opportunity": 17.49,
+      "rank": 10
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is a Cyber Risk Assessment?",
+      "keyword": "cyber risk assessment",
+      "flags": [
+        "buyer",
+        "offer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 210,
+      "keyword_difficulty": 52,
+      "opportunity": 17.39,
+      "rank": 11
+    },
+    {
+      "cluster": "Network",
+      "topic": "What Is a VLAN?",
+      "keyword": "vlan",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 12100,
+      "keyword_difficulty": null,
+      "opportunity": 16.33,
+      "rank": 12
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is Hardware as a Service (HaaS)?",
+      "keyword": "hardware as a service",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 390,
+      "keyword_difficulty": 38,
+      "opportunity": 16.06,
+      "rank": 13
+    },
+    {
+      "cluster": "Network",
+      "topic": "Dedicated Internet vs Business Broadband",
+      "keyword": "dedicated internet access",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 720,
+      "keyword_difficulty": 58,
+      "opportunity": 15.6,
+      "rank": 14
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "Is Call Recording Legal in Texas?",
+      "keyword": "call recording laws texas",
+      "flags": [
+        "legal",
+        "local"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 1300,
+      "keyword_difficulty": 50,
+      "opportunity": 15.57,
+      "rank": 15
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Least Privilege Access?",
+      "keyword": "least privilege",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 5400,
+      "keyword_difficulty": null,
+      "opportunity": 14.93,
+      "rank": 16
+    },
+    {
+      "cluster": "Compliance",
+      "topic": "What Is SOC 2?",
+      "keyword": "soc 2",
+      "flags": [
+        "legal"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 22200,
+      "keyword_difficulty": 67,
+      "opportunity": 14.34,
+      "rank": 17
+    },
+    {
+      "cluster": "Compliance",
+      "topic": "What Is CMMC?",
+      "keyword": "cmmc",
+      "flags": [
+        "legal",
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 27100,
+      "keyword_difficulty": 68,
+      "opportunity": 14.19,
+      "rank": 18
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is Microsoft Defender for Business?",
+      "keyword": "microsoft defender for business",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 1000,
+      "keyword_difficulty": 53,
+      "opportunity": 14.1,
+      "rank": 19
+    },
+    {
+      "cluster": "Network",
+      "topic": "Does a Small Business Still Need a Server?",
+      "keyword": "small business server",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 480,
+      "keyword_difficulty": null,
+      "opportunity": 13.94,
+      "rank": 20
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "SharePoint vs OneDrive vs Teams: Where Should Files Go?",
+      "keyword": "sharepoint vs onedrive",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 2900,
+      "keyword_difficulty": null,
+      "opportunity": 13.85,
+      "rank": 21
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "Google Workspace vs Microsoft 365 for Small Business",
+      "keyword": "google workspace vs microsoft 365",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 1000,
+      "keyword_difficulty": 65,
+      "opportunity": 13.65,
+      "rank": 22
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "5 Signs Your Business Has Outgrown Its IT Guy",
+      "keyword": "small business it support",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": 72,
+      "opportunity": 13.26,
+      "rank": 23
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is a VoIP Phone System?",
+      "keyword": "voip phone system",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 6600,
+      "keyword_difficulty": 74,
+      "opportunity": 12.91,
+      "rank": 24
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "Managed IT Services vs Break-Fix: Which Costs Less?",
+      "keyword": "managed it services vs break fix",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 20,
+      "keyword_difficulty": 27,
+      "opportunity": 12.35,
+      "rank": 25
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is BYOD (Bring Your Own Device)?",
+      "keyword": "byod",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 12100,
+      "keyword_difficulty": 70,
+      "opportunity": 12.25,
+      "rank": 26
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is a Managed Service Provider (MSP)?",
+      "keyword": "managed service provider",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 18100,
+      "keyword_difficulty": 78,
+      "opportunity": 12.18,
+      "rank": 27
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "What Is an Immutable Backup?",
+      "keyword": "immutable backup",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 1000,
+      "keyword_difficulty": 60,
+      "opportunity": 12.0,
+      "rank": 28
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is EDR (Endpoint Detection and Response)?",
+      "keyword": "edr",
+      "flags": [
+        "ambiguous-keyword"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 27100,
+      "keyword_difficulty": 46,
+      "opportunity": 11.97,
+      "rank": 29
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "What Is Backup and Disaster Recovery (BDR)?",
+      "keyword": "backup and disaster recovery",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 390,
+      "keyword_difficulty": 65,
+      "opportunity": 11.79,
+      "rank": 30
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is SIP Trunking?",
+      "keyword": "sip trunking",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": 68,
+      "opportunity": 11.66,
+      "rank": 31
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Are DMARC, SPF and DKIM?",
+      "keyword": "dmarc",
+      "flags": [
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 9900,
+      "keyword_difficulty": 71,
+      "opportunity": 11.59,
+      "rank": 32
+    },
+    {
+      "cluster": "Compliance",
+      "topic": "What Is PCI Compliance?",
+      "keyword": "pci compliance",
+      "flags": [
+        "legal",
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 18100,
+      "keyword_difficulty": 73,
+      "opportunity": 11.5,
+      "rank": 33
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Do Cyber Insurance Companies Require?",
+      "keyword": "cyber insurance requirements",
+      "flags": [
+        "buyer",
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 110,
+      "keyword_difficulty": 57,
+      "opportunity": 11.41,
+      "rank": 34
+    },
+    {
+      "cluster": "Network",
+      "topic": "What Is a Managed Switch?",
+      "keyword": "managed switch",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 3600,
+      "keyword_difficulty": 69,
+      "opportunity": 11.02,
+      "rank": 35
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Security Awareness Training?",
+      "keyword": "security awareness training",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": 77,
+      "opportunity": 10.89,
+      "rank": 36
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "Microsoft 365 Business Basic vs Standard vs Premium",
+      "keyword": "microsoft 365 business premium vs standard",
+      "flags": [
+        "buyer",
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 110,
+      "keyword_difficulty": null,
+      "opportunity": 10.62,
+      "rank": 37
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "Is Microsoft 365 Backed Up? What Most Businesses Miss",
+      "keyword": "microsoft 365 backup",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 1000,
+      "keyword_difficulty": 74,
+      "opportunity": 10.14,
+      "rank": 38
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "What Are RTO and RPO?",
+      "keyword": "rto and rpo",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": 73,
+      "opportunity": 9.84,
+      "rank": 39
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Penetration Testing?",
+      "keyword": "penetration testing",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 18100,
+      "keyword_difficulty": 77,
+      "opportunity": 9.79,
+      "rank": 40
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is an SLA in IT Support?",
+      "keyword": "sla",
+      "flags": [
+        "ambiguous-keyword"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 60500,
+      "keyword_difficulty": null,
+      "opportunity": 9.56,
+      "rank": 41
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is Microsoft Intune?",
+      "keyword": "intune",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 33100,
+      "keyword_difficulty": 58,
+      "opportunity": 9.49,
+      "rank": 42
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is DNS Filtering?",
+      "keyword": "dns filtering",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": 74,
+      "opportunity": 9.47,
+      "rank": 43
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is 10DLC Business Texting?",
+      "keyword": "10dlc",
+      "flags": [
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 2400,
+      "keyword_difficulty": 72,
+      "opportunity": 9.46,
+      "rank": 44
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is Jitter (and Why VoIP Calls Break Up)?",
+      "keyword": "jitter",
+      "flags": [
+        "ambiguous-keyword"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 49500,
+      "keyword_difficulty": null,
+      "opportunity": 9.39,
+      "rank": 45
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is SIEM?",
+      "keyword": "siem",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 27100,
+      "keyword_difficulty": 79,
+      "opportunity": 9.31,
+      "rank": 46
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Cyber Insurance?",
+      "keyword": "cyber insurance",
+      "flags": [
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 3600,
+      "keyword_difficulty": 74,
+      "opportunity": 9.25,
+      "rank": 47
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is Active Directory?",
+      "keyword": "active directory",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 14800,
+      "keyword_difficulty": 78,
+      "opportunity": 9.17,
+      "rank": 48
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is a Softphone?",
+      "keyword": "softphone",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 2900,
+      "keyword_difficulty": 74,
+      "opportunity": 9.0,
+      "rank": 49
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is Voicemail to Email?",
+      "keyword": "voicemail to email",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 260,
+      "keyword_difficulty": 63,
+      "opportunity": 8.94,
+      "rank": 50
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is Single Sign-On (SSO)?",
+      "keyword": "single sign on",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 18100,
+      "keyword_difficulty": 79,
+      "opportunity": 8.94,
+      "rank": 51
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is a Ring Group?",
+      "keyword": "ring group",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 170,
+      "keyword_difficulty": null,
+      "opportunity": 8.92,
+      "rank": 52
+    },
+    {
+      "cluster": "Compliance",
+      "topic": "What Is the Texas Data Breach Notification Law?",
+      "keyword": "texas data breach notification law",
+      "flags": [
+        "legal",
+        "local",
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 170,
+      "keyword_difficulty": null,
+      "opportunity": 8.92,
+      "rank": 53
+    },
+    {
+      "cluster": "Compliance",
+      "topic": "What Is HIPAA Compliance for IT?",
+      "keyword": "hipaa compliance",
+      "flags": [
+        "legal",
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 22200,
+      "keyword_difficulty": 80,
+      "opportunity": 8.69,
+      "rank": 54
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is a Technology Roadmap?",
+      "keyword": "technology roadmap",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 720,
+      "keyword_difficulty": 70,
+      "opportunity": 8.57,
+      "rank": 55
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "What Is a Disaster Recovery Plan?",
+      "keyword": "disaster recovery plan",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 2400,
+      "keyword_difficulty": 75,
+      "opportunity": 8.45,
+      "rank": 56
+    },
+    {
+      "cluster": "Network",
+      "topic": "What Is SD-WAN?",
+      "keyword": "sd-wan",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 9900,
+      "keyword_difficulty": 79,
+      "opportunity": 8.39,
+      "rank": 57
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "What Is a Data Retention Policy?",
+      "keyword": "data retention policy",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 880,
+      "keyword_difficulty": 72,
+      "opportunity": 8.24,
+      "rank": 58
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is a Hosted PBX?",
+      "keyword": "hosted pbx",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 720,
+      "keyword_difficulty": 78,
+      "opportunity": 8.17,
+      "rank": 59
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "In-House IT vs Outsourced IT for Small Business",
+      "keyword": "in house vs outsourced it",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 10,
+      "keyword_difficulty": 38,
+      "opportunity": 8.06,
+      "rank": 60
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "What Is Cloud Backup?",
+      "keyword": "cloud backup",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": 78,
+      "opportunity": 8.02,
+      "rank": 61
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is an Incident Response Plan?",
+      "keyword": "incident response plan",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 1600,
+      "keyword_difficulty": 75,
+      "opportunity": 8.01,
+      "rank": 62
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Spear Phishing?",
+      "keyword": "spear phishing",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 14800,
+      "keyword_difficulty": 81,
+      "opportunity": 7.92,
+      "rank": 63
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is E911 for VoIP?",
+      "keyword": "e911",
+      "flags": [
+        "ambiguous-keyword",
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 1600,
+      "keyword_difficulty": 51,
+      "opportunity": 7.85,
+      "rank": 64
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "What Is a NAS (Network Attached Storage)?",
+      "keyword": "nas",
+      "flags": [
+        "ambiguous-keyword"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 165000,
+      "keyword_difficulty": 70,
+      "opportunity": 7.83,
+      "rank": 65
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is a Cloud Contact Center (CCaaS)?",
+      "keyword": "ccaas",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 2900,
+      "keyword_difficulty": 78,
+      "opportunity": 7.62,
+      "rank": 66
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "What Is the 3-2-1 Backup Rule?",
+      "keyword": "3-2-1 backup rule",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 1900,
+      "keyword_difficulty": 77,
+      "opportunity": 7.54,
+      "rank": 67
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is an IT Audit?",
+      "keyword": "it audit",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 1600,
+      "keyword_difficulty": 82,
+      "opportunity": 7.5,
+      "rank": 68
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is RMM (Remote Monitoring and Management)?",
+      "keyword": "rmm",
+      "flags": [
+        "ambiguous-keyword"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 5400,
+      "keyword_difficulty": 60,
+      "opportunity": 7.46,
+      "rank": 69
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is UCaaS (Unified Communications)?",
+      "keyword": "ucaas",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 2400,
+      "keyword_difficulty": 78,
+      "opportunity": 7.44,
+      "rank": 70
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is a Phishing Simulation?",
+      "keyword": "phishing simulation",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 480,
+      "keyword_difficulty": 73,
+      "opportunity": 7.24,
+      "rank": 71
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "What Is a UPS Battery Backup?",
+      "keyword": "ups battery backup",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 8100,
+      "keyword_difficulty": 82,
+      "opportunity": 7.04,
+      "rank": 72
+    },
+    {
+      "cluster": "Compliance",
+      "topic": "What Is the FTC Safeguards Rule?",
+      "keyword": "ftc safeguards rule",
+      "flags": [
+        "legal",
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 590,
+      "keyword_difficulty": 75,
+      "opportunity": 6.93,
+      "rank": 73
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Invoice Fraud (Payment Change Scams)?",
+      "keyword": "invoice fraud",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 170,
+      "keyword_difficulty": 69,
+      "opportunity": 6.91,
+      "rank": 74
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is a Next-Generation Firewall?",
+      "keyword": "next generation firewall",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 6600,
+      "keyword_difficulty": 82,
+      "opportunity": 6.88,
+      "rank": 75
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "What Is a Business Continuity Plan?",
+      "keyword": "business continuity plan",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 6600,
+      "keyword_difficulty": 82,
+      "opportunity": 6.88,
+      "rank": 76
+    },
+    {
+      "cluster": "Network",
+      "topic": "Business Firewall vs Home Router: What's the Difference?",
+      "keyword": "business firewall",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 140,
+      "keyword_difficulty": 68,
+      "opportunity": 6.87,
+      "rank": 77
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "Windows 11 Pro vs Home: Which Does a Business Need?",
+      "keyword": "windows 11 pro vs home",
+      "flags": [
+        "volume-missing"
+      ],
+      "status": "queued",
+      "search_volume_us_google": null,
+      "keyword_difficulty": null,
+      "opportunity": 6.8,
+      "rank": 78
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is a Shared Mailbox?",
+      "keyword": "shared mailbox",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 880,
+      "keyword_difficulty": 77,
+      "opportunity": 6.77,
+      "rank": 79
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is Patch Management?",
+      "keyword": "patch management",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 1000,
+      "keyword_difficulty": 78,
+      "opportunity": 6.6,
+      "rank": 80
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is a SOC (Security Operations Center)?",
+      "keyword": "security operations center",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": 82,
+      "opportunity": 6.56,
+      "rank": 81
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "Antivirus vs EDR: What's the Difference?",
+      "keyword": "edr vs antivirus",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 210,
+      "keyword_difficulty": 72,
+      "opportunity": 6.5,
+      "rank": 82
+    },
+    {
+      "cluster": "Network",
+      "topic": "What Is a Guest Wi-Fi Network?",
+      "keyword": "guest wifi",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 1600,
+      "keyword_difficulty": 80,
+      "opportunity": 6.41,
+      "rank": 83
+    },
+    {
+      "cluster": "Network",
+      "topic": "What Is a Wireless Access Point?",
+      "keyword": "wireless access point",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 9900,
+      "keyword_difficulty": 84,
+      "opportunity": 6.39,
+      "rank": 84
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "How Much Does a Business Phone System Cost?",
+      "keyword": "business phone system cost",
+      "flags": [
+        "buyer",
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 70,
+      "keyword_difficulty": 74,
+      "opportunity": 6.24,
+      "rank": 85
+    },
+    {
+      "cluster": "Network",
+      "topic": "What Is Network Monitoring?",
+      "keyword": "network monitoring",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 1300,
+      "keyword_difficulty": 80,
+      "opportunity": 6.23,
+      "rank": 86
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Does Downtime Really Cost a Small Business?",
+      "keyword": "cost of downtime",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 110,
+      "keyword_difficulty": 77,
+      "opportunity": 6.1,
+      "rank": 87
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is Microsoft Entra ID?",
+      "keyword": "entra id",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 12100,
+      "keyword_difficulty": 71,
+      "opportunity": 5.92,
+      "rank": 88
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Business Email Compromise (BEC)?",
+      "keyword": "business email compromise",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 1900,
+      "keyword_difficulty": 82,
+      "opportunity": 5.9,
+      "rank": 89
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is an IT Security Policy?",
+      "keyword": "information security policy",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 590,
+      "keyword_difficulty": 79,
+      "opportunity": 5.82,
+      "rank": 90
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is an IT Help Desk?",
+      "keyword": "help desk",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 27100,
+      "keyword_difficulty": 74,
+      "opportunity": 5.76,
+      "rank": 91
+    },
+    {
+      "cluster": "Compliance",
+      "topic": "What Is Cyber Hygiene?",
+      "keyword": "cyber hygiene",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 720,
+      "keyword_difficulty": 80,
+      "opportunity": 5.71,
+      "rank": 92
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is Call Routing?",
+      "keyword": "call routing",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 480,
+      "keyword_difficulty": 79,
+      "opportunity": 5.63,
+      "rank": 93
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is a Toll-Free Number?",
+      "keyword": "toll free number",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 5400,
+      "keyword_difficulty": 85,
+      "opportunity": 5.6,
+      "rank": 94
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "How to Budget for IT in a Small Business",
+      "keyword": "it budget",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 320,
+      "keyword_difficulty": 83,
+      "opportunity": 5.54,
+      "rank": 95
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Credential Stuffing?",
+      "keyword": "credential stuffing",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": 85,
+      "opportunity": 5.47,
+      "rank": 96
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is Exchange Online?",
+      "keyword": "exchange online",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": 85,
+      "opportunity": 5.47,
+      "rank": 97
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Dark Web Monitoring?",
+      "keyword": "dark web monitoring",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 1600,
+      "keyword_difficulty": 83,
+      "opportunity": 5.45,
+      "rank": 98
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is an Auto Attendant?",
+      "keyword": "auto attendant",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 720,
+      "keyword_difficulty": 81,
+      "opportunity": 5.43,
+      "rank": 99
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Conditional Access?",
+      "keyword": "conditional access",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 880,
+      "keyword_difficulty": 82,
+      "opportunity": 5.3,
+      "rank": 100
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is IT Asset Management?",
+      "keyword": "it asset management",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 1600,
+      "keyword_difficulty": 84,
+      "opportunity": 5.13,
+      "rank": 101
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is the Gift Card Scam Targeting Employees?",
+      "keyword": "gift card scam",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 3600,
+      "keyword_difficulty": 86,
+      "opportunity": 4.98,
+      "rank": 102,
+      "pin_first_on_or_after": "2026-12-22"
+    },
+    {
+      "cluster": "Managed IT",
+      "topic": "What Is Employee IT Offboarding (and Why It Matters)?",
+      "keyword": "employee offboarding",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 140,
+      "keyword_difficulty": 78,
+      "opportunity": 4.72,
+      "rank": 103
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Windows 10 End of Support Means for Your Business",
+      "keyword": "windows 10 end of life",
+      "flags": [
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 49500,
+      "keyword_difficulty": 90,
+      "opportunity": 4.69,
+      "rank": 104
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Email Spoofing?",
+      "keyword": "email spoofing",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 3600,
+      "keyword_difficulty": 87,
+      "opportunity": 4.62,
+      "rank": 105
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is Data Loss Prevention (DLP)?",
+      "keyword": "data loss prevention",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 14800,
+      "keyword_difficulty": 89,
+      "opportunity": 4.59,
+      "rank": 106
+    },
+    {
+      "cluster": "Network",
+      "topic": "What Is Internet Failover (Dual WAN)?",
+      "keyword": "dual wan",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 170,
+      "keyword_difficulty": 80,
+      "opportunity": 4.46,
+      "rank": 107
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is Mobile Device Management (MDM)?",
+      "keyword": "mobile device management",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 4400,
+      "keyword_difficulty": 88,
+      "opportunity": 4.37,
+      "rank": 108
+    },
+    {
+      "cluster": "Compliance",
+      "topic": "What Is the NIST Cybersecurity Framework?",
+      "keyword": "nist cybersecurity framework",
+      "flags": [
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 8100,
+      "keyword_difficulty": 90,
+      "opportunity": 3.91,
+      "rank": 109
+    },
+    {
+      "cluster": "Backup & DR",
+      "topic": "Hurricane Prep for Your Business IT",
+      "keyword": "hurricane preparedness for business",
+      "flags": [
+        "local",
+        "seasonal"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 10,
+      "keyword_difficulty": 65,
+      "opportunity": 3.5,
+      "rank": 110,
+      "pin_first_on_or_after": "2027-05-18"
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is a Professional Business Email?",
+      "keyword": "business email",
+      "flags": [
+        "ambiguous-keyword"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 18100,
+      "keyword_difficulty": 84,
+      "opportunity": 3.41,
+      "rank": 111
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is QoS (Quality of Service)?",
+      "keyword": "qos",
+      "flags": [
+        "ambiguous-keyword"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 9900,
+      "keyword_difficulty": 83,
+      "opportunity": 3.4,
+      "rank": 112
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Is a Business Password Manager?",
+      "keyword": "password manager",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 1500000,
+      "keyword_difficulty": 90,
+      "opportunity": 3.09,
+      "rank": 113
+    },
+    {
+      "cluster": "Cybersecurity",
+      "topic": "What Happens After a Small Business Gets Hacked?",
+      "keyword": "small business cyber attack",
+      "flags": [
+        "buyer"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 70,
+      "keyword_difficulty": 89,
+      "opportunity": 2.64,
+      "rank": 114
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is OneDrive for Business?",
+      "keyword": "onedrive",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 1500000,
+      "keyword_difficulty": 94,
+      "opportunity": 1.85,
+      "rank": 115
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is Microsoft 365 Copilot?",
+      "keyword": "microsoft copilot",
+      "flags": [
+        "nav-heavy",
+        "verify-current"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 673000,
+      "keyword_difficulty": 94,
+      "opportunity": 1.75,
+      "rank": 116
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is Microsoft 365 for Business?",
+      "keyword": "microsoft 365 business",
+      "flags": [],
+      "status": "queued",
+      "search_volume_us_google": 6600,
+      "keyword_difficulty": 96,
+      "opportunity": 1.53,
+      "rank": 117
+    },
+    {
+      "cluster": "Network",
+      "topic": "What Is Remote Desktop?",
+      "keyword": "remote desktop",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 110000,
+      "keyword_difficulty": 94,
+      "opportunity": 1.51,
+      "rank": 118
+    },
+    {
+      "cluster": "Microsoft 365",
+      "topic": "What Is SharePoint?",
+      "keyword": "sharepoint",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 673000,
+      "keyword_difficulty": 95,
+      "opportunity": 1.46,
+      "rank": 119
+    },
+    {
+      "cluster": "VoIP",
+      "topic": "What Is Microsoft Teams Phone?",
+      "keyword": "teams phone",
+      "flags": [
+        "nav-heavy"
+      ],
+      "status": "queued",
+      "search_volume_us_google": 2400,
+      "keyword_difficulty": 96,
+      "opportunity": 0.68,
+      "rank": 120
+    }
+  ],
+  "backlog_meta": {
+    "ranked": "2026-12-21",
+    "method": "opportunity = log10(US Google monthly volume) x (100 - difficulty)/10; x0.5 ambiguous or navigational keyword; x1.3 buyer-intent topic; x1.2 ties directly to the Free Cyber Risk Scan",
+    "source": "SearchAtlas keyword research project 15358413",
+    "rules": [
+      "Max 1 'legal' (compliance/law) topic per 7 days",
+      "Gift card scam pinned to the first run (holiday season)",
+      "Hurricane prep pinned to the first slot on/after 2027-05-18 (season starts June 1)"
+    ],
+    "caveats": [
+      "Volumes are Google web, not YouTube",
+      "B2B topics are low-volume by nature; judged on scan bookings, not views"
+    ]
+  }
+}

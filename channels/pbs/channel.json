@@ -4,24 +4,29 @@
   "youtube_handle": "@precisebusinesssolutions",
   "zapier_connection_id": "028df345-0b51-8044-8da6-9355257288b3",
   "cadence": {
-    "per_week": 1,
+    "per_week": 3,
     "days": [
-      "Thu"
+      "Tue",
+      "Thu",
+      "Sat"
     ],
-    "publish_time_local": "07:00",
+    "run_time_local": "10:53",
+    "publish": "same day, as soon as captions/thumbnail checks pass",
     "timezone": "America/Chicago"
   },
   "length_seconds": [
     120,
     240
   ],
-  "audience": "Owners and office managers of small/mid businesses in Texas evaluating IT support, VoIP and security",
+  "audience": "Houston small business owners and office managers, 10-20 employees, evaluating IT support, cybersecurity and business phones",
   "pillars": [
-    "Managed IT explained",
-    "VoIP & phone systems",
+    "Managed IT & cost",
     "Cybersecurity for small business",
     "Backup & disaster recovery",
-    "Microsoft 365 & productivity"
+    "VoIP & business phones",
+    "Microsoft 365 & productivity",
+    "Network & office infrastructure",
+    "Compliance basics"
   ],
   "voice": {
     "provider": "higgsfield",
@@ -57,10 +62,15 @@
     "No vendor bashing by name; comparisons stay factual and sourced.",
     "Security content: defensive guidance only, no exploit steps.",
     "Compliance topics (HIPAA, PCI, CMMC): general education, recommend a qualified assessment.",
-    "CTA: free IT/VoIP assessment with Precise Business Solutions; no fabricated case studies or client logos."
+    "CTA: free IT/VoIP assessment with Precise Business Solutions; no fabricated case studies or client logos.",
+    "No invented statistics; a number only with a named, checked source.",
+    "No guarantees (hack-proof, 100% secure), no '#1/best in Houston', no fear-mongering.",
+    "Every video ends with the CTA: Free Cyber Risk Scan, website with UTM, phone (281) 612-1133 in the description.",
+    "Max one compliance/legal topic per 7 days; legal topics are general education and recommend a qualified professional.",
+    "Old 2018-19 SEO promo videos on the channel are left alone."
   ],
-  "default_status": "private",
-  "notes": "Brand channel: starts private-by-default until Richard approves the first 3 uploads.",
+  "default_status": "public",
+  "notes": "Brand channel. Since 2026-12-21 follows the What Is? rules: public same day after captions/thumbnail checks, unless the runbook forces private.",
   "youtube_channel_id": "UCkBXwqHylWjEqXpZMwbayOA",
   "thumbnails": {
     "provider": "higgsfield",
@@ -68,13 +78,16 @@
     "fallback": "engine/thumbnail.py"
   },
   "cta": {
-    "offer": null,
-    "website": null,
-    "phone": null
+    "offer": "Free Cyber Risk Scan",
+    "website": "https://precisebusinesssolutions.net/",
+    "phone": "(281) 612-1133",
+    "utm": "?utm_source=youtube&utm_medium=organic_video&utm_campaign=pbs_youtube&utm_content={slug}",
+    "note": "Swap website for the scan booking page once it exists (SCAN_URL still TO CONFIRM in the social playbook)."
   },
   "contains_synthetic_media": true,
   "upload": {
     "method": "precise-mcp",
     "note": "Precise MCP connector (own YouTube API, audited). Captions mandatory. Zapier/GitHub Actions upload retired 2026-12-21."
-  }
+  },
+  "category_id": 28
 }
