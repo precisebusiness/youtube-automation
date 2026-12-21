@@ -1,0 +1,209 @@
+{
+  "slug": "what-is-a-solar-panel",
+  "title": "What Is a Solar Panel?",
+  "structure": "problem-solution",
+  "style": {
+    "title_layout": "center",
+    "motif": "grid",
+    "captions": "box",
+    "transition": "slide",
+    "progress": "top",
+    "brand_pos": "tl",
+    "palette_index": 0,
+    "palette": {}
+  },
+  "keyword": "what is a solar panel",
+  "original_angle": "A solar panel is a pump, not a tank: it pushes electricity only while light hits it and stores nothing, so the panel's sunset shutdown explains what it is and why night-time solar needs a separate battery (the tank). Heat lowering output is a supporting detail.",
+  "thumb_text": "ZERO AT NIGHT",
+  "thumb_mark": "SUN",
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "WHAT IS",
+      "title": "A Solar Panel?",
+      "subtitle": "The pump on your roof",
+      "narration": "Once the sun goes down, every solar panel on every roof drops to zero. By the end of this video you'll know exactly why, what a solar panel really is, and why, in the same sunlight, a cold day can out-produce a scorching one."
+    },
+    {
+      "type": "bullets",
+      "heading": "The sunset problem",
+      "items": [
+        "No light, no power",
+        "Nothing saved for later",
+        "Night-time solar needs a battery"
+      ],
+      "narration": "Start with that sunset problem. When the light goes, output goes to zero. No light, no power, and nothing saved up for the evening. That isn't a defect. It tells you exactly what a panel is, and what it isn't. And it's the key to everything else in this video."
+    },
+    {
+      "type": "compare",
+      "heading": "A pump, not a tank",
+      "left": "Solar panel",
+      "right": "Battery",
+      "rows": [
+        [
+          "Makes power from light",
+          "Stores power for later"
+        ],
+        [
+          "Works only while light hits it",
+          "Works after dark"
+        ],
+        [
+          "Nothing to fill up",
+          "Charges and drains"
+        ]
+      ],
+      "narration": "Think of it as a pump, not a tank. If you remember one idea from this video, make it this one. A pump moves water only while it's running. A tank stores water for later. A solar panel is the pump: it pushes electricity only while light is hitting it. That's why homes that want solar power at night add a separate battery. The battery is the tank. The panel itself holds nothing."
+    },
+    {
+      "type": "steps",
+      "heading": "Inside the pump",
+      "items": [
+        "Light strikes the silicon cells",
+        "Electrons break free",
+        "They're pushed out as DC",
+        "An inverter turns DC into AC"
+      ],
+      "narration": "So what's doing the pumping? A sheet of small cells, usually made of silicon. When light strikes a cell, its energy knocks electrons loose, and the cell is built so they can only leave in one direction, out through the wires. That one-way flow is direct current, DC. Your outlets and the power grid use alternating current, AC, so a box called an inverter converts it. Then it can run your fridge, or flow back out to the grid."
+    },
+    {
+      "type": "definition",
+      "term": "Photovoltaic effect",
+      "definition": "Light turning directly into electricity: no fuel, no turbine, no moving parts.",
+      "narration": "Scientists call this the photovoltaic effect. Photo means light, and voltaic means electricity. No fuel burns and nothing spins. Light goes in, electricity comes out. That's the entire trick."
+    },
+    {
+      "type": "stat",
+      "value": 20,
+      "suffix": "\u201323%",
+      "label": "of sunlight a typical home panel converts (2026)",
+      "source": "Solar Power World, Oct 2026",
+      "narration": "How much of the light actually gets used? As of 2026, most home panels convert roughly twenty to twenty-three percent of the sunlight hitting them. The rest bounces off or turns into heat, and heat works against the panel. In the same sunlight, a hot panel produces less than a cool one. So, hour for hour, a bright, cold day can beat a bright, scorching one."
+    },
+    {
+      "type": "stat",
+      "prefix": "About ",
+      "value": 90,
+      "suffix": "%",
+      "label": "of year-one output a typical panel keeps at year 20",
+      "source": "NREL (now National Laboratory of the Rockies): median loss ~0.5% per year",
+      "narration": "The good news is how slowly they wear out. Research from the Energy Department's National Renewable Energy Laboratory, now called the National Laboratory of the Rockies, found that panels lose about half a percent of their output each year. Twenty years in, a typical panel still delivers around ninety percent of what it did in year one."
+    },
+    {
+      "type": "outro",
+      "heading": "The short version",
+      "items": [
+        "Light in, DC out",
+        "Inverter: DC to AC",
+        "A pump, not a tank"
+      ],
+      "cta": "Subscribe to What Is?",
+      "narration": "The short version: light in, electricity out. The panel makes DC, the inverter makes AC, and it's a pump, not a tank, so no light means no power. Next time you see a roof full of panels after dark, you'll know they're already done for the day. If that cleared it up, subscribe to What Is?, where every video answers one question people search for."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Solar cells are usually silicon and generate DC electricity from sunlight via the photovoltaic effect; a panel makes power only while light hits it, so night-time solar needs a battery",
+      "source_url": "https://www.energysage.com/solar/solar-panels-work/"
+    },
+    {
+      "text": "PV cells convert sunlight directly into electricity (nonmechanical); inverters convert DC to AC; grid electricity is AC",
+      "source_url": "https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php"
+    },
+    {
+      "text": "Most residential panels in 2026 operate between 20-23% efficiency under standard test conditions",
+      "source_url": "https://www.solarpowerworldonline.com/2026/10/solar-panel-efficiency-explained-what-it-means-whats-good-and-how-it-affects-your-install/"
+    },
+    {
+      "text": "Solar cells generally work best at low temperatures; unconverted sunlight is reflected or becomes heat",
+      "source_url": "https://www.energy.gov/eere/solar/articles/solar-performance-and-efficiency"
+    },
+    {
+      "text": "Median degradation about 0.5% per year; in year 20 a module produces about 90% of year-1 output (NREL)",
+      "source_url": "https://www.nrel.gov/state-local-tribal/blog/posts/stat-faqs-part2-lifetime-of-pv-panels.html"
+    },
+    {
+      "text": "NREL was renamed the National Laboratory of the Rockies on December 1, 2025",
+      "source_url": "https://www.energy.gov/eere/articles/energy-department-renames-nrel-national-lab-rockies"
+    }
+  ],
+  "seo": {
+    "title": "What Is a Solar Panel? How Solar Panels Actually Work",
+    "title_variants": [
+      "What Is a Solar Panel? How Solar Panels Actually Work",
+      "Solar Panels Explained: A Pump, Not a Battery",
+      "What Is a Solar Panel? Why Heat Lowers Its Output"
+    ],
+    "tags": [
+      "what is a solar panel",
+      "solar panel",
+      "how do solar panels work",
+      "how solar panels work",
+      "solar panels explained",
+      "photovoltaic effect",
+      "solar energy",
+      "solar power",
+      "solar inverter",
+      "solar panel efficiency",
+      "renewable energy",
+      "explained simply",
+      "science explained",
+      "for beginners"
+    ],
+    "category_id": "28",
+    "description": "What is a solar panel? It's a sheet of silicon cells that turns sunlight directly into electricity, with no fuel and no moving parts. It only works while light hits it, which is why panels drop to zero after dark.\n\nThe easiest way to picture it: a solar panel is a pump, not a tank. It pushes electricity while the light is on and stores none, so night-time solar needs a separate battery.\n\nChapters\n0:00 Intro\n0:18 The sunset problem\n0:39 A pump, not a tank\n1:03 Inside the pump: silicon, DC and the inverter\n1:37 The photovoltaic effect\n1:56 Efficiency and why heat hurts\n2:21 How long panels last\n2:43 The short version\n\nSources\nEnergySage, how solar panels work: https://www.energysage.com/solar/solar-panels-work/\nU.S. EIA, photovoltaics and electricity: https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php\nSolar Power World, panel efficiency (Oct 2026): https://www.solarpowerworldonline.com/2026/10/solar-panel-efficiency-explained-what-it-means-whats-good-and-how-it-affects-your-install/\nU.S. DOE, solar performance and efficiency: https://www.energy.gov/eere/solar/articles/solar-performance-and-efficiency\nNREL, lifetime of PV panels: https://www.nrel.gov/state-local-tribal/blog/posts/stat-faqs-part2-lifetime-of-pv-panels.html\nU.S. DOE, NREL renamed National Laboratory of the Rockies: https://www.energy.gov/eere/articles/energy-department-renames-nrel-national-lab-rockies\n\nNarrated with an AI voice clone of the channel owner.\n\nSubscribe for more short answers to the internet's most searched questions.\n\n#SolarPanels #SolarEnergy #WhatIs"
+  },
+  "playlists": [],
+  "qa": {
+    "revision_rounds": 1,
+    "forced_private_reason": "policy/fact/SEO gates needed a revision round; pipeline test of direct-API upload",
+    "gate_notes": "Fact gate round 2 failed on two one-line wordings; both applied verbatim as the gate specified (scene 1 opener was already reworded per policy gate). Strict runbook would stop here; continued as a supervised private test with Richard present."
+  },
+  "status": {
+    "state": "uploaded_private_review",
+    "youtube_id": "Bfwn0o4UMQg",
+    "uploaded": "2026-12-21",
+    "upload_path": "Precise Channel Manager MCP (direct YouTube API), private",
+    "note": "Pipeline test run; Richard to review then publish. No captions uploaded (MCP has no captions tool yet)."
+  },
+  "narration_clips": {
+    "0": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261221_065743_121f079d-d1c2-4020-b9bf-94a280d4bb0a.mp3",
+    "1": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261221_065743_f1e20c1b-99a9-4545-9dcb-1d42303ac862.mp3",
+    "2": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261221_065743_68017b78-809f-4f4d-88ef-80f3a02d5480.mp3",
+    "3": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261221_065743_f6338b60-0ee1-4c9f-adb8-589f7b0bc688.mp3",
+    "4": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261221_065743_af7dec4a-23e5-4ab1-bdb8-28f3a8b2a782.mp3",
+    "5": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261221_065743_8aa74b50-1805-4fd4-a0ac-be42497e9f21.mp3",
+    "6": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261221_065804_145e9d34-a9af-4aad-9387-d45264cbbc91.mp3",
+    "7": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261221_065804_2172bd26-9e19-4fe2-b378-80a5afd1acdd.mp3"
+  },
+  "thumbnail": {
+    "chosen": "thumbs/thumb_a.jpg",
+    "concept": "Day vs night split roof, ZERO AT NIGHT",
+    "alternates": [
+      "thumbs/thumb_b.jpg (sunset close-up, ZERO AT NIGHT overlay)",
+      "thumbs/thumb_c.jpg (shocked cartoon panel, NO SUN = NO POWER)"
+    ],
+    "model": "nano_banana_3 via Higgsfield"
+  },
+  "thumb_alternates": [
+    "thumbs/thumb_b.jpg (sunset close-up, ZERO AT NIGHT overlay)",
+    "thumbs/thumb_c.jpg (shocked cartoon panel, NO SUN = NO POWER)"
+  ],
+  "abtest": {
+    "pairs": [
+      [
+        "What Is a Solar Panel? How Solar Panels Actually Work",
+        "thumbs/thumb_a.jpg"
+      ],
+      [
+        "Solar Panels Explained: A Pump, Not a Battery",
+        "thumbs/thumb_c.jpg"
+      ],
+      [
+        "What Is a Solar Panel? Why Heat Lowers Its Output",
+        "thumbs/thumb_b.jpg"
+      ]
+    ],
+    "track": "pending_publish"
+  }
+}
