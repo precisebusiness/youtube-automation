@@ -150,7 +150,10 @@ class Painter:
                 cr.set_source_rgba(1, 1, 1, a); cr.fill()
                 continue
             cr.move_to(x, y0 + 55 + i * 52)
-            cr.set_source_rgba(1, 1, 1, a)
+            if cs == "bar":
+                self.col(cr, "fg", a)  # bar is drawn in the card colour, which is white on light palettes
+            else:
+                cr.set_source_rgba(1, 1, 1, a)
             cr.show_text(ln)
 
     # ---- scenes (t = seconds into scene, d = scene duration) ----------

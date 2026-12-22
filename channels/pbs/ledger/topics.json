@@ -1,5 +1,39 @@
 {
-  "published": [],
+  "published": [
+    {
+      "slug": "gift-card-scam-targeting-employees",
+      "title": "Gift Card Scam: Why Your 'Boss' Is Texting Staff",
+      "youtube_id": "KnBCXoPaAnM",
+      "date": "2026-12-22",
+      "privacy": "private (forced: gate revision round + render fix)",
+      "cluster": "Cybersecurity",
+      "flags": [],
+      "format": {
+        "structure": "myth-buster",
+        "style": {
+          "title_layout": "split",
+          "motif": "side",
+          "captions": "bar",
+          "transition": "fade",
+          "progress": "bottom",
+          "brand_pos": "tl",
+          "palette_index": 1,
+          "palette": {
+            "bg": "#F3F7FB",
+            "fg": "#0B1B2B",
+            "muted": "#5C6F82",
+            "card": "#FFFFFF",
+            "accent": "#1E7BC4",
+            "accent2": "#1F9D55"
+          }
+        }
+      },
+      "original_angle": "The scam doesn't break into a computer, it borrows the boss's name and authority (it 'hacks the org chart'), so no antivirus or spam filter is the fix: a short written gift card policy plus call-back verification is, and December is when the request blends in because businesses really do buy gift cards for staff and clients.",
+      "playlist": "Cybersecurity for Small Business",
+      "thumbnail_concept": "character",
+      "title_pattern": "keyword: claim"
+    }
+  ],
   "rejected": [],
   "backlog": [
     {
@@ -1229,7 +1263,7 @@
       "topic": "What Is the Gift Card Scam Targeting Employees?",
       "keyword": "gift card scam",
       "flags": [],
-      "status": "queued",
+      "status": "published",
       "search_volume_us_google": 3600,
       "keyword_difficulty": 86,
       "opportunity": 4.98,

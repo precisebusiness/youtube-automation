@@ -1,0 +1,247 @@
+{
+  "slug": "gift-card-scam-targeting-employees",
+  "title": "What Is the Gift Card Scam Targeting Employees?",
+  "structure": "myth-buster",
+  "style": {
+    "title_layout": "split",
+    "motif": "side",
+    "captions": "bar",
+    "transition": "fade",
+    "progress": "bottom",
+    "brand_pos": "tl",
+    "palette_index": 1,
+    "palette": {
+      "bg": "#F3F7FB",
+      "fg": "#0B1B2B",
+      "muted": "#5C6F82",
+      "card": "#FFFFFF",
+      "accent": "#1E7BC4",
+      "accent2": "#1F9D55"
+    }
+  },
+  "original_angle": "The scam doesn't break into a computer, it borrows the boss's name and authority (it 'hacks the org chart'), so no antivirus or spam filter is the fix: a short written gift card policy plus call-back verification is, and December is when the request blends in because businesses really do buy gift cards for staff and clients.",
+  "thumb_text": "CHECK FIRST",
+  "thumb_mark": "$",
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "SCAM ALERT",
+      "title": "The Gift Card Scam",
+      "subtitle": "It targets your people, not just your computers",
+      "narration": "Are you free? Quick favor. That's how it starts. The gift card scam hitting small businesses usually doesn't need to break into a single computer. It goes after your org chart instead, and a short written policy makes it far harder to pull off."
+    },
+    {
+      "type": "bullets",
+      "heading": "What most owners assume",
+      "items": [
+        "Our antivirus would catch it",
+        "My team would never fall for it",
+        "It's an IT problem"
+      ],
+      "narration": "Most owners figure this is an IT problem. The antivirus will catch it, the spam filter will catch it, and anyway, nobody on my team would fall for that. Here's the catch. Usually there's no virus to find. There's just a text or an email, and it sounds a lot like you."
+    },
+    {
+      "type": "steps",
+      "heading": "How the messages often go",
+      "items": [
+        "\"Are you free? Quick favor.\"",
+        "\"I'm in a meeting, can't talk.\"",
+        "\"Buy gift cards for a company event.\"",
+        "\"Send me the numbers on the back.\""
+      ],
+      "narration": "The messages often go like this. First, a short text: are you free, I need a quick favor. Then a reason they can't talk: I'm stuck in a meeting. Then the ask: grab some gift cards, they're for a company event or an office surprise. And finally: scratch off the back and send me the numbers. Each step feels small. Small asks add up fast."
+    },
+    {
+      "type": "definition",
+      "term": "Boss imposter gift card scam",
+      "definition": "Someone poses as a manager and asks an employee to buy gift cards and send the card numbers and PINs.",
+      "narration": "Strip it down and it's a simple request with a borrowed name on it. A scammer poses as the boss, by text, email, or a phone call, and asks an employee for an urgent favor: buy gift cards and send the numbers on the back. The Federal Trade Commission warns they may even call them Google certificates. With the card number and PIN, a scammer can take the money without ever holding the card."
+    },
+    {
+      "type": "compare",
+      "heading": "It hacks the org chart",
+      "left": "Typical cyberattack",
+      "right": "Gift card scam",
+      "rows": [
+        [
+          "Breaks into computers",
+          "Borrows your name"
+        ],
+        [
+          "Software often catches it",
+          "Often nothing to scan"
+        ],
+        [
+          "Targets weak systems",
+          "Targets helpful people"
+        ],
+        [
+          "Looks odd any month",
+          "Blends in at the holidays"
+        ]
+      ],
+      "narration": "This is the part most security advice misses. A typical cyberattack goes after your computers. This one goes after your org chart. It borrows your name and your authority, and it lands on your most helpful employees, the ones who want to say yes to the boss. And at holiday time, when office parties and company events are on the calendar, a gift card request for one doesn't even look strange."
+    },
+    {
+      "type": "stat",
+      "value": 2.95,
+      "format": "{:,.2f}",
+      "prefix": "$",
+      "suffix": "B",
+      "label": "reported lost to imposter scams of all kinds in 2024",
+      "source": "FTC Consumer Sentinel data, March 2025",
+      "narration": "And pretending to be someone pays. In twenty twenty-four, people reported losing two point nine five billion dollars to imposter scams, according to the FTC. That covers every kind of imposter, not just fake bosses, but it shows how well borrowed trust works."
+    },
+    {
+      "type": "steps",
+      "heading": "A short written policy helps",
+      "items": [
+        "Put it in writing: no gift card requests by text or email",
+        "Verify money requests at a number you know",
+        "Never send card numbers, PINs or photos",
+        "Make \"I'm checking first\" safe to say"
+      ],
+      "narration": "So the fix isn't another piece of software. It's a short written policy, and you can draft it today. One: put it in writing that the company will never ask anyone to buy gift cards by text or email. Two: any request involving money gets checked with a call to a number you already know, never the one that contacted you. Three: never send card numbers, PINs, or photos of the card. And four: make it safe to say, I'm checking first. The boss should thank them for it."
+    },
+    {
+      "type": "bullets",
+      "heading": "If the numbers were already sent",
+      "items": [
+        "Contact the gift card company right away",
+        "Keep the cards (or photos) and receipts",
+        "Report it at ReportFraud.ftc.gov"
+      ],
+      "narration": "If someone already sent the numbers, move fast. Contact the gift card company right away. The FTC says the sooner you report, the better your chance of getting the money back. Keep the cards, or photos of them, and the receipts, and report it at ReportFraud dot F T C dot gov."
+    },
+    {
+      "type": "outro",
+      "heading": "Take back to the office",
+      "items": [
+        "Usually no virus, just your name",
+        "A short written gift card policy",
+        "Verify at a number you know"
+      ],
+      "cta": "Free Cyber Risk Scan",
+      "narration": "So, three things to take back to the office. This scam usually doesn't need a virus, it just needs your name. A short written policy makes it much harder to pull off, and every money request gets checked at a number you already know. If you'd like a second set of eyes on where your business is exposed, book a free Cyber Risk Scan with Precise Business Solutions. The link and phone number are in the description."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Boss imposters contact employees by text, email or call asking for an urgent favor: buy gift cards and send the numbers on the back",
+      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards"
+    },
+    {
+      "text": "Scammers may call them 'Google certificates' but mean gift cards",
+      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards"
+    },
+    {
+      "text": "The card number and PIN let scammers get the money even without the physical card",
+      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards"
+    },
+    {
+      "text": "Scammers may say the cards are for a company event",
+      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards"
+    },
+    {
+      "text": "Verify with the boss using a number or email you know is real, not the one that contacted you; only scammers ask for gift card numbers and PINs; don't send photos of the card",
+      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards"
+    },
+    {
+      "text": "Report to the gift card company; the sooner you report, the better the chance of getting money back; keep copies of the card and receipt; report fraud at ReportFraud.ftc.gov",
+      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards"
+    },
+    {
+      "text": "Consumers reported losing $2.95 billion to imposter scams in 2024 (FTC)",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2025/03/new-ftc-data-show-big-jump-reported-losses-fraud-125-billion-2024"
+    },
+    {
+      "text": "Boss imposter scams also target new hires (FTC July 2025)",
+      "source_url": "https://www.consumer.ftc.gov/consumer-alerts/2025/07/new-job-how-spot-boss-imposter-scams"
+    },
+    {
+      "text": "Pretexts include company events/office surprise; emails may come from spoofed or hacked accounts",
+      "source_url": "https://www.consumer.ftc.gov/blog/2021/09/your-boss-isnt-emailing-you-about-gift-card"
+    },
+    {
+      "text": "Fake-boss scammers often say they are in a meeting and can't talk",
+      "source_url": "https://med.uth.edu/blog/2025/11/05/protect-yourself-from-the-fake-boss-scam-targeting-employees/"
+    }
+  ],
+  "seo": {
+    "title": "Gift Card Scam: Why Your 'Boss' Is Texting Staff",
+    "title_variants": [
+      "Gift Card Scam: Why Your 'Boss' Is Texting Staff",
+      "Gift Card Scam Targeting Employees: Stop It With a Policy",
+      "Gift Card Scam: It Hacks Your Org Chart, Not Your PC"
+    ],
+    "tags": [
+      "gift card scam",
+      "boss gift card scam",
+      "gift card scam text from boss",
+      "ceo gift card scam",
+      "boss imposter scam",
+      "gift card scam employees",
+      "impersonation scam small business",
+      "cybersecurity for small business",
+      "Houston IT support",
+      "Precise Business Solutions"
+    ],
+    "category_id": "28",
+    "description": "The gift card scam targeting employees: someone poses as the boss by text, email or phone and asks a staff member for an urgent favor, buying gift cards and sending the numbers and PINs from the back.\n\nIt usually doesn't break into your computers. It borrows your name and authority, so the fix is a short written policy and a call-back to a number you already know, not another piece of software.\n\nChapters\n0:00 Intro\n0:15 What most owners assume\n0:39 How the messages often go\n1:08 What the boss imposter scam is\n1:35 Why it works: it hacks the org chart\n2:06 Imposter scam losses (FTC, 2024)\n2:27 A short written gift card policy\n3:08 If the numbers were already sent\n3:28 Recap\n\nSources\nFTC consumer alert, Jan 2026: https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards\nFTC, \"Your boss isn't emailing you about a gift card\": https://www.consumer.ftc.gov/blog/2021/09/your-boss-isnt-emailing-you-about-gift-card\nFTC, boss imposter scams and new hires, Jul 2025: https://www.consumer.ftc.gov/consumer-alerts/2025/07/new-job-how-spot-boss-imposter-scams\nFTC press release on 2024 fraud data, Mar 2025: https://www.ftc.gov/news-events/news/press-releases/2025/03/new-ftc-data-show-big-jump-reported-losses-fraud-125-billion-2024\nUTHealth Houston, fake boss scam: https://med.uth.edu/blog/2025/11/05/protect-yourself-from-the-fake-boss-scam-targeting-employees/\nReport fraud: https://reportfraud.ftc.gov/\n\nNarrated with an AI voice clone of the channel owner.\n\nWant to know where your business is exposed? Book a Free Cyber Risk Scan with Precise Business Solutions: https://precisebusinesssolutions.net/?utm_source=youtube&utm_medium=organic_video&utm_campaign=pbs_youtube&utm_content=gift-card-scam-targeting-employees\nCall (281) 612-1133\n\n#GiftCardScam #Cybersecurity #SmallBusiness"
+  },
+  "qa": {
+    "revision_rounds": 1,
+    "forced_private_reason": "fact and policy gates each needed a revision round; render fix (bar captions were white-on-white) (runbook forces private)",
+    "render_fix": "engine/render.py: bar caption text now uses fg colour"
+  },
+  "narration_clips": {
+    "0": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261222_170319_531deb6d-0dd7-45bf-b3d2-68abb56b4f82.mp3",
+    "1": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261222_170319_381c4798-8303-4dee-b7c5-1111e1b59d30.mp3",
+    "2": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261222_170320_abd820dc-d5fc-42cf-92e1-51862847fb5d.mp3",
+    "3": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261222_170319_b4dd73bb-c7bd-4412-8110-fa6ce1e96920.mp3",
+    "4": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261222_170319_4cea928f-95e9-4c9d-86f8-1c6d341ff38a.mp3",
+    "5": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261222_170319_c6331722-abe4-4028-b600-ec2f0a485620.mp3",
+    "6": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261222_170338_959b68d1-1e37-45bb-a7ec-a4094151d8af.mp3",
+    "7": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261222_170337_ab8a3174-23fd-41b8-8402-32832909f234.mp3",
+    "8": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261222_170337_1ffc809a-cc7d-426f-b817-a3d30b82cc24.mp3"
+  },
+  "thumbnail": {
+    "chosen": "thumbs/thumb_c.jpg",
+    "concept": "cartoon office manager eyeing a 'Buy gift cards?' text, CHECK FIRST headline",
+    "alternates": [
+      "thumbs/thumb_a.jpg (split scene: Quick favor text vs scratched gift cards, NOT YOUR BOSS)",
+      "thumbs/thumb_b.jpg (cinematic phone + cards, NOT YOUR BOSS overlay)"
+    ],
+    "model": "nano_banana_3 via Higgsfield"
+  },
+  "abtest": {
+    "pairs": [
+      [
+        "Gift Card Scam: Why Your 'Boss' Is Texting Staff",
+        "thumbs/thumb_c.jpg"
+      ],
+      [
+        "Gift Card Scam Targeting Employees: Stop It With a Policy",
+        "thumbs/thumb_a.jpg"
+      ],
+      [
+        "Gift Card Scam: It Hacks Your Org Chart, Not Your PC",
+        "thumbs/thumb_b.jpg"
+      ]
+    ],
+    "track": "pending_publish"
+  },
+  "status": {
+    "state": "uploaded_private",
+    "youtube_id": "KnBCXoPaAnM",
+    "uploaded": "2026-12-22",
+    "privacy": "private",
+    "upload_path": "Precise MCP",
+    "forced_private": "fact and policy gates each needed a revision round; render fix (bar captions were white-on-white) (runbook forces private)",
+    "captions": "uploaded en track serving",
+    "thumbnail": "custom (thumb_c)"
+  },
+  "playlists": [
+    "Cybersecurity for Small Business"
+  ]
+}

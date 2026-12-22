@@ -1,0 +1,179 @@
+1
+00:00:00,000 --> 00:00:00,840
+Are you free?
+
+2
+00:00:00,840 --> 00:00:01,615
+Quick favor.
+
+3
+00:00:01,615 --> 00:00:02,972
+That's how it starts.
+
+4
+00:00:02,972 --> 00:00:09,239
+The gift card scam hitting small businesses usually doesn't need to break into a single computer.
+
+5
+00:00:09,239 --> 00:00:15,506
+It goes after your org chart instead, and a short written policy makes it far harder to pull off.
+
+6
+00:00:15,856 --> 00:00:19,457
+Most owners figure this is an IT problem.
+
+7
+00:00:19,457 --> 00:00:29,120
+The antivirus will catch it, the spam filter will catch it, and anyway, nobody on my team would fall for that.
+
+8
+00:00:29,120 --> 00:00:30,613
+Here's the catch.
+
+9
+00:00:30,613 --> 00:00:33,512
+Usually there's no virus to find.
+
+10
+00:00:33,512 --> 00:00:38,959
+There's just a text or an email, and it sounds a lot like you.
+
+11
+00:00:39,309 --> 00:00:42,089
+The messages often go like this.
+
+12
+00:00:42,089 --> 00:00:46,955
+First, a short text: are you free, I need a quick favor.
+
+13
+00:00:46,955 --> 00:00:51,646
+Then a reason they can't talk: I'm stuck in a meeting.
+
+14
+00:00:51,646 --> 00:00:59,119
+Then the ask: grab some gift cards, they're for a company event or an office surprise.
+
+15
+00:00:59,119 --> 00:01:04,158
+And finally: scratch off the back and send me the numbers.
+
+16
+00:01:04,158 --> 00:01:06,070
+Each step feels small.
+
+17
+00:01:06,070 --> 00:01:08,068
+Small asks add up fast.
+
+18
+00:01:08,418 --> 00:01:13,016
+Strip it down and it's a simple request with a borrowed name on it.
+
+19
+00:01:13,016 --> 00:01:23,449
+A scammer poses as the boss, by text, email, or a phone call, and asks an employee for an urgent favor: buy gift cards and send the numbers on the back.
+
+20
+00:01:23,449 --> 00:01:28,871
+The Federal Trade Commission warns they may even call them Google certificates.
+
+21
+00:01:28,871 --> 00:01:34,980
+With the card number and PIN, a scammer can take the money without ever holding the card.
+
+22
+00:01:35,330 --> 00:01:38,887
+This is the part most security advice misses.
+
+23
+00:01:38,887 --> 00:01:42,682
+A typical cyberattack goes after your computers.
+
+24
+00:01:42,682 --> 00:01:45,449
+This one goes after your org chart.
+
+25
+00:01:45,449 --> 00:01:55,489
+It borrows your name and your authority, and it lands on your most helpful employees, the ones who want to say yes to the boss.
+
+26
+00:01:55,489 --> 00:02:06,162
+And at holiday time, when office parties and company events are on the calendar, a gift card request for one doesn't even look strange.
+
+27
+00:02:06,512 --> 00:02:09,265
+And pretending to be someone pays.
+
+28
+00:02:09,265 --> 00:02:19,144
+In twenty twenty-four, people reported losing two point nine five billion dollars to imposter scams, according to the FTC.
+
+29
+00:02:19,144 --> 00:02:27,323
+That covers every kind of imposter, not just fake bosses, but it shows how well borrowed trust works.
+
+30
+00:02:27,673 --> 00:02:31,429
+So the fix isn't another piece of software.
+
+31
+00:02:31,429 --> 00:02:36,320
+It's a short written policy, and you can draft it today.
+
+32
+00:02:36,320 --> 00:02:44,793
+One: put it in writing that the company will never ask anyone to buy gift cards by text or email.
+
+33
+00:02:44,793 --> 00:02:55,361
+Two: any request involving money gets checked with a call to a number you already know, never the one that contacted you.
+
+34
+00:02:55,361 --> 00:03:00,602
+Three: never send card numbers, PINs, or photos of the card.
+
+35
+00:03:00,602 --> 00:03:04,969
+And four: make it safe to say, I'm checking first.
+
+36
+00:03:04,969 --> 00:03:07,939
+The boss should thank them for it.
+
+37
+00:03:08,289 --> 00:03:11,767
+If someone already sent the numbers, move fast.
+
+38
+00:03:11,767 --> 00:03:14,800
+Contact the gift card company right away.
+
+39
+00:03:14,800 --> 00:03:21,090
+The FTC says the sooner you report, the better your chance of getting the money back.
+
+40
+00:03:21,090 --> 00:03:28,490
+Keep the cards, or photos of them, and the receipts, and report it at ReportFraud dot F T C dot gov.
+
+41
+00:03:28,840 --> 00:03:32,057
+So, three things to take back to the office.
+
+42
+00:03:32,057 --> 00:03:36,736
+This scam usually doesn't need a virus, it just needs your name.
+
+43
+00:03:36,736 --> 00:03:45,729
+A short written policy makes it much harder to pull off, and every money request gets checked at a number you already know.
+
+44
+00:03:45,729 --> 00:03:55,233
+If you'd like a second set of eyes on where your business is exposed, book a free Cyber Risk Scan with Precise Business Solutions.
+
+45
+00:03:55,233 --> 00:03:58,816
+The link and phone number are in the description.
