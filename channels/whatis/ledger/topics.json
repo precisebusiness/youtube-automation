@@ -46,6 +46,32 @@
         }
       },
       "original_angle": "Consultant vs contractor: a chatbot advises, an agent is handed the keys. The model can be identical; what changes is tools plus permission to keep going in a loop, which is also why agents fail more expensively."
+    },
+    {
+      "slug": "what-is-fiber-internet",
+      "title": "What Is Fiber Internet? How It Really Works",
+      "youtube_id": "hZ1Aef5vdBI",
+      "date": "2026-12-23",
+      "format": {
+        "structure": "walkthrough",
+        "style": {
+          "title_layout": "center",
+          "motif": "grid",
+          "captions": "box",
+          "transition": "rise",
+          "progress": "bottom",
+          "brand_pos": "tl",
+          "palette_index": 2,
+          "palette": {
+            "bg": "#1A1033",
+            "card": "#2A1D4F",
+            "accent": "#F9C74F",
+            "accent2": "#90E0EF"
+          }
+        }
+      },
+      "original_angle": "Fiber isn't fast because light is fast: light actually slows to about two thirds of its top speed in glass. Fiber wins because the signal barely fades (about 3% lost over 100 m vs about 94% for copper network cable) and glass carries far more data, which is why uploads match downloads. Practical takeaway: 'fiber' in an ad may stop at the neighborhood; the ONT box on your wall is the giveaway of true fiber to the home. Told as one movie's trip from server to couch.",
+      "cluster": "Cloud & internet"
     }
   ],
   "rejected": [
@@ -108,11 +134,12 @@
       "topic": "What Is Fiber Internet?",
       "parent_video": "r1WpIpA4aUE",
       "flags": [],
-      "status": "queued",
+      "status": "published",
       "keyword": "fiber internet",
       "search_volume_us_google": 90500,
       "keyword_difficulty": 47,
-      "opportunity": 26.27
+      "opportunity": 26.27,
+      "youtube_id": "hZ1Aef5vdBI"
     },
     {
       "rank": 4,

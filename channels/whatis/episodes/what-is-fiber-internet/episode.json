@@ -1,0 +1,268 @@
+{
+  "slug": "what-is-fiber-internet",
+  "title": "What Is Fiber Internet?",
+  "structure": "walkthrough",
+  "style": {
+    "title_layout": "center",
+    "motif": "grid",
+    "captions": "box",
+    "transition": "rise",
+    "progress": "bottom",
+    "brand_pos": "tl",
+    "palette_index": 2,
+    "palette": {
+      "bg": "#1A1033",
+      "card": "#2A1D4F",
+      "accent": "#F9C74F",
+      "accent2": "#90E0EF"
+    }
+  },
+  "keyword": "what is fiber internet",
+  "cluster": "Cloud & internet",
+  "original_angle": "Fiber isn't fast because light is fast: light actually slows to about two thirds of its top speed in glass. Fiber wins because the signal barely fades (about 3% lost over 100 m vs about 94% for copper network cable) and glass carries far more data, which is why uploads match downloads. Practical takeaway: 'fiber' in an ad may stop at the neighborhood; the ONT box on your wall is the giveaway of true fiber to the home. Told as one movie's trip from server to couch.",
+  "parent_video": "r1WpIpA4aUE",
+  "thumb_text": "NOT THE LIGHT?",
+  "thumb_mark": "FIBER",
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "WHAT IS",
+      "title": "Fiber Internet?",
+      "subtitle": "Follow one movie from the server to your couch",
+      "narration": "What is fiber internet? Let's follow one movie, from the server where it's stored, all the way to your couch. By the end, you'll know how fiber works, why it's so fast, and the one thing most people get wrong about it."
+    },
+    {
+      "type": "definition",
+      "term": "Fiber internet",
+      "definition": "Internet delivered as flashes of light through thin strands of glass, all the way to your home.",
+      "narration": "Fiber internet is internet delivered as flashes of light, through thin strands of glass, all the way to your home. Cable internet uses copper coaxial wire. DSL uses telephone lines. Fiber swaps the metal for glass."
+    },
+    {
+      "type": "steps",
+      "heading": "Leg 1: into the glass",
+      "items": [
+        "A laser turns data into light pulses",
+        "Simplified: on = 1, off = 0",
+        "Light enters a hair-thin glass core",
+        "The glass around it bounces it back in"
+      ],
+      "narration": "Our movie starts as ones and zeros on a server. At the provider's end, a laser turns that data into pulses of light. In the simplest version, a flash means one, and no flash means zero. That light enters the core of a glass strand about as thin as a human hair, and in many fiber lines the core itself is only around a tenth of that. It doesn't leak out, because the glass wrapped around the core reflects it back inside, again and again. That's called total internal reflection."
+    },
+    {
+      "type": "stat",
+      "value": 31,
+      "suffix": "%",
+      "label": "slower than light in empty space: how fast light moves inside glass fiber",
+      "source": "HighSpeedInternet.com, 2026",
+      "narration": "Now, here's what most people get wrong. Fiber isn't fast because light is fast. Inside glass, light actually slows down, to roughly two thirds of its top speed. That's about thirty one percent slower. It still covers around two hundred kilometers every millisecond, but travel speed isn't the real secret."
+    },
+    {
+      "type": "compare",
+      "heading": "The real secret: it barely fades",
+      "left": "Copper",
+      "right": "Fiber",
+      "rows": [
+        [
+          "Can lose ~94% over 100 m",
+          "Loses ~3% over 100 m"
+        ],
+        [
+          "Ethernet run: ~100 m",
+          "Some links: ~25 miles"
+        ],
+        [
+          "Some gig cable plans: ~35 up",
+          "1,000 down, 1,000 up"
+        ]
+      ],
+      "narration": "The real secret is how little the signal fades, and how much the glass can carry. Over a hundred meters, a typical copper network cable can lose about ninety four percent of its signal strength. Fiber loses about three percent. So a copper Ethernet run tops out around a hundred meters, while some fiber links reach about twenty five miles. And fiber plans usually upload as fast as they download. A gig cable plan might upload at only thirty five megabits."
+    },
+    {
+      "type": "steps",
+      "heading": "Leg 2: the last few feet",
+      "items": [
+        "Light reaches a box: the ONT",
+        "It turns light back into electrical data",
+        "Ethernet carries it to your router",
+        "Your router sends it to your TV"
+      ],
+      "narration": "Back to our movie. The light arrives at a small box on your wall, in your garage, or outside the house, called an O N T, an optical network terminal. It turns the light back into electrical data and hands it to your router over an Ethernet cable. Your router passes it to your TV, and the movie starts."
+    },
+    {
+      "type": "bullets",
+      "heading": "What it means for you",
+      "items": [
+        "Uploads as fast as downloads",
+        "Distance from the provider matters less",
+        "Look for fiber to the home"
+      ],
+      "narration": "So what does this mean for you? First, video calls and cloud backups get the same speed as downloads. Second, with DSL, your speed can depend on how far you live from the phone company's equipment. Fiber barely fades, so that matters far less. Third, read the fine print. Some services run fiber only to a box in your neighborhood, then use copper for the last stretch. True fiber to the home means the glass reaches your house, and that O N T box is a telltale sign."
+    },
+    {
+      "type": "stat",
+      "value": 60,
+      "prefix": "Over ",
+      "suffix": "%",
+      "label": "of U.S. households can get fiber (nearly 100M passings, Sept 2025)",
+      "source": "Fiber Broadband Association / RVA, April 2026",
+      "narration": "And it's spreading. According to the Fiber Broadband Association, by September twenty twenty five fiber reached nearly one hundred million passings in the U.S., which means over sixty percent of households can now get it, after a record year of building."
+    },
+    {
+      "type": "outro",
+      "heading": "In short",
+      "items": [
+        "Data as flashes of light in glass",
+        "Fast because it barely fades",
+        "Make sure the glass reaches home"
+      ],
+      "cta": "Subscribe to What Is?",
+      "narration": "So, in short: fiber internet sends your data as flashes of light through glass. It's fast not because light is fast, but because the signal barely fades and the glass carries far more data. And when you shop for it, make sure the glass reaches your home. Subscribe to What Is? for more short answers like this one."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Fiber internet transmits data as pulses of light through glass strands; a laser converts electrical data into light pulses",
+      "source_url": "https://www.explainthatstuff.com/fiberoptics.html"
+    },
+    {
+      "text": "Cable broadband uses coaxial cable; DSL uses telephone lines; DSL speed can depend on distance to the phone company facility; fiber converts electrical signals to light through glass fibers",
+      "source_url": "https://corporate.findlaw.com/law-library/fcc-consumer-facts-high-speed-internet-access-broadband.html"
+    },
+    {
+      "text": "A fiber strand (125 microns with cladding) is about as thin as a human hair; single-mode cores are around 9 microns, roughly a tenth of that; total internal reflection keeps light in the core",
+      "source_url": "https://www.thefoa.org/Lennie/fiber.html"
+    },
+    {
+      "text": "Light in fiber travels about two thirds of its vacuum speed (~31% slower), about 1 ms per ~207 km",
+      "source_url": "https://www.highspeedinternet.com/resources/how-fast-is-fiber"
+    },
+    {
+      "text": "Over 100 m fiber loses ~3% of signal strength vs ~94% for copper; copper Ethernet limited to ~100 m (328 ft); some 10 Gbps singlemode fiber carries signals almost 25 miles",
+      "source_url": "https://www.eaton.com/us/en-us/products/data-video-cables-accessories/fiber-network-cables/7-advantages-of-fiber-optic-cables-over-copper-cables.html"
+    },
+    {
+      "text": "Fiber typically offers symmetrical upload/download; a 1,000 Mbps cable plan might upload at only 35 Mbps",
+      "source_url": "https://www.highspeedinternet.com/resources/how-fast-is-fiber"
+    },
+    {
+      "text": "An ONT converts light from the fiber line into electrical data and hands off to the router over Ethernet; it can sit inside or outside the home",
+      "source_url": "https://www.t-mobile.com/home-internet/the-signal/internet-devices/what-is-an-ont"
+    },
+    {
+      "text": "Fiber to the node/curb runs fiber to a nearby cabinet with copper for the final segment; FTTH runs fiber to the home",
+      "source_url": "https://en.wikipedia.org/wiki/Fiber_to_the_x"
+    },
+    {
+      "text": "As of September 2025, nearly 100 million US fiber passings, over 60% of households with access, after a record year (~12M new passings)",
+      "source_url": "https://fiberbroadband.org/2026/04/15/u-s-fiber-broadband-total-passings-reach-100m-mark/"
+    },
+    {
+      "text": "Light in fiber travels about two thirds of vacuum speed (~199,862 km/s)",
+      "source_url": "https://itp.nyu.edu/networks/explanations/fiber-optics-cables-for-information-exchange/"
+    },
+    {
+      "text": "Fiber to the home vs fiber to the network/node",
+      "source_url": "https://www.highspeedinternet.com/resources/fiber-to-the-home-vs-fiber-to-the-network"
+    }
+  ],
+  "seo": {
+    "title": "What Is Fiber Internet? How It Really Works",
+    "title_variants": [
+      "What Is Fiber Internet? How It Really Works",
+      "Fiber Internet Explained: It's Not the Speed of Light",
+      "Fiber Internet vs Cable: Why the Signal Barely Fades"
+    ],
+    "tags": [
+      "what is fiber internet",
+      "fiber internet",
+      "fiber internet explained",
+      "how does fiber internet work",
+      "fiber optic internet",
+      "fibre internet",
+      "fiber vs cable internet",
+      "fiber to the home",
+      "ont fiber",
+      "technology explained",
+      "explained simply",
+      "for beginners"
+    ],
+    "category_id": "28",
+    "description": "What is fiber internet? It's internet delivered as flashes of light through thin strands of glass, all the way to your home, instead of over copper cable or phone lines.\n\nMost people think fiber is fast because light is fast. Light actually slows down by about a third inside glass. Fiber's real edge is that the signal barely fades and the glass carries far more data, which is why uploads can match downloads.\n\nChapters\n0:00 Intro\n0:16 What fiber internet is\n0:37 Leg 1: light enters the glass\n1:10 The big misconception: light speed\n1:36 The real secret: the signal barely fades\n2:10 Leg 2: the ONT box on your wall\n2:33 What fiber means for you\n3:18 How many homes can get fiber\n3:35 In short\n\nSources\nFCC consumer facts on broadband types (via FindLaw): https://corporate.findlaw.com/law-library/fcc-consumer-facts-high-speed-internet-access-broadband.html\nExplain That Stuff, fiber optics: https://www.explainthatstuff.com/fiberoptics.html\nFiber Optic Association, fiber basics: https://www.thefoa.org/Lennie/fiber.html\nHighSpeedInternet.com, how fast is fiber (2026): https://www.highspeedinternet.com/resources/how-fast-is-fiber\nNYU ITP, what is fiber: https://itp.nyu.edu/networks/explanations/fiber-optics-cables-for-information-exchange/\nEaton, fiber vs copper: https://www.eaton.com/us/en-us/products/data-video-cables-accessories/fiber-network-cables/7-advantages-of-fiber-optic-cables-over-copper-cables.html\nT-Mobile, what is an ONT: https://www.t-mobile.com/home-internet/the-signal/internet-devices/what-is-an-ont\nHighSpeedInternet.com, FTTH vs fiber to the network: https://www.highspeedinternet.com/resources/fiber-to-the-home-vs-fiber-to-the-network\nFiber Broadband Association, 100M passings (Apr 2026): https://fiberbroadband.org/2026/04/15/u-s-fiber-broadband-total-passings-reach-100m-mark/\n\nNarrated with an AI voice clone of the channel owner.\n\nSubscribe for more short answers to the internet's most searched questions.\nRun a small business and want help putting AI or technology to work? Talk to Precise Business Solutions: https://precisebusinesssolutions.net/?utm_source=youtube&utm_medium=organic_video&utm_campaign=whatis_youtube&utm_content=what-is-fiber-internet\n\n#FiberInternet #Internet #WhatIs"
+  },
+  "qa": {
+    "fact_check": {
+      "round1": "fail: 'tenth as thick as a human hair' (strand ~hair-thin; core ~1/10) and Eaton credited on 31% stat; fixed",
+      "round2": "pass (all claims VERIFIED); optional nits applied (31% source line, 'telltale sign')"
+    },
+    "policy_originality": {
+      "round1": "pass (min 8); applied suggested hedges and new outro wording"
+    },
+    "revision_rounds": 1,
+    "render_fix": "1 re-render: step 2 card text wrapped a lone '0'; shortened to 'Simplified: on = 1, off = 0'",
+    "seo": "pass round 1, no changes",
+    "checks": {
+      "captions": "uploaded en, serving",
+      "processing": "succeeded",
+      "channel": "UCxKmGJKT1dt3ByTsrCSUxyw",
+      "hasCustomThumbnail": true
+    }
+  },
+  "narration_clips": {
+    "0": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261223_170501_017e7eb3-afe1-43dd-a21c-d75e876705e8.mp3",
+    "1": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261223_170457_33c9017e-7286-4040-8b31-98903d853f58.mp3",
+    "2": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261223_170500_dcc94995-2da8-4619-9ccd-807b11d94c89.mp3",
+    "3": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261223_170459_4e8ca3a4-d1f2-4ff8-83cf-cd0f6594fdcc.mp3",
+    "4": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261223_170500_057e10c9-f39d-4c58-bb6e-75360e4b9d26.mp3",
+    "5": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261223_170456_b727f537-7010-43c2-a7d2-ba00d4ee5211.mp3",
+    "6": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261223_170524_68f02f40-a3d3-49f8-97ed-4b520af3e13d.mp3",
+    "7": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261223_170524_e2619cd1-139a-411a-9058-e37ea8c69a3e.mp3",
+    "8": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261223_170524_9dd28bb1-b4be-4909-9826-64c9ba795d40.mp3"
+  },
+  "thumbnail": {
+    "chosen": "thumbs/thumb_a.jpg",
+    "concept": "split: frayed copper vs glowing fiber, headline NOT THE LIGHT?",
+    "alternates": [
+      "thumbs/thumb_b.jpg (cinematic fiber bundle + LIGHT ISN'T THE SECRET overlay)",
+      "thumbs/thumb_c.jpg (cartoon router mascot, IT'S NOT SPEED)"
+    ],
+    "model": "nano_banana_3 via Higgsfield"
+  },
+  "thumb_alternates": [
+    "thumbs/thumb_b.jpg (cinematic fiber bundle + LIGHT ISN'T THE SECRET overlay)",
+    "thumbs/thumb_c.jpg (cartoon router mascot, IT'S NOT SPEED)"
+  ],
+  "abtest": {
+    "pairs": [
+      [
+        "What Is Fiber Internet? How It Really Works",
+        "thumbs/thumb_a.jpg"
+      ],
+      [
+        "Fiber Internet Explained: It's Not the Speed of Light",
+        "thumbs/thumb_b.jpg"
+      ],
+      [
+        "Fiber Internet vs Cable: Why the Signal Barely Fades",
+        "thumbs/thumb_c.jpg"
+      ]
+    ],
+    "track": "track1_pending (Studio A/B test needs Chrome or Richard; Track 2 rotation fallback after 48 h)"
+  },
+  "playlists": [
+    "Tech Explained: Cloud, Blockchain & More",
+    "Technology & AI Explained"
+  ],
+  "status": {
+    "state": "published",
+    "youtube_id": "hZ1Aef5vdBI",
+    "uploaded": "2026-12-23",
+    "upload_path": "Precise MCP (direct YouTube API), uploaded private then made public after checks",
+    "privacy": "public",
+    "published": "2026-12-23",
+    "captions": "uploaded en track serving"
+  },
+  "credits": {
+    "higgsfield_used": 12.3,
+    "remaining": 462.45
+  }
+}
