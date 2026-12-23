@@ -1,0 +1,167 @@
+1
+00:00:00,000 --> 00:00:01,732
+What is fiber internet?
+
+2
+00:00:01,732 --> 00:00:08,132
+Let's follow one movie, from the server where it's stored, all the way to your couch.
+
+3
+00:00:08,132 --> 00:00:16,264
+By the end, you'll know how fiber works, why it's so fast, and the one thing most people get wrong about it.
+
+4
+00:00:16,614 --> 00:00:27,734
+Fiber internet is internet delivered as flashes of light, through thin strands of glass, all the way to your home.
+
+5
+00:00:27,734 --> 00:00:31,636
+Cable internet uses copper coaxial wire.
+
+6
+00:00:31,636 --> 00:00:34,075
+DSL uses telephone lines.
+
+7
+00:00:34,075 --> 00:00:37,196
+Fiber swaps the metal for glass.
+
+8
+00:00:37,546 --> 00:00:40,816
+Our movie starts as ones and zeros on a server.
+
+9
+00:00:40,816 --> 00:00:45,547
+At the provider's end, a laser turns that data into pulses of light.
+
+10
+00:00:45,547 --> 00:00:50,278
+In the simplest version, a flash means one, and no flash means zero.
+
+11
+00:00:50,278 --> 00:01:00,505
+That light enters the core of a glass strand about as thin as a human hair, and in many fiber lines the core itself is only around a tenth of that.
+
+12
+00:01:00,505 --> 00:01:07,741
+It doesn't leak out, because the glass wrapped around the core reflects it back inside, again and again.
+
+13
+00:01:07,741 --> 00:01:10,524
+That's called total internal reflection.
+
+14
+00:01:10,874 --> 00:01:14,128
+Now, here's what most people get wrong.
+
+15
+00:01:14,128 --> 00:01:17,381
+Fiber isn't fast because light is fast.
+
+16
+00:01:17,381 --> 00:01:24,056
+Inside glass, light actually slows down, to roughly two thirds of its top speed.
+
+17
+00:01:24,056 --> 00:01:27,310
+That's about thirty one percent slower.
+
+18
+00:01:27,310 --> 00:01:35,986
+It still covers around two hundred kilometers every millisecond, but travel speed isn't the real secret.
+
+19
+00:01:36,336 --> 00:01:42,423
+The real secret is how little the signal fades, and how much the glass can carry.
+
+20
+00:01:42,423 --> 00:01:50,839
+Over a hundred meters, a typical copper network cable can lose about ninety four percent of its signal strength.
+
+21
+00:01:50,839 --> 00:01:53,244
+Fiber loses about three percent.
+
+22
+00:01:53,244 --> 00:02:01,660
+So a copper Ethernet run tops out around a hundred meters, while some fiber links reach about twenty five miles.
+
+23
+00:02:01,660 --> 00:02:05,868
+And fiber plans usually upload as fast as they download.
+
+24
+00:02:05,868 --> 00:02:10,302
+A gig cable plan might upload at only thirty five megabits.
+
+25
+00:02:10,652 --> 00:02:12,017
+Back to our movie.
+
+26
+00:02:12,017 --> 00:02:21,872
+The light arrives at a small box on your wall, in your garage, or outside the house, called an O N T, an optical network terminal.
+
+27
+00:02:21,872 --> 00:02:29,150
+It turns the light back into electrical data and hands it to your router over an Ethernet cable.
+
+28
+00:02:29,150 --> 00:02:33,320
+Your router passes it to your TV, and the movie starts.
+
+29
+00:02:33,670 --> 00:02:36,667
+So what does this mean for you?
+
+30
+00:02:36,667 --> 00:02:43,339
+First, video calls and cloud backups get the same speed as downloads.
+
+31
+00:02:43,339 --> 00:02:52,525
+Second, with DSL, your speed can depend on how far you live from the phone company's equipment.
+
+32
+00:02:52,525 --> 00:02:56,876
+Fiber barely fades, so that matters far less.
+
+33
+00:02:56,876 --> 00:02:59,487
+Third, read the fine print.
+
+34
+00:02:59,487 --> 00:03:08,866
+Some services run fiber only to a box in your neighborhood, then use copper for the last stretch.
+
+35
+00:03:08,866 --> 00:03:18,245
+True fiber to the home means the glass reaches your house, and that O N T box is a telltale sign.
+
+36
+00:03:18,595 --> 00:03:19,854
+And it's spreading.
+
+37
+00:03:19,854 --> 00:03:35,349
+According to the Fiber Broadband Association, by September twenty twenty five fiber reached nearly one hundred million passings in the U.S., which means over sixty percent of households can now get it, after a record year of building.
+
+38
+00:03:35,699 --> 00:03:41,558
+So, in short: fiber internet sends your data as flashes of light through glass.
+
+39
+00:03:41,558 --> 00:03:49,643
+It's fast not because light is fast, but because the signal barely fades and the glass carries far more data.
+
+40
+00:03:49,643 --> 00:03:54,389
+And when you shop for it, make sure the glass reaches your home.
+
+41
+00:03:54,389 --> 00:03:55,947
+Subscribe to What Is?
+
+42
+00:03:55,947 --> 00:03:58,691
+for more short answers like this one.
