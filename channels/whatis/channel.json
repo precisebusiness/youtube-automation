@@ -79,5 +79,19 @@
   "upload": {
     "method": "precise-mcp",
     "note": "Precise MCP connector (own YouTube API, audited). Captions mandatory. Zapier/GitHub Actions upload retired 2026-12-21."
+  },
+  "partner_cta": {
+    "applies_to_clusters": [
+      "AI in practice",
+      "How AI works",
+      "AI big picture",
+      "Cloud & internet",
+      "Cybersecurity"
+    ],
+    "excluded_note": "Not on Money & economy, Blockchain & crypto, or Science & future tech topics.",
+    "line": "Run a small business and want help putting AI or technology to work? Talk to Precise Business Solutions: {url}",
+    "url": "https://precisebusinesssolutions.net/?utm_source=youtube&utm_medium=organic_video&utm_campaign=whatis_youtube&utm_content={slug}",
+    "placement": "Description only, on its own line right after the subscribe line and before hashtags. Never in the narration or thumbnail.",
+    "added": "2026-12-23"
   }
 }

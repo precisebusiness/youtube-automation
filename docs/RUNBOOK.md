@@ -50,7 +50,9 @@ Write `channels/<id>/episodes/<slug>/episode.json` following `docs/FORMATS.md` f
 3. `Chapters` from build/timing.json (0:00 first, each ≥10 s).
 4. `Sources` — every claim's source URL.
 5. Disclosure: "Narrated with an AI voice clone of the channel owner."
-6. CTA — whatis: subscribe line. Brand channels: one offer line + website + business phone from
+6. CTA — whatis: subscribe line; then, only when the topic's ledger `cluster` is listed in channel.json
+   `partner_cta.applies_to_clusters` (AI and tech topics), add the `partner_cta.line` on its own line with
+   `{url}` filled from `partner_cta.url` (`{slug}` = the episode slug). Brand channels: one offer line + website + business phone from
    channel.json `cta` (never a personal number).
 7. Max 3 hashtags.
 
