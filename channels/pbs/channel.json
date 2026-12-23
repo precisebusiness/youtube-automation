@@ -70,7 +70,7 @@
     "Old 2018-19 SEO promo videos on the channel are left alone."
   ],
   "default_status": "public",
-  "notes": "Brand channel. Since 2026-12-21 follows the What Is? rules: public same day after captions/thumbnail checks, unless the runbook forces private.",
+  "notes": "Brand channel. Public same day once captions/thumbnail/processing checks pass. Since 2026-12-22 a gate revision round or a fixed render no longer forces private (see RUNBOOK privacy rule).",
   "youtube_channel_id": "UCkBXwqHylWjEqXpZMwbayOA",
   "thumbnails": {
     "provider": "higgsfield",

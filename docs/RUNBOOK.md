@@ -3,6 +3,16 @@
 One run = one episode for one channel. The scheduled task names the channel (`whatis`, `precise-roofing`, `pbs`).
 Every step either passes or stops the run. **When in doubt, upload PRIVATE and notify — never publish a doubt.**
 
+**Privacy rule (changed 2026-12-22 by Richard): episodes go PUBLIC the same day once every check passes.**
+A gate that passes after its one allowed revision round, or a render problem that was fixed and re-checked,
+does NOT force private: the final versions passed, so publish. Only these keep a video private:
+- narration fell back to the Kokoro voice (never publish the fallback voice),
+- uploaded captions are still missing after the one retry,
+- processing failed, wrong channel, or the custom thumbnail could not be set,
+- a gate failed twice (the episode is rejected and not uploaded at all).
+Record any revision round or render fix in episode.json `qa` (as a note, not `forced_private_reason`) and
+mention it in the notification.
+
 ## 0. Setup (≈2 min)
 ```
 git clone https://github.com/precisebusiness/youtube-automation && cd youtube-automation
@@ -50,7 +60,8 @@ Write `channels/<id>/episodes/<slug>/episode.json` following `docs/FORMATS.md` f
 | Fact check | `qa/fact_check.md` | any claim unverified or contradicted |
 | Policy & originality | `qa/policy_originality.md` | score < 8/10, or any channel guardrail tripped |
 | SEO | `qa/seo.md` | title/description/tags don't meet the checklist |
-One revision round is allowed per failed gate. A second failure → stop, write `rejected` with the reason, notify.
+One revision round is allowed per failed gate; re-run the gate on the revised script. If it then passes, carry on
+(this does not force private). A second failure → stop, write `rejected` with the reason, notify.
 
 ## 5. Produce (≈10 min)
 Narration in Richard's cloned voice (channel.json `voice.provider = "higgsfield"`):
@@ -100,8 +111,9 @@ retired (kept only as a fallback if Precise MCP is down — then upload nothing,
    made_for_kids = false; default_language "en"; **captions_text = the full SRT text (never captions_url:
    raw GitHub text files have no Content-Length and the connector rejects them)**; playlist_id = the first
    playlist (ids via `list_playlists`). Privacy: always upload privacy_status "private" with no publish_at; step 6b makes it public after the
-   checks pass (What Is? publishes same day; brand channels follow their channel.json default_status). If meta
-   forces private (qa.forced_private_reason) → privacy_status "private", no publish_at, and tell Richard why.
+   checks pass (What Is? publishes same day; brand channels follow their channel.json default_status). Set
+   qa.forced_private_reason ONLY for the reasons in the privacy rule at the top (Kokoro voice); if set →
+   stay private, no publish_at, and tell Richard why.
 5. Any further playlists → `add_to_playlist`. If the upload response shows no thumbnail → `set_thumbnail`.
 6. **Captions are mandatory.** `list_captions` must show a track with kind "uploaded", language en. If missing,
    `upload_captions` (captions_text, name "English", replace_existing true) once more. Still missing → 

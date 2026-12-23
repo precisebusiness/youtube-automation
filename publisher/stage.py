@@ -7,7 +7,8 @@ GitHub Actions uploads it, records the result on main and deletes the branch, so
 in the repository's history on main.
 
 Privacy: channel.json default_status, forced to private when episode.json qa.forced_private_reason is set
-or --private is passed (the runbook's rules: Kokoro fallback, a gate revision round, a render fix).
+or --private is passed (the runbook's privacy rule: only the Kokoro fallback voice forces private;
+a gate revision round or a fixed render no longer does).
 """
 import argparse, json, os, shutil, subprocess, sys, tempfile
 
