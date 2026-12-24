@@ -32,6 +32,36 @@
       "playlist": "Cybersecurity for Small Business",
       "thumbnail_concept": "character",
       "title_pattern": "keyword: claim"
+    },
+    {
+      "slug": "how-to-choose-an-it-company-houston",
+      "title": "IT Services in Houston: How to Choose the Right Company",
+      "youtube_id": "c0KAauvlxg8",
+      "date": "2026-12-24",
+      "privacy": "public",
+      "cluster": "Managed IT",
+      "flags": [
+        "buyer",
+        "local"
+      ],
+      "format": {
+        "structure": "timeline",
+        "style": {
+          "title_layout": "center",
+          "motif": "grid",
+          "captions": "box",
+          "transition": "slide",
+          "progress": "none",
+          "brand_pos": "tl",
+          "palette_index": 0,
+          "palette": {}
+        }
+      },
+      "original_angle": "Treat an IT company as a keyholder, not a repair service: the job moved from break-fix to flat-fee to holding admin access to everything, so compare providers on who can log in, how fast you get back to work, and how you leave, not hourly rate and dispatch speed; plus the Houston question most checklists skip: where your files live and how you keep working when the power is out for days (Hurricane Beryl, 2024).",
+      "playlist": "Managed IT for Small Business",
+      "thumbnail_concept": "split",
+      "title_pattern": "keyword: how-to",
+      "qa_notes": "all gates passed first time (SEO gate applied small fixes); render fix: long captions were cut off, renderer now pages them"
     }
   ],
   "rejected": [],
@@ -44,7 +74,7 @@
         "buyer",
         "local"
       ],
-      "status": "queued",
+      "status": "published",
       "search_volume_us_google": 590,
       "keyword_difficulty": 24,
       "opportunity": 27.38,

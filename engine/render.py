@@ -124,12 +124,34 @@ class Painter:
         self.col(cr, "muted", 0.25); cr.rectangle(0, y, W, 8); cr.fill()
         self.col(cr, "accent"); cr.rectangle(0, y, W * min(1, t / total), 8); cr.fill()
 
-    def caption(self, cr, s, a):
+    def caption(self, cr, s, a, frac=0.0):
         if not s:
             return
         cr.select_font_face(self.font, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
         cr.set_font_size(40)
-        lines = self.wrap(cr, s, 1500)[:2]
+        # long captions: split into balanced word chunks that each fit 2 lines,
+        # then page through them timed by character share
+        def chunks(text):
+            ls = self.wrap(cr, text, 1500)
+            if len(ls) <= 2:
+                return [ls]
+            ws = text.split()
+            half = len(text) / 2.0
+            n, cut = 0, 1
+            for k, wd in enumerate(ws):
+                n += len(wd) + 1
+                if n >= half:
+                    cut = max(1, k + 1)
+                    break
+            return chunks(" ".join(ws[:cut])) + chunks(" ".join(ws[cut:]))
+        pages = chunks(s)
+        lens = [sum(len(l) for l in pg) for pg in pages]
+        tot, acc, lines = float(sum(lens)) or 1.0, 0.0, pages[-1]
+        for pg, n in zip(pages, lens):
+            acc += n / tot
+            if frac <= acc:
+                lines = pg
+                break
         h = len(lines) * 52 + 30
         y0 = H - 60 - h
         cs = self.st.get("captions", "box")
@@ -275,8 +297,9 @@ class Painter:
 def caption_at(scene_timing, t):
     for c in scene_timing["captions"]:
         if c["start"] - 0.05 <= t <= c["end"] + 0.1:
-            return c["text"]
-    return ""
+            span = max(0.01, c["end"] - c["start"])
+            return c["text"], max(0.0, min(1.0, (t - c["start"]) / span))
+    return "", 0.0
 
 
 def main(ep_dir, preview=None):
@@ -329,7 +352,8 @@ def main(ep_dir, preview=None):
         cr.paint_with_alpha(max(0.0, min(fin, fout)))
         pt.chrome(cr, t, tm["total"])
         if ep.get("captions", True):
-            pt.caption(cr, caption_at(st, lt), 1.0)
+            ctext, cfrac = caption_at(st, lt)
+            pt.caption(cr, ctext, 1.0, cfrac)
         surf.flush()
         ff.stdin.write(bytes(surf.get_data()))
         if f % (FPS * 15) == 0:

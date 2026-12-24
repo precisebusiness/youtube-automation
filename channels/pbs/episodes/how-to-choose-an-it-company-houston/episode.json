@@ -1,0 +1,227 @@
+{
+  "slug": "how-to-choose-an-it-company-houston",
+  "title": "How to Choose an IT Company in Houston",
+  "structure": "timeline",
+  "style": {
+    "title_layout": "center",
+    "motif": "grid",
+    "captions": "box",
+    "transition": "slide",
+    "progress": "none",
+    "brand_pos": "tl",
+    "palette_index": 0,
+    "palette": {}
+  },
+  "original_angle": "Treat an IT company as a keyholder, not a repair service: the job moved from break-fix to flat-fee to holding admin access to everything, so compare providers on who can log in, how fast you get back to work, and how you leave, not hourly rate and dispatch speed; plus the Houston question most checklists skip: where your files live and how you keep working when the power is out for days (Hurricane Beryl, 2024).",
+  "thumb_text": "WHO HAS THE KEYS?",
+  "thumb_mark": "?",
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "HOUSTON IT",
+      "title": "Choosing an IT Company",
+      "subtitle": "The job changed. Your questions should too.",
+      "narration": "Choosing an IT company in Houston? In the next three minutes you'll get the questions that really separate one provider from another, and why the old way of comparing them misses the point."
+    },
+    {
+      "type": "steps",
+      "heading": "How the IT job changed",
+      "items": [
+        "Then: call when it breaks, pay for time and parts",
+        "Next: a monthly fee for ongoing monitoring and upkeep",
+        "Now: remote admin access to your systems"
+      ],
+      "narration": "For years, small business IT worked like calling a plumber. Something broke, you called, and you paid for the time and parts. Then many providers moved to a monthly fee, with ongoing monitoring and maintenance meant to catch problems early. And today there's a third shift. The company you hire often manages your network, your devices and your cloud accounts, usually from somewhere else."
+    },
+    {
+      "type": "definition",
+      "term": "Your IT company today",
+      "definition": "A keyholder: an outside team that can reach your network, devices, email and data.",
+      "narration": "So here's the plain version. You aren't just hiring someone to fix computers. You're handing someone a set of keys to the building. The federal Cybersecurity and Infrastructure Security Agency, CISA, says outsourcing your IT doesn't take the risk off your plate, and that small businesses should keep full control of who can get into their systems."
+    },
+    {
+      "type": "compare",
+      "heading": "Old checklist vs better questions",
+      "left": "Old checklist",
+      "right": "Better questions",
+      "rows": [
+        [
+          "Hourly rate",
+          "What the monthly fee covers"
+        ],
+        [
+          "How fast a tech shows up",
+          "How fast you're back to work"
+        ],
+        [
+          "Which antivirus they sell",
+          "Who can log in, and how"
+        ],
+        [
+          "Fine print skipped",
+          "How you leave cleanly"
+        ]
+      ],
+      "narration": "That changes how you compare providers. The old checklist asked: what's the hourly rate, and how fast can a tech get here? Better questions today: what exactly does the monthly fee cover, how fast are we back to work after something goes wrong, who can log into our systems and how, and if it doesn't work out, how do we leave cleanly?"
+    },
+    {
+      "type": "stat",
+      "value": 2.26,
+      "format": "{:,.2f}",
+      "prefix": "",
+      "suffix": "M",
+      "label": "CenterPoint customers who lost power after Hurricane Beryl (July 2024)",
+      "source": "CenterPoint via Utility Dive, July 2024",
+      "narration": "And here's the Houston question most checklists skip. When Hurricane Beryl hit in July twenty twenty-four, more than two point two six million CenterPoint customers lost power, and for many it took days to come back. So ask any provider: if our office is dark for a week, where do our files live, and how do we keep working?"
+    },
+    {
+      "type": "bullets",
+      "heading": "Four questions before you sign",
+      "items": [
+        "Multi-factor sign-in and least access on our systems?",
+        "Where are backups kept, and when was a restore tested?",
+        "How fast will you report a security incident?",
+        "If we leave, how do we get our data and passwords?"
+      ],
+      "narration": "Before you sign, ask four questions and listen for specific answers. One: do your technicians use multi-factor sign-in, and only the access they need, on our systems? Two: where are our backups kept, and when did you last test restoring one? Three: how quickly will you tell us about a security incident, and is that in the contract? Four: if we leave, how do we get our passwords, documentation and data back?"
+    },
+    {
+      "type": "steps",
+      "heading": "Then compare quotes fairly",
+      "items": [
+        "Get the scope in writing",
+        "Read the SLA response times",
+        "Ask for references your size",
+        "Read the exit terms first"
+      ],
+      "narration": "Then compare quotes side by side. Get the scope in writing, so you know what the monthly fee covers and what gets billed extra. Read the service level agreement for response and fix times. Ask for references from businesses about your size. And read the exit terms before the start date, not after."
+    },
+    {
+      "type": "outro",
+      "heading": "Before you hire anyone",
+      "items": [
+        "They hold the keys: ask who gets in",
+        "Back to work beats show-up time",
+        "Plan for days without power"
+      ],
+      "cta": "Free Cyber Risk Scan",
+      "narration": "Before your next IT meeting, keep three things in mind. Your IT company holds the keys, so ask who can get in and how. Ask how fast you get back to work, not just how fast they answer the phone. And in Houston, plan for days without power. Want to know where your business stands before you compare quotes? Book a free Cyber Risk Scan with Precise Business Solutions. You'll find the link and our number below this video."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Break/fix IT: services rendered when needed, typically after something breaks; clients pay for the time and materials to resolve it",
+      "source_url": "https://www.techtarget.com/it-strategy/definition/What-is-break-fix"
+    },
+    {
+      "text": "Managed service providers offer continuous monitoring, maintenance and support, typically on a monthly subscription, a proactive model vs reactive break/fix",
+      "source_url": "https://www.techtarget.com/it-strategy/definition/What-is-break-fix"
+    },
+    {
+      "text": "Organizations outsource management of networks, cloud infrastructure, applications and devices to MSPs",
+      "source_url": "https://www.cisa.gov/sites/default/files/publications/cisa-insights_risk-considerations-for-msp-customers_508.pdf"
+    },
+    {
+      "text": "CISA: outsourcing IT to an MSP does not absolve an organization from risk management responsibilities; SMBs should maintain full control of access to their systems",
+      "source_url": "https://www.cisa.gov/sites/default/files/publications/cisa-insights_risk-considerations-for-msp-customers_508.pdf"
+    },
+    {
+      "text": "More than 2.26 million CenterPoint electric customers lost power at the peak after Hurricane Beryl (July 8, 2024)",
+      "source_url": "https://www.utilitydive.com/news/texas-restoration-efforts-underway-beryl-almost-3-million-without-power/720816/"
+    },
+    {
+      "text": "Restoration took days: CenterPoint restored 1 million customers 55 hours into its response, with hundreds of thousands more expected over the following days",
+      "source_url": "https://www.texastribune.org/2024/07/11/centerpoint-power-restore-texas-houston-when-why-timeline/"
+    },
+    {
+      "text": "Recommended customer controls for MSP access: MFA, least privilege, backups stored off-network, contracts with incident notification and SLAs",
+      "source_url": "https://www.cisa.gov/sites/default/files/publications/cisa-insights_risk-considerations-for-msp-customers_508.pdf"
+    },
+    {
+      "text": "When choosing an MSP: least privilege and 2-step verification for MSP access, backups, contract terms for breach notification timeframes and flexibility to leave, SLAs with response/resolution times, references from similar-size organisations",
+      "source_url": "https://www.ncsc.gov.uk/sites/default/files/2026-06/Choosing-a-managed-service-provider-MSP.pdf"
+    },
+    {
+      "text": "Understand the provider's pricing model and read the SLAs; ask about track record",
+      "source_url": "https://uschamber.com/co/run/technology/tips-for-hiring-an-it-service-provider"
+    }
+  ],
+  "seo": {
+    "title": "IT Services in Houston: How to Choose the Right Company",
+    "title_variants": [
+      "IT Services in Houston: How to Choose the Right Company",
+      "IT Services Houston: 4 Questions Before You Sign",
+      "IT Services in Houston: You're Hiring a Keyholder"
+    ],
+    "tags": [
+      "it services houston",
+      "how to choose an it company",
+      "houston it company",
+      "choosing a managed service provider",
+      "questions to ask an msp",
+      "managed it services houston",
+      "it support houston",
+      "managed IT services",
+      "IT support for small business",
+      "Precise Business Solutions"
+    ],
+    "category_id": "28",
+    "description": "How to choose an IT company in Houston: when you buy IT services in Houston today, the provider usually holds the keys to your network, email and data, so compare providers on who can log in, how fast you're back to work, and how you'd leave, not just the hourly rate.\n\nPlus the Houston question most checklists skip: if the power is out for days, as it was for millions after Hurricane Beryl, where do your files live and how do you keep working?\n\nChapters\n0:00 Intro\n0:12 How the IT job changed\n0:38 Your IT company holds the keys\n1:03 Old checklist vs better questions\n1:32 The Houston power-outage question\n1:55 4 questions to ask before you sign\n2:27 How to compare IT quotes\n2:51 Recap\n\nSources\nCISA, Risk Considerations for Managed Service Provider Customers: https://www.cisa.gov/sites/default/files/publications/cisa-insights_risk-considerations-for-msp-customers_508.pdf\nUK NCSC, Choosing a managed service provider: https://www.ncsc.gov.uk/sites/default/files/2026-06/Choosing-a-managed-service-provider-MSP.pdf\nTechTarget, What is break/fix?: https://www.techtarget.com/it-strategy/definition/What-is-break-fix\nU.S. Chamber of Commerce, How to choose an IT service provider: https://uschamber.com/co/run/technology/tips-for-hiring-an-it-service-provider\nUtility Dive, Beryl outages (July 2024): https://www.utilitydive.com/news/texas-restoration-efforts-underway-beryl-almost-3-million-without-power/720816/\nTexas Tribune, CenterPoint restoration timeline (July 2024): https://www.texastribune.org/2024/07/11/centerpoint-power-restore-texas-houston-when-why-timeline/\n\nNarrated with an AI voice clone of the channel owner.\n\nBook a Free Cyber Risk Scan with Precise Business Solutions: https://precisebusinesssolutions.net/?utm_source=youtube&utm_medium=organic_video&utm_campaign=pbs_youtube&utm_content=how-to-choose-an-it-company-houston\nCall (281) 612-1133\n\n#ITServices #Houston #SmallBusiness"
+  },
+  "playlists": [
+    "Managed IT for Small Business"
+  ],
+  "qa": {
+    "revision_rounds": 0,
+    "fact_check": "pass (independent agent)",
+    "policy_originality": "pass, min score 8 (outro lead-in reworded per optional note)",
+    "seo": "pass (description line 1 keyword, tag trim, variant 3 reworded by SEO gate)",
+    "render_fix": "engine/render.py: long captions were cut after 2 lines; now split into balanced 2-line pages timed by character share. Re-rendered and re-checked."
+  },
+  "narration_clips": {
+    "0": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261224_165725_4e971aca-52ed-45af-9e1f-de413ea2d8af.mp3",
+    "1": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261224_165724_fbd98891-72ac-4d4a-b3b2-0238bf43919a.mp3",
+    "2": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261224_165725_890eae4d-a234-426c-a280-44966d86e232.mp3",
+    "3": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261224_165724_14bc262c-b9d7-42c0-bfb5-b7656dfc5ef0.mp3",
+    "4": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261224_165724_043de6c9-b464-431d-aa57-5d5f871e1ece.mp3",
+    "5": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261224_165724_af60f42f-d2a1-4acc-9d84-daebc7f07beb.mp3",
+    "6": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261224_165743_1efb6783-6145-450a-8594-3efff3d63747.mp3",
+    "7": "https://d8j0ntlcm91z4.cloudfront.net/user_3GSasfP9oRnFviSZWj1RjMekafn/hf_20261224_165743_71a9d262-5d6d-4f74-8bdb-355d0cf75889.mp3"
+  },
+  "thumbnail": {
+    "chosen": "thumbs/thumb_a.jpg",
+    "concept": "split: frustrated break-fix repairman vs glowing keys + padlock over office network, WHO HAS THE KEYS?",
+    "alternates": [
+      "thumbs/thumb_b.jpg (cinematic key ring + laptop, Houston skyline, WHO HAS THE KEYS? overlay)",
+      "thumbs/thumb_c.jpg (cartoon owner with giant key eyeing a shadowy technician, ASK THIS FIRST; hooded figure may read as fear-leaning, test last)"
+    ],
+    "model": "nano_banana_3 via Higgsfield"
+  },
+  "abtest": {
+    "pairs": [
+      [
+        "IT Services in Houston: How to Choose the Right Company",
+        "thumbs/thumb_a.jpg"
+      ],
+      [
+        "IT Services Houston: 4 Questions Before You Sign",
+        "thumbs/thumb_b.jpg"
+      ],
+      [
+        "IT Services in Houston: You're Hiring a Keyholder",
+        "thumbs/thumb_c.jpg"
+      ]
+    ],
+    "track": "pending (Track 1 needs Richard or Chrome; Track 2 fallback after 48h)"
+  },
+  "status": {
+    "state": "published",
+    "youtube_id": "c0KAauvlxg8",
+    "uploaded": "2026-12-24",
+    "privacy": "public",
+    "upload_path": "Precise MCP",
+    "captions": "uploaded en track serving",
+    "thumbnail": "custom (thumb_a)",
+    "processing": "succeeded"
+  }
+}
