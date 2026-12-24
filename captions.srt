@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:02,226
+Choosing an IT company in Houston?
+
+2
+00:00:02,226 --> 00:00:12,310
+In the next three minutes you'll get the questions that really separate one provider from another, and why the old way of comparing them misses the point.
+
+3
+00:00:12,660 --> 00:00:16,617
+For years, small business IT worked like calling a plumber.
+
+4
+00:00:16,617 --> 00:00:20,976
+Something broke, you called, and you paid for the time and parts.
+
+5
+00:00:20,976 --> 00:00:28,622
+Then many providers moved to a monthly fee, with ongoing monitoring and maintenance meant to catch problems early.
+
+6
+00:00:28,622 --> 00:00:30,768
+And today there's a third shift.
+
+7
+00:00:30,768 --> 00:00:38,480
+The company you hire often manages your network, your devices and your cloud accounts, usually from somewhere else.
+
+8
+00:00:38,830 --> 00:00:40,784
+So here's the plain version.
+
+9
+00:00:40,784 --> 00:00:44,132
+You aren't just hiring someone to fix computers.
+
+10
+00:00:44,132 --> 00:00:47,830
+You're handing someone a set of keys to the building.
+
+11
+00:00:47,830 --> 00:01:02,898
+The federal Cybersecurity and Infrastructure Security Agency, CISA, says outsourcing your IT doesn't take the risk off your plate, and that small businesses should keep full control of who can get into their systems.
+
+12
+00:01:03,248 --> 00:01:06,671
+That changes how you compare providers.
+
+13
+00:01:06,671 --> 00:01:13,870
+The old checklist asked: what's the hourly rate, and how fast can a tech get here?
+
+14
+00:01:13,870 --> 00:01:32,479
+Better questions today: what exactly does the monthly fee cover, how fast are we back to work after something goes wrong, who can log into our systems and how, and if it doesn't work out, how do we leave cleanly?
+
+15
+00:01:32,829 --> 00:01:36,548
+And here's the Houston question most checklists skip.
+
+16
+00:01:36,548 --> 00:01:47,915
+When Hurricane Beryl hit in July twenty twenty-four, more than two point two six million CenterPoint customers lost power, and for many it took days to come back.
+
+17
+00:01:47,915 --> 00:01:55,423
+So ask any provider: if our office is dark for a week, where do our files live, and how do we keep working?
+
+18
+00:01:55,773 --> 00:02:01,061
+Before you sign, ask four questions and listen for specific answers.
+
+19
+00:02:01,061 --> 00:02:08,604
+One: do your technicians use multi-factor sign-in, and only the access they need, on our systems?
+
+20
+00:02:08,604 --> 00:02:14,359
+Two: where are our backups kept, and when did you last test restoring one?
+
+21
+00:02:14,359 --> 00:02:21,435
+Three: how quickly will you tell us about a security incident, and is that in the contract?
+
+22
+00:02:21,435 --> 00:02:27,345
+Four: if we leave, how do we get our passwords, documentation and data back?
+
+23
+00:02:27,695 --> 00:02:30,316
+Then compare quotes side by side.
+
+24
+00:02:30,316 --> 00:02:37,700
+Get the scope in writing, so you know what the monthly fee covers and what gets billed extra.
+
+25
+00:02:37,700 --> 00:02:42,464
+Read the service level agreement for response and fix times.
+
+26
+00:02:42,464 --> 00:02:46,514
+Ask for references from businesses about your size.
+
+27
+00:02:46,514 --> 00:02:51,040
+And read the exit terms before the start date, not after.
+
+28
+00:02:51,390 --> 00:02:56,124
+Before your next IT meeting, keep three things in mind.
+
+29
+00:02:56,124 --> 00:03:01,460
+Your IT company holds the keys, so ask who can get in and how.
+
+30
+00:03:01,460 --> 00:03:07,916
+Ask how fast you get back to work, not just how fast they answer the phone.
+
+31
+00:03:07,916 --> 00:03:11,703
+And in Houston, plan for days without power.
+
+32
+00:03:11,703 --> 00:03:17,384
+Want to know where your business stands before you compare quotes?
+
+33
+00:03:17,384 --> 00:03:22,548
+Book a free Cyber Risk Scan with Precise Business Solutions.
+
+34
+00:03:22,548 --> 00:03:27,110
+You'll find the link and our number below this video.
