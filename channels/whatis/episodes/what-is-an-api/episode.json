@@ -1,0 +1,158 @@
+{
+  "slug": "what-is-an-api",
+  "title": "What Is an API?",
+  "structure": "versus",
+  "style": {
+    "title_layout": "left",
+    "motif": "grid",
+    "captions": "box",
+    "transition": "zoom",
+    "progress": "none",
+    "brand_pos": "tl",
+    "palette_index": 0,
+    "palette": {}
+  },
+  "keyword": "what is an api",
+  "cluster": "Cloud & internet",
+  "parent_video": "XaZ0N9LlI3k",
+  "original_angle": "Skips the overused restaurant-waiter analogy. Frames every app as having two doors to the same data: the user interface, built for people and forgiving, and the API, built for programs and strict, like a contract. The 'what it means for you' twist: because so many apps are built on someone else's API, the API owner sets the rules and the price, and a pricing change can kill an app that works perfectly (Apollo for Reddit, shut down June 30, 2023).",
+  "thumb_text": "THE OTHER DOOR",
+  "thumb_mark": "API",
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "WHAT IS",
+      "title": "An API?",
+      "subtitle": "The second door into every app",
+      "narration": "In June twenty twenty three, a popular iPhone app that still worked shut down anyway. Not because of a bug. Because of an A P I. So what is an API? Every app has two doors: one built for you, and one built for other programs. Let's open both, and see how the second one can sink an app."
+    },
+    {
+      "type": "compare",
+      "heading": "Two doors into the same app",
+      "left": "User interface",
+      "right": "API",
+      "rows": [
+        [
+          "Built for people",
+          "Built for programs"
+        ],
+        [
+          "Buttons, menus, screens",
+          "Precise written requests"
+        ],
+        [
+          "Forgiving: tap, go back",
+          "Strict: follow the rules"
+        ]
+      ],
+      "narration": "Take a weather app. The screen you tap is the user interface, the U I. It's built for people, with buttons, menus and pictures, and if you tap the wrong thing, you just go back. But behind that app there's usually a second door, an A P I, built for other programs. No buttons. Just precise written requests, and strict rules about how to ask."
+    },
+    {
+      "type": "definition",
+      "term": "User interface",
+      "definition": "The part of software that connects a computer to a person: screens, buttons, menus, even voice.",
+      "narration": "Let's define both. A user interface connects a computer to a person. Screens, buttons, menus, even a voice assistant. Its whole job is to make sense to a human being."
+    },
+    {
+      "type": "definition",
+      "term": "API",
+      "definition": "Application programming interface: published rules that let one program ask another for data or actions.",
+      "narration": "An A P I, short for application programming interface, connects one piece of software to another. It's a published set of rules that says: here's what you can ask for, here's exactly how to ask, and here's what you'll get back. It's often described as a contract. And the program asking never needs to know how the other side works inside. It just has to follow the rules."
+    },
+    {
+      "type": "steps",
+      "heading": "Behind the sun icon",
+      "items": [
+        "App sends a request to a web address",
+        "It names what it wants: your city",
+        "A key proves which app is asking",
+        "Server replies with structured data",
+        "App turns data into a sun icon"
+      ],
+      "narration": "Tap the app, and here's what happens at the second door. Behind the scenes, it sends a request to a specific web address on the forecast provider's server. The request names exactly what it wants, say tomorrow's forecast for your city, and often includes a key, a code that tells the server which app is asking. The server doesn't send back a pretty screen. It sends plain, structured data, often in a format called JSON: a temperature, a chance of rain. Your app then turns that data into the sun icon you see. And notice who's in charge here: the provider decides who gets a key, and on what terms."
+    },
+    {
+      "type": "bullets",
+      "heading": "Who holds the key",
+      "items": [
+        "Many apps run on someone else's API",
+        "The owner sets the rules and the price",
+        "Change the rules, and apps can vanish"
+      ],
+      "narration": "Here's where that second door gets risky. Lots of apps are built on someone else's A P I, and the owner of that A P I sets the rules and the price. In twenty twenty three, Reddit changed the pricing for its A P I. The developer of Apollo, a popular Reddit app for iPhone, said the new pricing would cost him about twenty million dollars a year, and Apollo shut down on June thirtieth. The app still worked. Its back door just got too expensive."
+    },
+    {
+      "type": "stat",
+      "value": 57,
+      "suffix": "%",
+      "label": "of the dynamic internet traffic Cloudflare saw was API traffic (Oct 2022 to Aug 2023)",
+      "source": "Cloudflare API Security and Management Report, 2024",
+      "narration": "And this happens constantly. The web infrastructure company Cloudflare reported in twenty twenty four that A P I traffic made up fifty seven percent of the dynamic internet traffic on its network. Programs talking to programs aren't a side show. They're the majority of that traffic."
+    },
+    {
+      "type": "outro",
+      "heading": "Two doors, one rule",
+      "items": [
+        "UI: the door for people",
+        "API: the door for programs",
+        "The API's owner sets the rules"
+      ],
+      "cta": "Subscribe to What Is?",
+      "narration": "Two doors, one thing to remember. A user interface is the door for people. An A P I is the door for programs, with strict written rules. And whoever owns that door decides who gets in, and what it costs. Subscribe to What Is? for more short answers like this one."
+    }
+  ],
+  "claims": [
+    {
+      "text": "API stands for application programming interface; in contrast to a user interface, which connects a computer to a person, an API connects computers or pieces of software to each other",
+      "source_url": "https://en.wikipedia.org/wiki/API"
+    },
+    {
+      "text": "An API is a set of definitions and protocols; APIs are sometimes thought of as contracts; APIs let a product communicate with other products without knowing how they're implemented",
+      "source_url": "https://www.redhat.com/en/topics/api/what-are-application-programming-interfaces"
+    },
+    {
+      "text": "APIs define what requests can be made, how to make them, and what data is returned",
+      "source_url": "https://www.ibm.com/topics/api"
+    },
+    {
+      "text": "Web API requests are commonly sent to a URL (endpoint) and often include an API key identifying the calling application",
+      "source_url": "https://www.ibm.com/topics/api-key"
+    },
+    {
+      "text": "Web APIs commonly return data in JSON format",
+      "source_url": "https://en.wikipedia.org/wiki/JSON"
+    },
+    {
+      "text": "Cloudflare's 2024 API Security and Management Report (Jan 9, 2024): APIs account for 57% of dynamic Internet traffic, based on traffic Oct 1, 2022 to Aug 31, 2023",
+      "source_url": "https://www.cloudflare.com/press-releases/2024/new-cloudflare-report-shows-organizations-struggle-to-identify-and-manage"
+    },
+    {
+      "text": "In 2023 Reddit introduced new API pricing; Apollo developer Christian Selig said it would cost about $20 million per year; Apollo shut down June 30, 2023",
+      "source_url": "https://www.macrumors.com/2023/06/08/apollo-shutting-down-june-30/"
+    },
+    {
+      "text": "Apollo was a popular third-party Reddit client for iPhone",
+      "source_url": "https://techcrunch.com/2023/05/31/popular-reddit-app-apollo-may-go-out-of-business-over-reddits-new-unaffordable-api-pricing/"
+    },
+    {
+      "text": "API providers control access through keys and terms of use (e.g. Reddit set new API terms and pricing in 2023)",
+      "source_url": "https://en.wikipedia.org/wiki/Apollo_(app)"
+    }
+  ],
+  "qa": {
+    "fact_check": {
+      "round1": "pass (all claims VERIFIED)",
+      "round2": "pass (revised lines all VERIFIED)"
+    },
+    "policy_originality": {
+      "round1": "fail: variation 7/10 (hook formula, 'So, in short' outro, 'why should you care' echo past scripts); thumb_text 'THE SECRET DOOR' overpromised. Revised hook (Apollo cold open), outro, bullets, thumb_text",
+      "round2": "fail: variation 7/10 (scene order close to the what-is-a-qubit draft; steps heading 'One request, start to finish' ~75% like qubit's). Note: qubit was rejected and never published, so that comparison was against an unpublished draft. Round-2 fixes applied afterwards (heading/opener reworded, Apollo scene moved before stat) but NOT re-gated."
+    },
+    "revision_rounds": 1
+  },
+  "status": {
+    "state": "rejected",
+    "date": "2026-12-25",
+    "reason": "policy_originality gate failed twice (runbook: second failure = reject, no upload)"
+  }
+}
