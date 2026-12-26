@@ -1,0 +1,187 @@
+{
+  "slug": "what-is-structured-cabling",
+  "title": "What Is Structured Cabling?",
+  "structure": "questions",
+  "style": {
+    "title_layout": "split",
+    "motif": "bands",
+    "captions": "box",
+    "transition": "rise",
+    "progress": "none",
+    "brand_pos": "tl",
+    "palette_index": 1,
+    "palette": {
+      "bg": "#F3F7FB",
+      "fg": "#0B1B2B",
+      "muted": "#5C6F82",
+      "card": "#FFFFFF",
+      "accent": "#1E7BC4",
+      "accent2": "#1F9D55"
+    }
+  },
+  "original_angle": "Wireless runs on wires: the Wi-Fi access points on the ceiling and the VoIP desk phones each get their data, and with Power over Ethernet their power too, through one cable back to the network room. So for an owner the cabling isn't a construction line item to price-shop, it's the foundation under Wi-Fi and phones, and the real decision is made during the office move or buildout: what category to run for where the business is headed, and whether every jack is labeled, tested and documented so a problem takes minutes to trace instead of an afternoon.",
+  "thumb_text": "WI-FI NEEDS WIRES?",
+  "thumb_mark": "?",
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "OFFICE NETWORK",
+      "title": "What Is Structured Cabling?",
+      "subtitle": "5 questions owners ask before a move or buildout",
+      "narration": "Moving offices, or building out a new space? Somewhere in the quotes there's a line called structured cabling, and it's the foundation your Wi-Fi and phones will run on for years. Here are the five questions owners ask about it, including the one most people get backwards."
+    },
+    {
+      "type": "bullets",
+      "heading": "5 questions owners ask",
+      "items": [
+        "What is it, exactly?",
+        "We use Wi-Fi. Why cables?",
+        "How long can a cable run be?",
+        "Cat6 or Cat6A?",
+        "What should a good quote include?"
+      ],
+      "narration": "First, the list. What is it, exactly? We're mostly on Wi-Fi, so why do we need cables at all? How long can one cable run be? Should we pay for Cat6 or Cat6A? And what should a good quote include? Let's take them in order."
+    },
+    {
+      "type": "definition",
+      "term": "Structured cabling",
+      "definition": "A standards-based system of cables, patch panels and pathways that ties every wall jack back to an organized network room.",
+      "narration": "Question one. Structured cabling is a standards-based system for your building's network wiring, built around the TIA five sixty-eight standards. Instead of cables added one at a time wherever someone needed them, it's planned. Each wall jack runs back to a telecom room, where it ends on a patch panel. Backbone cable links that room to the rest of the building."
+    },
+    {
+      "type": "definition",
+      "term": "Wireless runs on wires",
+      "definition": "Wi-Fi access points and VoIP desk phones get data, and often power, through one Ethernet cable.",
+      "narration": "Question two is the one most people get backwards. Your Wi-Fi isn't wireless all the way back. Every access point on the ceiling is plugged into a cable. With Power over Ethernet, that same cable can carry power too, so access points, desk phones and security cameras don't each need an outlet. The current standard allows up to ninety watts from the switch. So the cabling is the foundation under your Wi-Fi and your phones."
+    },
+    {
+      "type": "stat",
+      "value": 100,
+      "format": "{:,.0f}",
+      "prefix": "",
+      "suffix": " m",
+      "label": "Max copper Ethernet channel: 90 m installed cable + up to 10 m of patch cords",
+      "source": "Fiber Optic Association, premises cabling design",
+      "narration": "Question three: how long can a run be? A copper Ethernet link is designed for one hundred meters in total, about three hundred thirty feet. That's ninety meters of cable installed in the walls, plus up to ten meters of patch cords, split between the two ends. On a large floor, desks past that distance need a second telecom room, joined by backbone cable."
+    },
+    {
+      "type": "compare",
+      "heading": "Cat6 vs Cat6A",
+      "left": "Cat6",
+      "right": "Cat6A",
+      "rows": [
+        [
+          "1 Gb/s to 100 m",
+          "1 Gb/s to 100 m"
+        ],
+        [
+          "10 Gb/s to about 37 m",
+          "10 Gb/s to 100 m"
+        ],
+        [
+          "Fits today's needs",
+          "Headroom for faster gear"
+        ]
+      ],
+      "narration": "Question four: Cat6 or Cat6A? Both carry one gigabit over the full one hundred meters. The difference shows at ten gigabits: an industry reference table lists Cat6 at about thirty-seven meters, and Cat6A at the full one hundred. Switches, access points and phones can be replaced without pulling new cable, so choose the cable for where your business is headed, not just for today's equipment."
+    },
+    {
+      "type": "steps",
+      "heading": "What a good quote includes",
+      "items": [
+        "Every jack and port labeled",
+        "Every link certification-tested",
+        "A map and test results you keep",
+        "Pathways with room for changes"
+      ],
+      "narration": "Question five: what should the quote include? First, labels on every jack and patch panel port, following the TIA six oh six standard for marking and documentation. Second, every link certification-tested after it's installed. Third, a floor map and the test results, handed to you, not kept by the installer. And fourth, pathways planned with room for moves, adds and changes. That's what lets a technician trace a problem quickly, instead of hunting through unlabeled cables."
+    },
+    {
+      "type": "outro",
+      "heading": "Before you sign the quote",
+      "items": [
+        "Wi-Fi and phones run on cable",
+        "Plan for 100 m and your growth",
+        "Labeled, tested, documented"
+      ],
+      "cta": "Free Cyber Risk Scan",
+      "narration": "Before you sign, remember this: the cable in the ceiling is what your Wi-Fi and phones stand on. Plan the runs around the one hundred meter limit and around where your business is going, and get every link labeled, tested and documented. Planning a move or buildout? Book a free Cyber Risk Scan from Precise Business Solutions, which looks at the network those cables carry. Booking details are in the description."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Structured cabling for data communications is a standards-based system of cabling, connection methods and hardware (entrance facility, equipment room, work area, horizontal and backbone cabling, cross-connects); ANSI/TIA 568 and 569 govern it",
+      "source_url": "https://www.nema.org/blog/view/2019/11/25/structured-cabling-for-data-communications"
+    },
+    {
+      "text": "Horizontal cabling runs from work-area outlets to a telecommunications room/closet; patch panels are key elements; backbone cabling interconnects wiring closets",
+      "source_url": "https://docs.oracle.com/cd/E81005_01/doc.10/e81016/c_network_elements_structured_cabling_system.htm"
+    },
+    {
+      "text": "Power over Ethernet delivers DC power to devices over copper Ethernet cabling, eliminating separate power supplies and outlets; used for wireless access points, IP phones and security cameras",
+      "source_url": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-power-over-ethernet.html"
+    },
+    {
+      "text": "IEEE 802.3bt (2018) raised maximum PoE power to 90 W from the power source (Type 4)",
+      "source_url": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-power-over-ethernet.html"
+    },
+    {
+      "text": "Copper cabling is allowed 100 m total: 90 m permanently installed cable (permanent link) plus up to 10 m of patch cords; about 330 ft",
+      "source_url": "https://thefoa.org/tech/ref/premises/design.html"
+    },
+    {
+      "text": "Ethernet reach by category: Cat 6 100 m at 1 Gb/s and 37 m at 10 Gb/s; Cat 6A 100 m at 10 Gb/s",
+      "source_url": "https://www.nema.org/blog/view/2019/11/25/structured-cabling-for-data-communications"
+    },
+    {
+      "text": "Network electronics are replaced several times over the lifespan of the cabling (end devices change without recabling); plan pathways for moves, adds and changes",
+      "source_url": "https://cdn.blackbox.com/bbcms/docs/gated-landing-pages/cablingwhitepaper.pdf"
+    },
+    {
+      "text": "TIA-606 is the US standard for cable plant administration, including marking and documentation; every cable and patch panel marked; properly installed copper links should pass certification tests",
+      "source_url": "https://thefoa.org/tech/ref/premises/design.html"
+    },
+    {
+      "text": "Plan pathways for changes over the facility lifecycle (moves, adds and changes)",
+      "source_url": "https://www.nema.org/blog/view/2019/11/25/structured-cabling-for-data-communications"
+    }
+  ],
+  "seo": {
+    "title": "What Is Structured Cabling? 5 Questions Owners Ask",
+    "title_variants": [
+      "What Is Structured Cabling? 5 Questions Owners Ask",
+      "Structured Cabling: Why Your Wi-Fi Still Needs Wires",
+      "Structured Cabling vs a Cable Mess: What to Ask For"
+    ],
+    "tags": [
+      "structured cabling",
+      "what is structured cabling",
+      "structured cabling explained",
+      "office network cabling",
+      "cat6 vs cat6a",
+      "power over ethernet",
+      "network cabling for small business",
+      "Houston IT support",
+      "IT support for small business",
+      "Precise Business Solutions"
+    ],
+    "category_id": "28",
+    "description": "PENDING"
+  },
+  "playlists": [
+    "Network & Office Infrastructure"
+  ],
+  "qa": {
+    "revision_rounds": 1,
+    "fact_check": "round 1 FAIL (patch cords 'at each end'); round 2 FAIL (new hook line 'decides how well your Wi-Fi and phones will work for years' UNVERIFIABLE). All other claims VERIFIED.",
+    "policy_originality": "round 1 FAIL min 7 (patch-cord error; hook/recap/sign-off too close to past scripts); round 2 PASS min 8",
+    "seo": "not run (episode rejected before SEO gate)",
+    "post_rejection_fixes": "Round-2 fact-check fix applied (hook now 'the foundation your Wi-Fi and phones will run on for years'), device-upgrade claim re-sourced to Black Box, optional policy nits applied. Needs fresh fact-check + policy gates if re-queued; description still to build."
+  },
+  "narration_clips": {},
+  "status": {
+    "state": "rejected",
+    "date": "2026-12-26",
+    "reason": "fact-check gate failed in round 2"
+  }
+}

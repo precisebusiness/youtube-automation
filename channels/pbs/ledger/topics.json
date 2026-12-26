@@ -64,7 +64,33 @@
       "qa_notes": "all gates passed first time (SEO gate applied small fixes); render fix: long captions were cut off, renderer now pages them"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "slug": "what-is-structured-cabling",
+      "date": "2026-12-26",
+      "reason": "Fact-check gate failed in round 2: the revised hook added an unverifiable line ('it decides how well your Wi-Fi and phones will work for years'). Round 1 had failed on 'ten meters of patch cords at each end' (fixed). Policy gate passed round 2 (min 8). Round-2 fix applied to episode.json; script ready to resume if re-queued (needs fresh fact-check and policy gates, then SEO). No Higgsfield credits spent.",
+      "format": {
+        "structure": "questions",
+        "style": {
+          "title_layout": "split",
+          "motif": "bands",
+          "captions": "box",
+          "transition": "rise",
+          "progress": "none",
+          "brand_pos": "tl",
+          "palette_index": 1,
+          "palette": {
+            "bg": "#F3F7FB",
+            "fg": "#0B1B2B",
+            "muted": "#5C6F82",
+            "card": "#FFFFFF",
+            "accent": "#1E7BC4",
+            "accent2": "#1F9D55"
+          }
+        }
+      }
+    }
+  ],
   "backlog": [
     {
       "cluster": "Managed IT",
@@ -85,7 +111,7 @@
       "topic": "What Is Structured Cabling?",
       "keyword": "structured cabling",
       "flags": [],
-      "status": "queued",
+      "status": "rejected",
       "search_volume_us_google": 2900,
       "keyword_difficulty": 24,
       "opportunity": 26.31,
