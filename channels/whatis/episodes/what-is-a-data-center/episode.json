@@ -1,0 +1,196 @@
+{
+  "slug": "what-is-a-data-center",
+  "title": "What Is a Data Center?",
+  "structure": "definition-first",
+  "style": {
+    "title_layout": "split",
+    "motif": "side",
+    "captions": "outline",
+    "transition": "rise",
+    "progress": "top",
+    "brand_pos": "tr",
+    "palette_index": 1,
+    "palette": {
+      "bg": "#F7F4EC",
+      "fg": "#14161A",
+      "muted": "#6B7280",
+      "card": "#FFFFFF",
+      "accent": "#E85D04",
+      "accent2": "#2A9D8F"
+    }
+  },
+  "keyword": "what is a data center",
+  "cluster": "Cloud & internet",
+  "original_angle": "A data center is really a heat-moving machine that happens to compute: almost every watt the servers draw comes out as heat (1 MW of servers ≈ 1 MW of heat), so cooling runs nonstop and the PUE score (2026 average 1.52, flat for ~7 years) means roughly 50 extra cents of overhead per dollar of computing. Payoff: the heat can be reused (Stockholm, Odense), and it explains why new data centers are local power-and-cooling stories. Plus 'the cloud has a street address'.",
+  "parent_video": "r1WpIpA4aUE",
+  "thumb_text": "SECRETLY A HEATER?",
+  "thumb_mark": "DATA CENTER",
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "WHAT IS",
+      "title": "A Data Center?",
+      "subtitle": "The building behind every click",
+      "narration": "What is a data center? The cloud has a street address, and the building at that address is quietly fighting heat every second of the day. Here's what's inside, and why that heat is the real story."
+    },
+    {
+      "type": "definition",
+      "term": "Data center",
+      "definition": "A secure building full of networked computers that store, process and send data.",
+      "narration": "A data center is a secure building packed with networked computers, called servers, that store, process and send data. When people say a file is in the cloud, it's sitting on servers inside a building like this. The cloud has a street address."
+    },
+    {
+      "type": "steps",
+      "heading": "Four layers inside",
+      "items": [
+        "Servers in racks do the computing",
+        "Storage systems hold the data",
+        "Routers, switches and firewalls link it all",
+        "Batteries and generators for outages"
+      ],
+      "narration": "Inside, think of four layers. Servers, stacked in tall racks, do the computing. Storage systems hold the data. Routers, switches and firewalls connect everything to the internet and help keep intruders out. And because these buildings are designed not to go dark, they carry battery systems called U P S units, uninterruptible power supplies, plus backup generators for when the grid fails."
+    },
+    {
+      "type": "bullets",
+      "heading": "Its hidden job: moving heat",
+      "items": [
+        "Almost every watt becomes heat",
+        "1 MW of servers ≈ 1 MW of heat",
+        "Cooling runs around the clock"
+      ],
+      "narration": "Now follow the electricity one step further. A data center is really a machine for moving heat. Almost all the power the computers draw ends up as heat, the same way a laptop warms your lap. One megawatt of servers gives off about one megawatt of heat. So the cooling has to run around the clock, every single day."
+    },
+    {
+      "type": "compare",
+      "heading": "Where the heat goes",
+      "left": "Most data centers",
+      "right": "Some put it to work",
+      "rows": [
+        [
+          "Vent it into the air",
+          "Feed city heating networks"
+        ],
+        [
+          "Heat is simply lost",
+          "Warm pools and fish farms"
+        ]
+      ],
+      "narration": "Most data centers simply vent that heat into the air. But some put it to work. In Stockholm's data parks, data centers get paid for heat they feed into the city's heating network. Meta designed its data center in Odense, Denmark, to donate up to one hundred thousand megawatt hours of heat a year to the local heating network. Others warm swimming pools, and one in Norway sends warm water to a fish farm."
+    },
+    {
+      "type": "stat",
+      "value": 1.52,
+      "format": "{:.2f}",
+      "label": "average PUE: whole-building power ÷ computer power (1.0 = perfect)",
+      "source": "Uptime Institute Global Data Center Survey, 2026",
+      "narration": "Engineers track this with a score called P U E: the power the whole building uses, divided by the power the computers use. A perfect score would be one point zero. Uptime Institute's twenty twenty six survey puts the industry average at one point five two. So for every unit of power the computers use, roughly another half unit goes to cooling and other overhead. And that average has barely moved in about seven years."
+    },
+    {
+      "type": "stat",
+      "value": 4.7,
+      "format": "{:.1f}",
+      "suffix": "%",
+      "label": "of all U.S. electricity used by data centers in 2024 (forecast: about 12% by 2030)",
+      "source": "Berkeley Lab for U.S. DOE, 2025 Update (June 2026)",
+      "narration": "Picture a town hearing that a new data center is coming. The first questions are about electricity and cooling, and the numbers explain why. The latest Berkeley Lab report for the U.S. Department of Energy estimates that data centers used about four point seven percent of the country's electricity in twenty twenty four. Its main forecast has that share near twelve percent by twenty thirty, with A I servers a big reason why. For that town, power and cooling sit at the center of the decision."
+    },
+    {
+      "type": "outro",
+      "heading": "Three things to keep",
+      "items": [
+        "A secure building full of servers",
+        "Almost all its power becomes heat",
+        "Its share of our electricity is rising"
+      ],
+      "cta": "Subscribe to What Is?",
+      "narration": "Three things to keep. A data center is a secure building full of servers that store and send the world's data. Almost all the power it uses turns into heat, so keeping it cool is a huge part of the job. And its share of our electricity is rising. Next time a file loads in a blink, picture the fans spinning somewhere. Subscribe to What Is? to keep asking."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A data center is a facility of networked computers, storage systems and computing infrastructure used to process, store and disseminate data",
+      "source_url": "https://www.techtarget.com/searchdatacenter/definition/data-center"
+    },
+    {
+      "text": "Core components: servers, storage systems, routers, switches, firewalls; facility infrastructure includes UPS and backup generators; data centers are secure, redundant facilities",
+      "source_url": "https://www.cisco.com/c/en/us/solutions/data-center-virtualization/what-is-a-data-center.html"
+    },
+    {
+      "text": "Cloud storage keeps files on remote servers in data centers",
+      "source_url": "https://www.cisco.com/c/en/us/solutions/data-center-virtualization/what-is-a-data-center.html"
+    },
+    {
+      "text": "All electrical power consumed by IT equipment converts into heat; one megawatt of IT load produces one megawatt or more of heat",
+      "source_url": "https://www.vertiv.com/en-us/insights/articles/blog-posts/rethinking-heat-a-byproduct-of-useful-work-and-a-resource-worth-capturing/"
+    },
+    {
+      "text": "Electrical energy drawn through servers is almost entirely converted to heat; most data centers vent heat to the atmosphere; Stockholm Data Parks pay data centers for heat fed to district heating; Green Mountain (Norway) supplies warm water to a fish farm; Deep Green heats swimming pools",
+      "source_url": "https://datacenterdynamics.com/en/analysis/combining-heat-and-compute"
+    },
+    {
+      "text": "Meta's Odense data center was designed to recover and donate up to 100,000 MWh of waste heat annually to the local district heating network",
+      "source_url": "https://www.vertiv.com/en-us/insights/articles/blog-posts/rethinking-heat-a-byproduct-of-useful-work-and-a-resource-worth-capturing/"
+    },
+    {
+      "text": "PUE = total facility power divided by IT equipment power; 2026 industry average PUE is 1.52, in line with a seven-year trend of relative stasis",
+      "source_url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/UptimeInstitute.GlobalDataCenterSurvey.2026.pdf?version=0"
+    },
+    {
+      "text": "US data centers used 192 TWh in 2024, 4.7% of US electricity; 2030 Reference Case 649 TWh, 11.8% of forecast US electricity; projections driven by AI-related computing",
+      "source_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update"
+    },
+    {
+      "text": "LBNL report record, published 2026-06-18",
+      "source_url": "https://escholarship.org/uc/item/33m6w3x0"
+    },
+    {
+      "text": "Stockholm heat recovery from data centres into district heating",
+      "source_url": "https://eu-mayors.ec.europa.eu/en/news/stockholm-sweden-heat-recovery-data-centres"
+    },
+    {
+      "text": "Meta Odense data center heat recovery up to 100,000 MWh/year",
+      "source_url": "https://tech.facebook.com/engineering/2020/07/odense-data-center-2/"
+    }
+  ],
+  "seo": {
+    "title": "What Is a Data Center? The Building Behind the Cloud",
+    "title_variants": [
+      "What Is a Data Center? The Building Behind the Cloud",
+      "What Is a Data Center? It's Secretly a Heat Machine",
+      "Data Center Explained: Computers vs Cooling"
+    ],
+    "tags": [
+      "what is a data center",
+      "data center",
+      "data center explained",
+      "data centers explained",
+      "how do data centers work",
+      "what is a datacenter",
+      "data centre",
+      "data center cooling",
+      "what is PUE",
+      "cloud computing explained",
+      "technology explained",
+      "explained simply",
+      "for beginners"
+    ],
+    "category_id": "28",
+    "description": ""
+  },
+  "qa": {
+    "fact_check": {
+      "round1": "fail: 4.4%/2023 DOE figure OUTDATED (LBNL 2025 Update, June 2026: 4.7% in 2024); stat updated",
+      "round2": "pass (all claims VERIFIED); note the round-2 policy fixes changed hook and scene 7 wording after this pass, so re-run fact check on resume"
+    },
+    "policy_originality": {
+      "round1": "fail (variation 6/10): phrases echoed past scripts and scene order mirrored fiber; hook, pivot, recap, CTA rewritten, closing bullets scene merged into stat; PUE money framing changed to power units",
+      "round2": "fail (variation 7/10): hook template, 'And demand is climbing' trend-stat opener, 'aren't side issues' echo, scene order close to fiber. Round-2 fixes applied afterwards (new cold-open hook, town-first trend stat, compare moved before PUE stat, thumb text); needs one fresh policy gate."
+    },
+    "revision_rounds": 1
+  },
+  "status": {
+    "state": "rejected",
+    "date": "2026-12-28",
+    "reason": "policy gate failed round 2"
+  }
+}
