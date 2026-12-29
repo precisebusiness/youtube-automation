@@ -62,6 +62,42 @@
       "thumbnail_concept": "split",
       "title_pattern": "keyword: how-to",
       "qa_notes": "all gates passed first time (SEO gate applied small fixes); render fix: long captions were cut off, renderer now pages them"
+    },
+    {
+      "slug": "voip-vs-landline-for-business",
+      "title": "VoIP vs Landline for Business: The One Question That Decides",
+      "youtube_id": "PhK8k9Qe4-U",
+      "date": "2026-12-29",
+      "privacy": "public",
+      "cluster": "VoIP",
+      "flags": [
+        "buyer"
+      ],
+      "format": {
+        "structure": "analogy-led",
+        "style": {
+          "title_layout": "center",
+          "motif": "side",
+          "captions": "box",
+          "transition": "fade",
+          "progress": "bottom",
+          "brand_pos": "tl",
+          "palette_index": 1,
+          "palette": {
+            "bg": "#F3F7FB",
+            "fg": "#0B1B2B",
+            "muted": "#5C6F82",
+            "card": "#FFFFFF",
+            "accent": "#1E7BC4",
+            "accent2": "#1F9D55"
+          }
+        }
+      },
+      "original_angle": "A landline number lives in the wall; a VoIP number lives in an account. So the decision isn't call quality, it's what your phones depend on (power and internet) and whether 911 still knows where the caller is (Kari's Law direct dialing and RAY BAUM's Act dispatchable location), which most VoIP-vs-landline comparisons leave out; and with copper being retired, the real choice is moving on your schedule or your carrier's.",
+      "playlist": "VoIP & Business Phones",
+      "thumbnail_concept": "split",
+      "title_pattern": "keyword: one-question",
+      "qa_notes": "fact-check and policy gates passed after one revision round (AT&T stat updated to Oct 2026; Kari's Law notification wording; hook/outro variation); SEO gate trimmed tags; render fix: 1.03x tempo to fit 240s cap, numerals in captions"
     }
   ],
   "rejected": [
@@ -124,7 +160,7 @@
       "flags": [
         "buyer"
       ],
-      "status": "queued",
+      "status": "published",
       "search_volume_us_google": 320,
       "keyword_difficulty": 28,
       "opportunity": 23.45,

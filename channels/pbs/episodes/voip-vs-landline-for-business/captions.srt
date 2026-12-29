@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:05,696
+Think of your business phone number as living somewhere: in the wall, or in an account.
+
+2
+00:00:05,696 --> 00:00:12,178
+By the end of this video, you'll know which fits your office, and the one question that decides it.
+
+3
+00:00:12,528 --> 00:00:13,828
+Picture it this way.
+
+4
+00:00:13,828 --> 00:00:16,168
+A landline number lives in the wall.
+
+5
+00:00:16,168 --> 00:00:22,734
+It's tied to a copper line running into your building, and that line typically carries its own power.
+
+6
+00:00:22,734 --> 00:00:24,944
+A VoIP number lives in an account.
+
+7
+00:00:24,944 --> 00:00:32,029
+The FCC describes VoIP as making phone calls over an internet connection instead of a traditional phone line.
+
+8
+00:00:32,029 --> 00:00:34,825
+So your number follows a login, not a jack.
+
+9
+00:00:35,175 --> 00:00:37,898
+Here's what that looks like day to day.
+
+10
+00:00:37,898 --> 00:00:42,018
+Your calls ride the same internet connection as your email.
+
+11
+00:00:42,018 --> 00:00:48,931
+The phone can be a computer, a special VoIP desk phone, or a regular phone plugged into an adapter.
+
+12
+00:00:48,931 --> 00:00:54,727
+And because the number lives in an account, it isn't stuck to one jack on one wall.
+
+13
+00:00:55,077 --> 00:00:56,712
+Put them side by side.
+
+14
+00:00:56,712 --> 00:01:07,120
+A copper landline is tied to the building, and the FCC notes that line-powered copper service typically keeps working during a power outage.
+
+15
+00:01:07,120 --> 00:01:12,324
+VoIP is tied to your account, so it can ring wherever your people are.
+
+16
+00:01:12,324 --> 00:01:18,198
+But the FCC also warns that some VoIP services don't work during power outages.
+
+17
+00:01:18,198 --> 00:01:26,524
+So here's the one question that decides it: when the power or the internet goes out, what happens to your calls?
+
+18
+00:01:26,874 --> 00:01:30,455
+And the choice is partly being made for you.
+
+19
+00:01:30,455 --> 00:01:47,630
+As of October 2026, AT&T says only about 1% of its eligible customers are still on copper voice lines, and it plans to exit copper in most of its footprint by the end of 2029.
+
+20
+00:01:47,630 --> 00:01:54,712
+In March 2025, the FCC also loosened its rules for retiring copper lines.
+
+21
+00:01:54,712 --> 00:02:01,875
+If your office still runs on copper, plan the move on your schedule, not your carrier's.
+
+22
+00:02:02,225 --> 00:02:07,000
+Now the part that rarely makes the sales pitch: 911.
+
+23
+00:02:07,000 --> 00:02:25,552
+Under Kari's Law, business phone systems installed after February 16, 2020, must let anyone dial 911 directly, with no 9 first, and, if the system can be set up for it, must alert someone, like the front desk.
+
+24
+00:02:25,552 --> 00:02:36,824
+And under RAY BAUM's Act, a 911 call should carry a dispatchable location: the street address plus details like a floor or room number.
+
+25
+00:02:36,824 --> 00:02:43,556
+With VoIP, ask how that location stays right, especially for people working from home.
+
+26
+00:02:43,556 --> 00:02:52,245
+Rules vary by setup, so confirm your 911 configuration with your provider or a qualified professional.
+
+27
+00:02:52,595 --> 00:02:56,814
+If VoIP fits, get four things in writing before you switch.
+
+28
+00:02:56,814 --> 00:03:00,175
+One: if your internet drops, where do calls go?
+
+29
+00:03:00,175 --> 00:03:03,321
+Ask whether they can forward to cell phones.
+
+30
+00:03:03,321 --> 00:03:10,686
+Two: backup power for your internet equipment and phones, so a short outage doesn't silence the office.
+
+31
+00:03:10,686 --> 00:03:16,120
+Three: a correct 911 location for every desk and every remote user.
+
+32
+00:03:16,120 --> 00:03:17,979
+Four: porting your number.
+
+33
+00:03:17,979 --> 00:03:26,560
+The FCC says you can usually keep it when you switch between wireline, internet and wireless providers in the same area.
+
+34
+00:03:26,910 --> 00:03:31,950
+To wrap up: a landline lives in the wall, and VoIP lives in an account.
+
+35
+00:03:31,950 --> 00:03:38,835
+You trade a little independence for a lot of flexibility, so plan for power and internet outages.
+
+36
+00:03:38,835 --> 00:03:42,597
+And check your 911 setup before you go live.
+
+37
+00:03:42,597 --> 00:03:46,786
+Want a second look at the network your phones would run on?
+
+38
+00:03:46,786 --> 00:03:51,045
+Book a free Cyber Risk Scan with Precise Business Solutions.
+
+39
+00:03:51,045 --> 00:03:54,665
+Booking details and our number are below the video.
