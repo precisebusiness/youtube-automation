@@ -1,0 +1,215 @@
+{
+  "slug": "what-is-ram",
+  "title": "What Is RAM?",
+  "structure": "three-things",
+  "style": {
+    "title_layout": "left",
+    "motif": "dots",
+    "captions": "outline",
+    "transition": "rise",
+    "progress": "bottom",
+    "brand_pos": "tl",
+    "palette_index": 1,
+    "palette": {
+      "bg": "#F7F4EC",
+      "fg": "#14161A",
+      "muted": "#6B7280",
+      "card": "#FFFFFF",
+      "accent": "#E85D04",
+      "accent2": "#2A9D8F"
+    }
+  },
+  "keyword": "what is ram",
+  "cluster": "Science & future tech",
+  "original_angle": "Most RAM explainers stop at 'short-term memory' (usually the desk analogy). This one shows that RAM is constantly forgetting and has to be rewritten about every 64 ms, which is the real reason unsaved work vanishes; corrects the common worry that a nearly full RAM meter means trouble (spare RAM is deliberately used as cache, and the useful signals are Mac memory pressure or whether a PC stays responsive); and explains that more RAM doesn't speed up a computer in general, it stops the slowdown that comes from running out and paging to storage.",
+  "parent_video": null,
+  "thumb_text": "FULL IS FINE?",
+  "thumb_mark": "RAM",
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "WHAT IS",
+      "title": "RAM?",
+      "subtitle": "3 things about your computer's memory most people never hear",
+      "narration": "What is RAM? It's the memory your computer thinks with, and it loses everything once the power is cut. Here are three things about it that most people never hear. Together, they explain why a computer slows down, and what actually helps."
+    },
+    {
+      "type": "definition",
+      "term": "RAM (random access memory)",
+      "definition": "Your computer's fast, short-term working memory. It holds whatever you're using right now.",
+      "narration": "RAM stands for random access memory. It's your computer's short-term working memory. Your apps and files live long-term in storage, such as an S S D or a hard drive. When you open one, a copy moves into RAM, because the processor can read and write RAM far faster than storage. Random access just means any spot can be reached directly by its address."
+    },
+    {
+      "type": "stat",
+      "value": 32,
+      "suffix": " ms",
+      "label": "Thing 1: how often DDR5 memory rewrites each cell so it doesn't fade (64 ms on DDR4)",
+      "source": "DDR5 SDRAM and Memory refresh (Wikipedia)",
+      "narration": "Thing one: RAM is constantly forgetting. Each bit is stored as a tiny electric charge in a microscopic capacitor, and that charge leaks away. So the memory circuitry reads every cell and rewrites it, again and again: every sixty four milliseconds on older D D R four memory, and every thirty two on newer D D R five. That's at least fifteen times every second, in the background, without you ever noticing."
+    },
+    {
+      "type": "steps",
+      "heading": "Why unsaved work vanishes",
+      "items": [
+        "Open a file: a copy loads into RAM",
+        "Every edit lands in RAM first",
+        "Saving writes it back to storage",
+        "Power cut before saving: the RAM copy is gone"
+      ],
+      "narration": "That's why unsaved work disappears. Open a document, and a copy loads into RAM. Every change you make lands there first. Only when you save is it written back to storage. Lose power before that, and the rewriting stops, the charges drain, and your edits are gone. Storage keeps your files. RAM keeps them only while the power is on."
+    },
+    {
+      "type": "compare",
+      "heading": "Thing 2: a full meter is usually fine",
+      "left": "What you see",
+      "right": "What it often means",
+      "rows": [
+        [
+          "Memory looks nearly full",
+          "Spare RAM is holding a cache"
+        ],
+        [
+          "Very little memory free",
+          "Cache is handed back when an app asks"
+        ],
+        [
+          "Mac: Memory Pressure green",
+          "RAM is being used efficiently"
+        ]
+      ],
+      "narration": "Thing two: a nearly full memory meter usually isn't a problem. Windows and macOS both keep recently used files and data in memory that would otherwise sit empty, just in case you need them again. Microsoft's performance team describes these standby pages as essentially a cache, ready to be given to any app that asks for room. And Apple's own guide says free memory doesn't necessarily make your Mac faster."
+    },
+    {
+      "type": "bullets",
+      "heading": "Check this instead",
+      "items": [
+        "Mac: Activity Monitor, Memory Pressure",
+        "Green: efficient. Yellow: may need more. Red: needs more",
+        "Windows: does it stay responsive?"
+      ],
+      "narration": "So what should you check instead? On a Mac, open Activity Monitor and look at Memory Pressure. Apple says green means your RAM is being used efficiently, yellow means you might eventually need more, and red means you need more. On Windows, a Microsoft executive put it simply: the real test is whether your PC stays responsive, not how much memory sits unused."
+    },
+    {
+      "type": "steps",
+      "heading": "Thing 3: running out is what hurts",
+      "items": [
+        "Apps need more room than RAM has",
+        "Less-used data moves out to storage",
+        "That data is needed again",
+        "It comes back from much slower storage"
+      ],
+      "narration": "Thing three: more RAM doesn't make a computer faster in general. It stops the slowdown that comes from running out. When apps need more room than RAM has, the system moves less used data out to storage, into what Windows calls a page file and macOS calls swap. When that data is needed again, it has to come back from storage, which is much slower. That's the stutter you feel with too many apps open."
+    },
+    {
+      "type": "stat",
+      "value": 16,
+      "suffix": " GB",
+      "label": "of RAM: Microsoft's minimum for Copilot+ PCs",
+      "source": "Microsoft Support, Copilot+ PC hardware requirements",
+      "narration": "How much is enough? As a reference point, Microsoft's minimum for its Copilot plus PCs is sixteen gigabytes of RAM. But the rule from thing three still applies. If your computer rarely runs out, adding more won't change much. If it runs out often, that's when more RAM makes a real difference."
+    },
+    {
+      "type": "outro",
+      "heading": "Before you buy more RAM",
+      "items": [
+        "It's rewritten every few hundredths of a second",
+        "A full meter usually means cache",
+        "Running out is what slows you down"
+      ],
+      "cta": "Subscribe to What Is?",
+      "narration": "So that ninety percent on your memory meter? Usually it's RAM doing its job. RAM is fast, it loses everything when the power goes, and it's rewritten constantly just to hold on. A full meter usually means idle memory is working as a cache. The trouble only starts when it truly runs out and data spills onto storage. For the question behind the next thing on your screen, subscribe to What Is?"
+    }
+  ],
+  "claims": [
+    {
+      "text": "RAM (random access memory) is temporary working storage for the OS, apps and current data; it is volatile (data is lost when power is lost); it is much faster to read and write than secondary storage such as SSDs or hard drives; random access means any location can be accessed directly by its address",
+      "source_url": "https://www.techtarget.com/it-infrastructure/definition/RAM-random-access-memory"
+    },
+    {
+      "text": "DRAM stores each bit as charge on a small capacitor that leaks; memory circuitry periodically reads and rewrites each cell, automatically in the background; refresh interval 64 ms (DDR/DDR4-era), at least 15.6 times per second",
+      "source_url": "https://en.wikipedia.org/wiki/Memory_refresh"
+    },
+    {
+      "text": "DDR5 decreased the refresh interval from 64 ms to 32 ms when operating up to 85 C",
+      "source_url": "https://en.wikipedia.org/wiki/DDR5_SDRAM"
+    },
+    {
+      "text": "When RAM fills, the system frees space by moving data to secondary storage via swapping or paging files, which can significantly affect performance / make the computer slow",
+      "source_url": "https://www.techtarget.com/it-infrastructure/definition/RAM-random-access-memory"
+    },
+    {
+      "text": "A Windows page file lets the system remove infrequently accessed modified pages from physical memory",
+      "source_url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file"
+    },
+    {
+      "text": "macOS: Cached Files are files cached by the system into unused memory to improve performance; Swap Used is space on the startup disk used to swap unused files to and from RAM",
+      "source_url": "https://support.apple.com/guide/activity-monitor/view-memory-usage-actmntr1004/mac"
+    },
+    {
+      "text": "Apple: green memory pressure = using all its RAM efficiently; yellow = might eventually need more RAM; red = needs more RAM; free or unused memory does not necessarily improve performance",
+      "source_url": "https://support.apple.com/guide/activity-monitor/check-if-your-mac-needs-more-ram-actmntr34865/mac"
+    },
+    {
+      "text": "Microsoft Ask The Performance Team: standby pages are essentially cache, kept in RAM and immediately given to a process requesting RAM",
+      "source_url": "https://techcommunity.microsoft.com/blog/askperf/where-has-all-my-physical-ram-gone/375315"
+    },
+    {
+      "text": "Microsoft Windows executive Pavan Davuluri (Windows Experience Blog, Nov 3 2026): the real test is whether your PC stays responsive, not how much memory remains unused",
+      "source_url": "https://blogs.windows.com/windowsexperience/2026/11/03/raising-the-bar-for-8-gb-windows-11-pcs/"
+    },
+    {
+      "text": "Copilot+ PC requirements: RAM 16GB DDR5/LPDDR5",
+      "source_url": "https://support.microsoft.com/en-us/topic/windows-next-generation-ai-device-hardware-requirements-35782169-6eab-4d63-a5c5-c498c3037364"
+    },
+    {
+      "text": "Report on the Microsoft statement (secondary)",
+      "source_url": "https://www.windowslatest.com/2026/11/05/windows-11-using-most-of-your-ram-microsoft-says-thats-a-good-thing-as-the-real-test-is-whether-your-pc-stays-responsive/"
+    }
+  ],
+  "seo": {
+    "title": "RAM Explained: Why a Full Memory Meter Is Fine",
+    "title_variants": [
+      "What Is RAM? 3 Things Most People Never Hear",
+      "RAM Explained: Why a Full Memory Meter Is Fine",
+      "RAM vs Storage: What Really Slows Your Computer"
+    ],
+    "tags": [
+      "what is ram",
+      "ram",
+      "ram explained",
+      "random access memory",
+      "what does ram do",
+      "computer memory explained",
+      "ram vs storage",
+      "how much ram do i need",
+      "memory pressure",
+      "page file",
+      "technology explained",
+      "explained simply",
+      "for beginners"
+    ],
+    "category_id": "28",
+    "description": "TBD"
+  },
+  "qa": {
+    "fact_check": {
+      "round1": "fail: 64 ms outdated for DDR5 (32 ms); 'instant' loss; 'usually an SSD'; Copilot+ 'laptops' -> PCs; fixed",
+      "round2": "pass (all claims VERIFIED; DDR4/DDR5 refresh confirmed from Micron datasheets; Davuluri quote confirmed on Windows Experience Blog)"
+    },
+    "policy_originality": {
+      "round1": "fail (variation 7): outro recap opener + CTA echoed past scripts; Microsoft attribution; fixed",
+      "round2": "fail (variation 7): outro opener 'Next time your memory meter reads ninety percent' matched the 'Next time...' recap template of solar-panel/data-center; CTA lead-in 'cleared up' echoed solar-panel. Gate's round-2 fixes applied after rejection (new outro opener + CTA, 'most people never hear' subtitle/title); script NOT re-gated."
+    },
+    "revision_rounds": 1
+  },
+  "status": {
+    "state": "rejected",
+    "date": "2026-12-30",
+    "reason": "policy & originality gate failed round 2 on variation"
+  },
+  "narration_clips": {},
+  "credits": {
+    "higgsfield_used": 0,
+    "remaining": 145.75
+  }
+}

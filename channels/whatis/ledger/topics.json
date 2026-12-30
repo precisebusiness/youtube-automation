@@ -140,6 +140,31 @@
           }
         }
       }
+    },
+    {
+      "slug": "what-is-ram",
+      "date": "2026-12-30",
+      "reason": "Policy & originality gate failed in round 2 on variation (7/10): outro opener 'Next time your memory meter reads ninety percent, don't panic' matched the 'Next time...' recap template used in solar-panel and data-center, and the CTA lead-in echoed solar-panel. Fact-check passed in round 2 (all claims verified). Gate's round-2 fixes applied; script ready to resume if re-queued (needs one fresh policy gate pass).",
+      "format": {
+        "structure": "three-things",
+        "style": {
+          "title_layout": "left",
+          "motif": "dots",
+          "captions": "outline",
+          "transition": "rise",
+          "progress": "bottom",
+          "brand_pos": "tl",
+          "palette_index": 1,
+          "palette": {
+            "bg": "#F7F4EC",
+            "fg": "#14161A",
+            "muted": "#6B7280",
+            "card": "#FFFFFF",
+            "accent": "#E85D04",
+            "accent2": "#2A9D8F"
+          }
+        }
+      }
     }
   ],
   "backlog": [
@@ -216,7 +241,7 @@
       "flags": [
         "ambiguous-keyword"
       ],
-      "status": "queued",
+      "status": "rejected",
       "keyword": "ram",
       "added": "2026-12-19",
       "source": "searchatlas-volume",
