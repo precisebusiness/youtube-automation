@@ -98,6 +98,35 @@
       "thumbnail_concept": "split",
       "title_pattern": "keyword: one-question",
       "qa_notes": "fact-check and policy gates passed after one revision round (AT&T stat updated to Oct 2026; Kari's Law notification wording; hook/outro variation); SEO gate trimmed tags; render fix: 1.03x tempo to fit 240s cap, numerals in captions"
+    },
+    {
+      "slug": "what-is-co-managed-it",
+      "title": "What Is Co-Managed IT? One Week, Two IT Teams",
+      "youtube_id": "ixMB6Ye_cQU",
+      "date": "2026-12-31",
+      "privacy": "public",
+      "cluster": "Managed IT",
+      "flags": [
+        "buyer"
+      ],
+      "format": {
+        "structure": "walkthrough",
+        "style": {
+          "title_layout": "split",
+          "motif": "side",
+          "captions": "bar",
+          "transition": "rise",
+          "progress": "none",
+          "brand_pos": "tl",
+          "palette_index": 0,
+          "palette": {}
+        }
+      },
+      "original_angle": "Co-managed IT isn't half an IT department, it's one to-do list split between two teams, and it rarely fails for lack of skill: it fails in the handoffs, the tasks each side assumes the other owns (offboarding, admin access, restore tests, after-hours alerts, the exit). So the key deliverable is a one-page who-owns-what list, which both CISA (shared responsibility in the vendor agreement) and the UK NCSC (a matrix of responsibilities) recommend; and it's a way to back up your IT person, not replace them.",
+      "playlist": "Managed IT for Small Business",
+      "thumbnail_concept": "character",
+      "title_pattern": "what-is: walkthrough",
+      "qa_notes": "fact-check passed after one revision round (unsourced 'rarely fails because of skill' line reworded as advice); policy passed round 1 (min 8), suggestions applied; SEO gate reordered tags; render fix: narration 276.6s > 240s cap, 4 scenes shortened by deleting words and re-narrated -> 239.2s"
     }
   ],
   "rejected": [
@@ -173,7 +202,7 @@
       "flags": [
         "buyer"
       ],
-      "status": "queued",
+      "status": "published",
       "search_volume_us_google": 1600,
       "keyword_difficulty": 45,
       "opportunity": 22.91,

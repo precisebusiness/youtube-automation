@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:11,423
+Let's follow one ordinary week at an example office: fifteen people, one in-house IT person, and an outside IT company working alongside.
+
+2
+00:00:11,423 --> 00:00:20,512
+In about three minutes, you'll see what co-managed IT is, how the work gets split, and the one spot to watch.
+
+3
+00:00:20,862 --> 00:00:23,263
+First, the plain definition.
+
+4
+00:00:23,263 --> 00:00:34,754
+Co-managed IT means you keep your own IT person or team, and a managed service provider, or MSP, takes on specific pieces of the work.
+
+5
+00:00:34,754 --> 00:00:46,588
+TechTarget describes it as the customer's IT department handing pieces of the infrastructure to the MSP while keeping control of the rest.
+
+6
+00:00:46,588 --> 00:00:50,276
+And the split is written into an agreement.
+
+7
+00:00:50,626 --> 00:00:51,532
+Now the week.
+
+8
+00:00:51,532 --> 00:00:57,386
+Monday, a new hire starts, and your in-house person sets up her laptop and accounts.
+
+9
+00:00:57,386 --> 00:01:03,380
+Tuesday night, the MSP's tools install updates after hours, so nobody's workday stops.
+
+10
+00:01:03,380 --> 00:01:10,698
+Wednesday, password resets go to the MSP's help desk, freeing your IT person for the owner's big project.
+
+11
+00:01:11,048 --> 00:01:15,556
+Thursday at two in the morning, a security alert fires.
+
+12
+00:01:15,556 --> 00:01:17,114
+Is anyone watching?
+
+13
+00:01:17,114 --> 00:01:23,590
+In this office, after-hours monitoring is the MSP's job, and it's written down.
+
+14
+00:01:23,590 --> 00:01:28,263
+Friday, your IT person is on vacation, so the MSP covers.
+
+15
+00:01:28,263 --> 00:01:30,149
+Then an employee quits.
+
+16
+00:01:30,149 --> 00:01:36,133
+Who turns off her email, her laptop login and her access to shared files?
+
+17
+00:01:36,133 --> 00:01:40,232
+If each side assumes the other did it, nobody did.
+
+18
+00:01:40,582 --> 00:01:41,968
+That's the lesson.
+
+19
+00:01:41,968 --> 00:01:44,969
+The spot to plan for isn't either team.
+
+20
+00:01:44,969 --> 00:01:50,049
+It's the handoffs: the tasks each side thinks belong to the other.
+
+21
+00:01:50,049 --> 00:01:55,590
+So the most important thing you get is a one-page list of who owns what.
+
+22
+00:01:55,590 --> 00:02:09,751
+The UK's National Cyber Security Centre calls it a matrix of responsibilities, and CISA, the US cybersecurity agency, says to define roles and responsibilities in the vendor agreement.
+
+23
+00:02:10,101 --> 00:02:13,510
+Here's one sample split; yours will differ.
+
+24
+00:02:13,510 --> 00:02:23,578
+In-house keeps the work that needs local knowledge: new hires, your software, the owner's projects, and approving admin access.
+
+25
+00:02:23,578 --> 00:02:31,744
+The MSP takes the repeatable, round-the-clock work: alerts, patching, the help desk, and backup checks.
+
+26
+00:02:32,094 --> 00:02:35,964
+Before you sign, pin down the gray areas.
+
+27
+00:02:35,964 --> 00:02:42,478
+Offboarding: who removes a departing employee's access, and how fast.
+
+28
+00:02:42,478 --> 00:02:51,069
+Admin access: CISA recommends minimum rights for the MSP, plus multi-factor authentication.
+
+29
+00:02:51,069 --> 00:02:59,942
+Backups: CISA advises keeping your own offsite copy, and someone should own testing a restore.
+
+30
+00:02:59,942 --> 00:03:06,079
+And documentation: who keeps passwords and network notes current.
+
+31
+00:03:06,429 --> 00:03:08,527
+So who is co-managed IT for?
+
+32
+00:03:08,527 --> 00:03:17,446
+An office with an IT person, or a tech-savvy office manager, who's stretched thin, or with no one watching after hours.
+
+33
+00:03:17,446 --> 00:03:20,294
+It's not a way to replace that person.
+
+34
+00:03:20,294 --> 00:03:27,264
+CISA notes that small businesses can't completely hand their IT responsibilities to a vendor.
+
+35
+00:03:27,264 --> 00:03:30,262
+Someone inside still owns the decisions.
+
+36
+00:03:30,612 --> 00:03:31,576
+Quick recap.
+
+37
+00:03:31,576 --> 00:03:37,284
+Co-managed IT is your team plus an MSP, with the work split in writing.
+
+38
+00:03:37,284 --> 00:03:44,760
+The risk lives in the handoffs, not the people, so get the who-owns-what list on paper first.
+
+39
+00:03:44,760 --> 00:03:53,603
+For an outside look at where your gaps are today, book a free Cyber Risk Scan with Precise Business Solutions.
+
+40
+00:03:53,603 --> 00:03:58,909
+You'll find the booking link and our number just below this video.
