@@ -1,0 +1,245 @@
+{
+  "slug": "what-is-deepseek",
+  "title": "What Is DeepSeek?",
+  "structure": "definition-first",
+  "style": {
+    "title_layout": "left",
+    "motif": "side",
+    "captions": "bar",
+    "transition": "rise",
+    "progress": "top",
+    "brand_pos": "tr",
+    "palette_index": 1,
+    "palette": {
+      "bg": "#F7F4EC",
+      "fg": "#14161A",
+      "muted": "#6B7280",
+      "card": "#FFFFFF",
+      "accent": "#E85D04",
+      "accent2": "#2A9D8F"
+    }
+  },
+  "keyword": "what is deepseek",
+  "cluster": "AI in practice",
+  "parent_video": "JmJeyAKXF4U",
+  "original_angle": "'The recipe isn't the kitchen': DeepSeek publishes open weights, so the same model is run by DeepSeek's own app (data stored in China per its policy), by big clouds like Amazon Bedrock and Microsoft Azure under their own terms, or on a computer you control. Whose computer is running the model, not who wrote it, decides where your words go. Plus a close read of the ~$5.5M figure: DeepSeek says it covers only the official training run (the last bake, not the bakery).",
+  "thumb_text": "WHO SEES YOUR CHATS?",
+  "thumb_mark": "DEEPSEEK",
+  "scenes": [
+    {
+      "type": "title",
+      "kicker": "WHAT IS",
+      "title": "DeepSeek?",
+      "subtitle": "The free chatbot that rattled Wall Street",
+      "narration": "Type a question into DeepSeek, and the company that built it may never see your words, or it may store them on servers in China. Which one depends on a single detail: whose computer is running the model. Hold that thought. First, how a free chatbot from a little-known Chinese lab knocked hundreds of billions off one company in a day."
+    },
+    {
+      "type": "definition",
+      "term": "DeepSeek",
+      "definition": "A Chinese AI lab, and the name of its free chatbot and its downloadable AI models.",
+      "narration": "DeepSeek is a Chinese artificial intelligence lab, and also the name of its chatbot and its AI models. It was founded in July twenty twenty three by Liang Wenfeng, is based in Hangzhou, and grew out of High-Flyer, a Chinese hedge fund Liang co-founded, which funded its early work. You use it the way you'd use ChatGPT: type a question, get a written answer."
+    },
+    {
+      "type": "steps",
+      "heading": "From unknown to number one",
+      "items": [
+        "Dec 2024: DeepSeek-V3 model",
+        "Jan 20, 2025: R1 reasoning model + free app",
+        "Jan 27: top free app on U.S. iPhones",
+        "Same day: Nvidia falls 17%"
+      ],
+      "narration": "In late December twenty twenty four, DeepSeek released a model called V3. On January twentieth, it followed with R1, a model that works through problems step by step, inside a free app. Within a week, DeepSeek had passed ChatGPT as the most downloaded free app on Apple's U.S. App Store. And that same Monday, Nvidia's shares fell seventeen percent."
+    },
+    {
+      "type": "bullets",
+      "heading": "One number, read closely",
+      "items": [
+        "Headline: about $5.5 million",
+        "Covers only the official training run",
+        "Leaves out earlier research and experiments"
+      ],
+      "narration": "The shock came from one number: about five and a half million dollars to train V3. But DeepSeek's own fine print says that cost covers only the official training run, and leaves out earlier research and experiments. Think of it as the cost of the last batch out of the oven, with the test kitchen, the failed batches and the ovens themselves left off the bill."
+    },
+    {
+      "type": "stat",
+      "value": 589,
+      "prefix": "$",
+      "suffix": "B",
+      "label": "erased from Nvidia's market value in one day (Jan 27, 2025)",
+      "source": "Bloomberg, Jan 2025",
+      "narration": "Still, that number helped erase about five hundred and eighty nine billion dollars of Nvidia's value in one day, the biggest one day loss for any single company in U.S. stock market history. If good AI could be built cheaply, investors wondered, would the world still need so many expensive chips?"
+    },
+    {
+      "type": "definition",
+      "term": "Open weights",
+      "definition": "The model's learned settings, published free to download, like a recipe any kitchen can cook.",
+      "narration": "Which brings us back to where your question ends up. DeepSeek publishes its models as open weights, mostly under the permissive M I T license. Weights are the settings a model learns in training, and publishing them is like publishing a recipe. So the useful question isn't who wrote the recipe. It's whose kitchen is cooking it."
+    },
+    {
+      "type": "compare",
+      "heading": "Whose kitchen is it?",
+      "left": "Who runs it",
+      "right": "Where your chats go",
+      "rows": [
+        [
+          "DeepSeek's own app",
+          "Its servers, stored in China"
+        ],
+        [
+          "Amazon or Microsoft's cloud",
+          "That cloud's own terms apply"
+        ],
+        [
+          "A computer you control",
+          "Stay with you, no live web search"
+        ]
+      ],
+      "narration": "There are three common kitchens. In DeepSeek's own app or website, your prompts, files and chat history go to the company, and its privacy policy says they're stored in the People's Republic of China. Big clouds like Amazon's and Microsoft's also serve DeepSeek models to businesses, under their own terms. And on a computer you control, your chats aren't sent to the company at all, though you lose live web search, and keeping that machine secure becomes your job."
+    },
+    {
+      "type": "stat",
+      "value": 1.6,
+      "format": "{:,.1f}",
+      "suffix": " trillion",
+      "label": "parameters in DeepSeek-V4-Pro (Aug 2026), still free to download",
+      "source": "Hugging Face / VentureBeat, 2026",
+      "narration": "Those weights keep getting bigger. DeepSeek's V4 Pro model, released in full in August twenty twenty six, has about one point six trillion parameters. The latest update, V4 point 1 Flash, arrived on December fourteenth, twenty twenty six, with its weights free to download too."
+    },
+    {
+      "type": "bullets",
+      "heading": "Who drew a line",
+      "items": [
+        "Its app policy: chats may train models (opt-out on request)",
+        "Australia: banned on government devices",
+        "U.S.: ordered off defense and intel devices"
+      ],
+      "narration": "DeepSeek's app policy also says it may use your chats to train its models, though it lists a right to opt out on request. Australia has banned DeepSeek on government devices. And a U.S. defense law orders it removed from Defense Department and intelligence devices. A sensible habit with any hosted chatbot: keep sensitive details out of it."
+    },
+    {
+      "type": "outro",
+      "heading": "Check this first",
+      "items": [
+        "Whose computer is running it?",
+        "DeepSeek's app: stored in China, per its policy",
+        "A big cloud or your machine: different rules"
+      ],
+      "cta": "Subscribe to What Is?",
+      "narration": "So, is DeepSeek safe to use? The honest answer starts with another question: whose computer is running it? On DeepSeek's own app, your words go to servers its policy places in China. Through a big cloud, that cloud's terms apply. On a machine you control, they aren't sent to DeepSeek at all, as long as you keep that machine secure. And that famous five and a half million dollar figure? It paid for one final training run, not everything that came before it. Want the next AI name decoded? Hit subscribe."
+    }
+  ],
+  "claims": [
+    {
+      "text": "DeepSeek founded July 2023 by Liang Wenfeng, HQ Hangzhou; Liang co-founded hedge fund High-Flyer (2015), which funded DeepSeek (outside Series A in May 2026)",
+      "source_url": "https://en.wikipedia.org/wiki/DeepSeek"
+    },
+    {
+      "text": "DeepSeek-V3 released Dec 26, 2024; R1 released Jan 20, 2025 free on iOS/Android; by Jan 27, 2025 surpassed ChatGPT as most-downloaded free app on US iOS App Store",
+      "source_url": "https://en.wikipedia.org/wiki/DeepSeek"
+    },
+    {
+      "text": "R1 is a reasoning model that works through problems step by step",
+      "source_url": "https://en.wikipedia.org/wiki/DeepSeek"
+    },
+    {
+      "text": "Jan 27, 2025: Nvidia shares fell 17%, erasing $589 billion of market cap, biggest one-day loss in US stock-market history",
+      "source_url": "https://www.bloomberg.com/news/articles/2025-01-27/asml-sinks-as-china-ai-startup-triggers-panic-in-tech-stocks"
+    },
+    {
+      "text": "Investors worried cheaper AI would reduce demand for expensive AI chips",
+      "source_url": "https://techcrunch.com/2025/01/27/nvidia-drops-600bn-off-its-market-cap-amid-the-rise-of-deepseek"
+    },
+    {
+      "text": "V3 headline training cost ~$5.5M; DeepSeek: costs include only the official training of DeepSeek-V3, excluding prior research and ablation experiments",
+      "source_url": "https://www.interconnects.ai/p/deepseek-v3-and-the-actual-cost-of"
+    },
+    {
+      "text": "DeepSeek releases open weights, mostly MIT licensed (R1, V3.1+, V4); V3 under DeepSeek model agreement",
+      "source_url": "https://innfactory.ai/en/ai-models/deepseek/"
+    },
+    {
+      "text": "DeepSeek collects prompts, uploaded files, chat history; stores personal data in the People's Republic of China; may use data to train models; lists a right to opt out of training",
+      "source_url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
+    },
+    {
+      "text": "Running DeepSeek locally: data won't end up on the company's servers; limited to the pre-trained model without up-to-date online info; local use not a panacea for security",
+      "source_url": "https://www.kaspersky.com/blog/deepseek-privacy-and-security/54643/"
+    },
+    {
+      "text": "Australia directed that DeepSeek products not be used or installed on government devices (Feb 2025); FY2026 NDAA instructs removal of DeepSeek AI from DoD and Intelligence Community devices",
+      "source_url": "https://en.wikipedia.org/wiki/DeepSeek"
+    },
+    {
+      "text": "DeepSeek-V4-Pro GA Aug 13, 2026, ~1.6 trillion parameters, 1M-token context; V4.1-Flash-1214 released Dec 14, 2026, MIT weights on Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+    },
+    {
+      "text": "DeepSeek-R1 available on Amazon Bedrock (fully managed, Mar 2025)",
+      "source_url": "https://aws.amazon.com/blogs/aws/deepseek-r1-now-available-as-a-fully-managed-serverless-model-in-amazon-bedrock"
+    },
+    {
+      "text": "DeepSeek R1 available on Microsoft Azure AI Foundry and GitHub (Jan 2025)",
+      "source_url": "https://azure.microsoft.com/en-us/blog/deepseek-r1-is-now-available-on-azure-ai-foundry-and-github/"
+    },
+    {
+      "text": "DeepSeek-V4.1-Flash-1214 released Dec 14, 2026 as open weights under MIT license",
+      "source_url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+    },
+    {
+      "text": "Australia bans DeepSeek from government devices (Feb 4, 2025)",
+      "source_url": "https://www.bloomberg.com/news/articles/2025-02-04/australia-bans-deepseek-from-government-tech-on-security-concern"
+    },
+    {
+      "text": "FY2026 NDAA (Public Law 119-60) prohibits DeepSeek AI on DoD and IC systems",
+      "source_url": "https://digitalpolicyalert.org/change/20660-prohibition-on-use-of-deepseek-and-related-artificial-intelligence-in-national-defense-authorization-act-for-fiscal-year-2026-public-law-119-60sb-1071"
+    },
+    {
+      "text": "V3 technical report: training cost figures include only the official training, excluding prior research and ablation experiments",
+      "source_url": "https://arxiv.org/html/2412.19437"
+    }
+  ],
+  "seo": {
+    "title": "What Is DeepSeek? The Chinese AI That Shook Wall Street",
+    "title_variants": [
+      "What Is DeepSeek? The Chinese AI That Shook Wall Street",
+      "DeepSeek Explained: Where Do Your Chats Actually Go?",
+      "DeepSeek vs ChatGPT: The Free App That Rattled Wall Street"
+    ],
+    "tags": [
+      "what is deepseek",
+      "deepseek",
+      "deepseek explained",
+      "deepseek ai",
+      "is deepseek safe",
+      "deepseek r1",
+      "deepseek vs chatgpt",
+      "deep seek",
+      "open weights ai",
+      "AI explained",
+      "artificial intelligence",
+      "explained simply"
+    ],
+    "category_id": "28",
+    "description": "PLACEHOLDER"
+  },
+  "qa": {
+    "fact_check": {
+      "round1": "fail: 'owned and funded by High-Flyer' outdated (outside Series A May 2026); all 21 other claims VERIFIED. Fixed to 'grew out of High-Flyer... which funded its early work'.",
+      "round2": "fail: 'biggest one day loss in U.S. stock market history' must say 'for any single company' (whole-market one-day losses are larger); all other 19 claims VERIFIED. Fix applied."
+    },
+    "policy_originality": {
+      "round1": "fail (min 5): original angle too common (local vs app), variation echoes (hook template, 'part most explainers skip', 'Before you' heading, scene order, recap outro). Revised: whose-kitchen angle incl. clouds, new hook, reorder, new headings/outro.",
+      "round2": "fail (min 7, variation): definition-first skeleton matches data-center (title\u2192definition\u2192steps\u2192bullets); 'most people never check' hook trope; 'final bake/bakery' slogan repeated in outro like solar's 'pump, not a tank'; heading 'One question to ask' near qubit's. Original angle 8, guardrails all PASS. Text fixes applied (hook, bake lines, outro heading, honesty line); NOT yet applied: reorder to open title\u2192steps\u2192definition or swap price bullets for a stat scene."
+    },
+    "revision_rounds": 2
+  },
+  "narration_clips": {},
+  "status": {
+    "state": "rejected",
+    "date": "2027-01-01",
+    "reason": "policy gate failed round 2 on variation; fact gate failed round 2 on one phrase (fixed)"
+  },
+  "credits": {
+    "higgsfield_used": 0,
+    "remaining": 1000.8
+  }
+}

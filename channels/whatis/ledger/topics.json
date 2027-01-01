@@ -165,6 +165,31 @@
           }
         }
       }
+    },
+    {
+      "slug": "what-is-deepseek",
+      "date": "2027-01-01",
+      "reason": "Policy & originality gate failed in round 2 on variation (7/10): definition-first skeleton matched data-center's opening, a 'most people never check' hook trope, and a 'final bake, not the bakery' slogan repeated in the outro like solar's 'pump, not a tank'. Fact check failed round 2 on one phrase ('biggest one-day loss in U.S. stock market history' needs 'for any single company'); fixed. Round-2 text fixes applied; still needs the scene reorder (title → steps → definition) plus fresh policy and fact gates. No Higgsfield credits spent.",
+      "format": {
+        "structure": "definition-first",
+        "style": {
+          "title_layout": "left",
+          "motif": "side",
+          "captions": "bar",
+          "transition": "rise",
+          "progress": "top",
+          "brand_pos": "tr",
+          "palette_index": 1,
+          "palette": {
+            "bg": "#F7F4EC",
+            "fg": "#14161A",
+            "muted": "#6B7280",
+            "card": "#FFFFFF",
+            "accent": "#E85D04",
+            "accent2": "#2A9D8F"
+          }
+        }
+      }
     }
   ],
   "backlog": [
@@ -257,13 +282,14 @@
       "flags": [
         "verify-current"
       ],
-      "status": "queued",
+      "status": "rejected",
       "keyword": "deepseek",
       "added": "2026-12-19",
       "source": "searchatlas-volume",
       "search_volume_us_google": 1220000,
       "keyword_difficulty": 67,
-      "opportunity": 20.08
+      "opportunity": 20.08,
+      "rejected_note": "2027-01-01: policy gate failed round 2 (variation 7/10); fact gate round 2 failed on one phrase, fixed. Revised script in episodes/what-is-deepseek; needs scene reorder + fresh policy and fact gates; set back to 'queued' to resume."
     },
     {
       "rank": 8,
